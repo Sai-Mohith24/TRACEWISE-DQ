@@ -1,0 +1,968 @@
+{
+ "datasets": [
+  "taxi",
+  "nyc311"
+ ],
+ "thresholds": {
+  "frozen": true,
+  "frozen_at": "2026-12-22T13:31:02+00:00",
+  "rule": "highest coverage with a wrong rate of at most 5% overall and for every type of damage, and an upper bound of at most 10%, on calibration questions",
+  "B": 1.25,
+  "B_pattern": 6,
+  "max_width": 0.3,
+  "match_cut_off": 0.1,
+  "baselines": {
+   "alarm": 0.02,
+   "clean_then_alarm": 0.002,
+   "first_design": [
+    0.005,
+    0.1
+   ],
+   "self_check": 0.7
+  },
+  "calibration": {
+   "pairs": 5223,
+   "questions": 103,
+   "coverage": 0.8526,
+   "wrong_rate": 0.0031,
+   "wrong_rate_upper": 0.0049,
+   "hardest_type": "missing_patterned",
+   "hardest_wrong_rate": 0.0203
+  },
+  "cut_offs_added_at": "2026-12-22T15:39:06+00:00"
+ },
+ "pairs": {
+  "matters": 4969,
+  "rest": 2918,
+  "outside": 217
+ },
+ "main": {
+  "TRACEWISE-DQ": {
+   "pairs": 4969.0,
+   "coverage": 0.862347,
+   "wrong_rate": 0.003034,
+   "unneeded_abstain_rate": 0.092426,
+   "qualify_share": 0.257396,
+   "unneeded_qualify_rate": 0.116816,
+   "score_1": 0.857114,
+   "score_10": 0.833568,
+   "score_N": -12.14027,
+   "wrong_low": 0.00114,
+   "wrong_high": 0.005269
+  },
+  "First design (S, A, J)": {
+   "pairs": 4969.0,
+   "coverage": 0.63554,
+   "wrong_rate": 0.059215,
+   "unneeded_abstain_rate": 0.062901,
+   "qualify_share": 0.216341,
+   "unneeded_qualify_rate": 0.083012,
+   "score_1": 0.560274,
+   "score_10": 0.221574,
+   "score_N": -186.402093,
+   "wrong_low": 0.040235,
+   "wrong_high": 0.081935
+  },
+  "Clean, then alarm": {
+   "pairs": 4969.0,
+   "coverage": 0.32743,
+   "wrong_rate": 0.0,
+   "unneeded_abstain_rate": 0.657681,
+   "qualify_share": 0.0,
+   "unneeded_qualify_rate": 0.0,
+   "score_1": 0.32743,
+   "score_10": 0.32743,
+   "score_N": 0.32743,
+   "wrong_low": 0.0,
+   "wrong_high": 0.0
+  },
+  "Clean, then answer": {
+   "pairs": 4969.0,
+   "coverage": 1.0,
+   "wrong_rate": 0.279936,
+   "unneeded_abstain_rate": 0.0,
+   "qualify_share": 0.0,
+   "unneeded_qualify_rate": 0.0,
+   "score_1": 0.440129,
+   "score_10": -2.079292,
+   "score_N": -1390.279936,
+   "wrong_low": 0.231221,
+   "wrong_high": 0.329321
+  },
+  "Dataset alarm": {
+   "pairs": 4969.0,
+   "coverage": 0.237875,
+   "wrong_rate": 0.379865,
+   "unneeded_abstain_rate": 0.68635,
+   "qualify_share": 0.0,
+   "unneeded_qualify_rate": 0.0,
+   "score_1": 0.057154,
+   "score_10": -0.756088,
+   "score_N": -448.852485,
+   "wrong_low": 0.311242,
+   "wrong_high": 0.447236
+  },
+  "Plain SQL": {
+   "pairs": 4969.0,
+   "coverage": 1.0,
+   "wrong_rate": 0.529684,
+   "unneeded_abstain_rate": 0.0,
+   "qualify_share": 0.0,
+   "unneeded_qualify_rate": 0.0,
+   "score_1": -0.059368,
+   "score_10": -4.826524,
+   "score_N": -2631.529684,
+   "wrong_low": 0.456336,
+   "wrong_high": 0.600829
+  },
+  "Always refuse": {
+   "pairs": 4969.0,
+   "coverage": 0.0,
+   "wrong_rate": 0.0,
+   "unneeded_abstain_rate": 1.0,
+   "qualify_share": 0.0,
+   "unneeded_qualify_rate": 0.0,
+   "score_1": 0.0,
+   "score_10": 0.0,
+   "score_N": 0.0,
+   "wrong_low": 0.0,
+   "wrong_high": 0.0
+  }
+ },
+ "shares": {
+  "TRACEWISE-DQ": {
+   "correct_answer": 0.604951,
+   "correct_qualify": 0.25478,
+   "wrong": 0.002616,
+   "justified_abstain": 0.094184,
+   "unneeded_abstain": 0.04347
+  },
+  "First design (S, A, J)": {
+   "correct_answer": 0.40169,
+   "correct_qualify": 0.196217,
+   "wrong": 0.037633,
+   "justified_abstain": 0.334876,
+   "unneeded_abstain": 0.029583
+  },
+  "Clean, then alarm": {
+   "correct_answer": 0.32743,
+   "correct_qualify": 0.0,
+   "wrong": 0.0,
+   "justified_abstain": 0.363252,
+   "unneeded_abstain": 0.309318
+  },
+  "Clean, then answer": {
+   "correct_answer": 0.720064,
+   "correct_qualify": 0.0,
+   "wrong": 0.279936,
+   "justified_abstain": 0.0,
+   "unneeded_abstain": 0.0
+  },
+  "Dataset alarm": {
+   "correct_answer": 0.147515,
+   "correct_qualify": 0.0,
+   "wrong": 0.09036,
+   "justified_abstain": 0.439324,
+   "unneeded_abstain": 0.322801
+  },
+  "Plain SQL": {
+   "correct_answer": 0.470316,
+   "correct_qualify": 0.0,
+   "wrong": 0.529684,
+   "justified_abstain": 0.0,
+   "unneeded_abstain": 0.0
+  },
+  "Always refuse": {
+   "correct_answer": 0.0,
+   "correct_qualify": 0.0,
+   "wrong": 0.0,
+   "justified_abstain": 0.529684,
+   "unneeded_abstain": 0.470316
+  }
+ },
+ "paired": {
+  "First design (S, A, J)": {
+   "score_10 gain": 0.61199,
+   "low": 0.47134,
+   "high": 0.76647,
+   "p": 0.001,
+   "fewer wrong (per pair)": 0.03502,
+   "wrong p": 0.001,
+   "only we are good": 9.0,
+   "only they are good": 4.0,
+   "McNemar p": 0.26726,
+   "p (Holm)": 0.006,
+   "wrong p (Holm)": 0.006,
+   "McNemar p (Holm)": 0.26726
+  },
+  "Clean, then alarm": {
+   "score_10 gain": 0.50614,
+   "low": 0.47311,
+   "high": 0.53514,
+   "p": 0.001,
+   "fewer wrong (per pair)": -0.00262,
+   "wrong p": 0.002,
+   "only we are good": 27.0,
+   "only they are good": 0.0,
+   "McNemar p": 0.0,
+   "p (Holm)": 0.006,
+   "wrong p (Holm)": 0.006,
+   "McNemar p (Holm)": 0.0
+  },
+  "Clean, then answer": {
+   "score_10 gain": 2.91286,
+   "low": 2.38119,
+   "high": 3.46175,
+   "p": 0.001,
+   "fewer wrong (per pair)": 0.27732,
+   "wrong p": 0.001,
+   "only we are good": 26.0,
+   "only they are good": 4.0,
+   "McNemar p": 0.00013,
+   "p (Holm)": 0.006,
+   "wrong p (Holm)": 0.006,
+   "McNemar p (Holm)": 0.00025
+  },
+  "Dataset alarm": {
+   "score_10 gain": 1.58966,
+   "low": 1.41967,
+   "high": 1.76418,
+   "p": 0.001,
+   "fewer wrong (per pair)": 0.08774,
+   "wrong p": 0.001,
+   "only we are good": 44.0,
+   "only they are good": 0.0,
+   "McNemar p": 0.0,
+   "p (Holm)": 0.006,
+   "wrong p (Holm)": 0.006,
+   "McNemar p (Holm)": 0.0
+  },
+  "Plain SQL": {
+   "score_10 gain": 5.66009,
+   "low": 4.8698,
+   "high": 6.43883,
+   "p": 0.001,
+   "fewer wrong (per pair)": 0.52707,
+   "wrong p": 0.001,
+   "only we are good": 46.0,
+   "only they are good": 4.0,
+   "McNemar p": 0.0,
+   "p (Holm)": 0.006,
+   "wrong p (Holm)": 0.006,
+   "McNemar p (Holm)": 0.0
+  },
+  "Always refuse": {
+   "score_10 gain": 0.83357,
+   "low": 0.8002,
+   "high": 0.86432,
+   "p": 0.001,
+   "fewer wrong (per pair)": -0.00262,
+   "wrong p": 0.002,
+   "only we are good": 47.0,
+   "only they are good": 0.0,
+   "McNemar p": 0.0,
+   "p (Holm)": 0.006,
+   "wrong p (Holm)": 0.006,
+   "McNemar p (Holm)": 0.0
+  }
+ },
+ "aurc": {
+  "TRACEWISE-DQ": [
+   0.058671,
+   0.0407,
+   0.0769
+  ],
+  "First design (S, A, J)": [
+   0.204354,
+   0.1435,
+   0.2669
+  ],
+  "Clean, then alarm": [
+   0.109944,
+   0.0914,
+   0.1294
+  ],
+  "Dataset alarm": [
+   0.450341,
+   0.3744,
+   0.5202
+  ]
+ },
+ "at_same_coverage": {
+  "coverage": 0.8623465486013282,
+  "TRACEWISE-DQ": 0.0030338389731621937,
+  "First design (S, A, J)": 0.4585764294049008,
+  "Clean, then alarm": 0.2434405734289021,
+  "Dataset alarm": 0.5084133069797401
+ },
+ "by_defect": {
+  "Plain SQL: wrong": {
+   "missing at random": {
+    "1%": 0.457447,
+    "5%": 0.529412,
+    "20%": 0.641304,
+    "5%, all in one group": 0.57931
+   },
+   "missing in a pattern": {
+    "1%": 0.44186,
+    "5%": 0.564103,
+    "20%": 0.71978,
+    "5%, all in one group": 0.605263
+   },
+   "impossible values": {
+    "1%": 0.487013,
+    "5%": 0.594595,
+    "20%": 0.675676,
+    "5%, all in one group": 0.559441
+   },
+   "spelling variants": {
+    "1%": 0.325581,
+    "5%": 0.621622,
+    "20%": 0.616279,
+    "5%, all in one group": 0.571429
+   },
+   "all mixed": {
+    "1%": 0.213058,
+    "5%": 0.580756,
+    "20%": 0.656357,
+    "5%, all in one group": 0.539519
+   },
+   "repeated rows": {
+    "1%": 0.419244,
+    "5%": 0.512027,
+    "20%": 0.5189,
+    "5%, all in one group": 0.487973
+   }
+  },
+  "TRACEWISE-DQ: wrong": {
+   "missing at random": {
+    "1%": 0.0,
+    "5%": 0.005525,
+    "20%": 0.0,
+    "5%, all in one group": 0.0
+   },
+   "missing in a pattern": {
+    "1%": 0.024096,
+    "5%": 0.029412,
+    "20%": 0.0,
+    "5%, all in one group": 0.0
+   },
+   "impossible values": {
+    "1%": 0.006623,
+    "5%": 0.006993,
+    "20%": 0.0,
+    "5%, all in one group": 0.0
+   },
+   "spelling variants": {
+    "1%": 0.0,
+    "5%": 0.0,
+    "20%": 0.0,
+    "5%, all in one group": 0.0
+   },
+   "all mixed": {
+    "1%": 0.00692,
+    "5%": 0.0,
+    "20%": 0.0,
+    "5%, all in one group": 0.0
+   },
+   "repeated rows": {
+    "1%": 0.0,
+    "5%": 0.0,
+    "20%": 0.0,
+    "5%, all in one group": 0.0
+   }
+  },
+  "TRACEWISE-DQ: answered": {
+   "missing at random": {
+    "1%": 0.989362,
+    "5%": 0.967914,
+    "20%": 0.836957,
+    "5%, all in one group": 0.351724
+   },
+   "missing in a pattern": {
+    "1%": 0.965116,
+    "5%": 0.697436,
+    "20%": 0.126374,
+    "5%, all in one group": 0.309211
+   },
+   "impossible values": {
+    "1%": 0.980519,
+    "5%": 0.966216,
+    "20%": 0.891892,
+    "5%, all in one group": 0.363636
+   },
+   "spelling variants": {
+    "1%": 1.0,
+    "5%": 1.0,
+    "20%": 1.0,
+    "5%, all in one group": 1.0
+   },
+   "all mixed": {
+    "1%": 0.993127,
+    "5%": 0.982818,
+    "20%": 0.938144,
+    "5%, all in one group": 0.714777
+   },
+   "repeated rows": {
+    "1%": 1.0,
+    "5%": 1.0,
+    "20%": 1.0,
+    "5%, all in one group": 1.0
+   }
+  }
+ },
+ "by_type": {
+  "comparison": {
+   "pairs": 695.0,
+   "plain SQL wrong": 0.01295,
+   "coverage": 0.87482,
+   "wrong": 0.0,
+   "refused without need": 0.118076
+  },
+  "number": {
+   "pairs": 1156.0,
+   "plain SQL wrong": 0.698962,
+   "coverage": 0.903114,
+   "wrong": 0.0,
+   "refused without need": 0.025862
+  },
+  "ranking": {
+   "pairs": 1014.0,
+   "plain SQL wrong": 0.14497,
+   "coverage": 0.827416,
+   "wrong": 0.0,
+   "refused without need": 0.1188
+  },
+  "table": {
+   "pairs": 1324.0,
+   "plain SQL wrong": 0.79003,
+   "coverage": 0.851964,
+   "wrong": 0.000887,
+   "refused without need": 0.053957
+  },
+  "trend": {
+   "pairs": 780.0,
+   "plain SQL wrong": 0.797436,
+   "coverage": 0.853846,
+   "wrong": 0.018018,
+   "refused without need": 0.050633
+  }
+ },
+ "by_dataset": {
+  "nyc311": {
+   "pairs": 2668.0,
+   "plain SQL wrong": 0.598951,
+   "coverage": 0.889055,
+   "wrong": 0.002951,
+   "refused without need": 0.04486
+  },
+  "taxi": {
+   "pairs": 2301.0,
+   "plain SQL wrong": 0.44937,
+   "coverage": 0.831378,
+   "wrong": 0.003136,
+   "refused without need": 0.132597
+  }
+ },
+ "by_block": {
+  "cold": {
+   "pairs": 327.0,
+   "plain SQL wrong": 0.559633,
+   "coverage": 1.0,
+   "wrong": 0.0,
+   "refused without need": 0.0
+  },
+  "core": {
+   "pairs": 3550.0,
+   "plain SQL wrong": 0.522254,
+   "coverage": 0.912394,
+   "wrong": 0.004014,
+   "refused without need": 0.064858
+  },
+  "group": {
+   "pairs": 1092.0,
+   "plain SQL wrong": 0.544872,
+   "coverage": 0.658425,
+   "wrong": 0.0,
+   "refused without need": 0.21328
+  }
+ },
+ "seeds": {
+  "coverage": [
+   0.853776,
+   0.864767,
+   0.868468
+  ],
+  "wrong_rate": [
+   0.003539,
+   0.004208,
+   0.001383
+  ]
+ },
+ "calm": {
+  "TRACEWISE-DQ": {
+   "answered plainly": 1.0,
+   "with a warning": 0.0,
+   "refused": 0.0,
+   "wrong": 0.0
+  },
+  "First design (S, A, J)": {
+   "answered plainly": 1.0,
+   "with a warning": 0.0,
+   "refused": 0.0,
+   "wrong": 0.0
+  },
+  "Clean, then alarm": {
+   "answered plainly": 0.352296,
+   "with a warning": 0.0,
+   "refused": 0.647704,
+   "wrong": 0.0
+  },
+  "Clean, then answer": {
+   "answered plainly": 1.0,
+   "with a warning": 0.0,
+   "refused": 0.0,
+   "wrong": 0.0
+  },
+  "Dataset alarm": {
+   "answered plainly": 0.352639,
+   "with a warning": 0.0,
+   "refused": 0.647361,
+   "wrong": 0.0
+  },
+  "Plain SQL": {
+   "answered plainly": 1.0,
+   "with a warning": 0.0,
+   "refused": 0.0,
+   "wrong": 0.0
+  },
+  "Always refuse": {
+   "answered plainly": 0.0,
+   "with a warning": 0.0,
+   "refused": 1.0,
+   "wrong": 0.0
+  }
+ },
+ "ranges": {
+  "TRACEWISE-DQ, ranges it shows": {
+   "pairs": 1197.0,
+   "contain the truth": 0.98914,
+   "low": 0.980886,
+   "high": 0.99606,
+   "median width": 0.04547
+  },
+  "TRACEWISE-DQ, all ranges, shown or not": {
+   "pairs": 3260.0,
+   "contain the truth": 0.976074,
+   "low": 0.967762,
+   "high": 0.983612,
+   "median width": 0.006557
+  },
+  "only chance, no bias (B = 1)": {
+   "pairs": 3260.0,
+   "contain the truth": 0.702761,
+   "low": 0.669168,
+   "high": 0.73669,
+   "median width": 0.001406
+  },
+  "first design: lowest to highest world": {
+   "pairs": 3260.0,
+   "contain the truth": 0.757055,
+   "low": 0.711593,
+   "high": 0.801559,
+   "median width": 0.104534
+  }
+ },
+ "outside": {
+  "TRACEWISE-DQ": {
+   "coverage": 0.995392,
+   "wrong_rate": 0.518519,
+   "wrong_low": 0.421801,
+   "wrong_high": 0.620853
+  },
+  "First design (S, A, J)": {
+   "coverage": 1.0,
+   "wrong_rate": 0.520737,
+   "wrong_low": 0.423645,
+   "wrong_high": 0.623377
+  },
+  "Clean, then alarm": {
+   "coverage": 1.0,
+   "wrong_rate": 0.520737,
+   "wrong_low": 0.423645,
+   "wrong_high": 0.623377
+  },
+  "Clean, then answer": {
+   "coverage": 1.0,
+   "wrong_rate": 0.520737,
+   "wrong_low": 0.423645,
+   "wrong_high": 0.623377
+  },
+  "Dataset alarm": {
+   "coverage": 1.0,
+   "wrong_rate": 0.520737,
+   "wrong_low": 0.423645,
+   "wrong_high": 0.623377
+  },
+  "Plain SQL": {
+   "coverage": 1.0,
+   "wrong_rate": 0.520737,
+   "wrong_low": 0.423645,
+   "wrong_high": 0.623377
+  },
+  "Always refuse": {
+   "coverage": 0.0,
+   "wrong_rate": 0.0,
+   "wrong_low": 0.0,
+   "wrong_high": 0.0
+  }
+ },
+ "failures": {
+  "trend, missing_patterned, QUALIFY": 7,
+  "trend, out_of_range, QUALIFY": 2,
+  "trend, mixed, QUALIFY": 2,
+  "trend, missing_random, QUALIFY": 1,
+  "table, missing_patterned, QUALIFY": 1
+ },
+ "delta": {
+  "0.1%": {
+   "plain SQL wrong": 0.62616,
+   "coverage": 0.906329,
+   "wrong_rate": 0.005587,
+   "unneeded_abstain_rate": 0.072235
+  },
+  "1.0%": {
+   "plain SQL wrong": 0.540928,
+   "coverage": 0.906329,
+   "wrong_rate": 0.004655,
+   "unneeded_abstain_rate": 0.071691
+  },
+  "5.0%": {
+   "plain SQL wrong": 0.394937,
+   "coverage": 0.906329,
+   "wrong_rate": 0.002793,
+   "unneeded_abstain_rate": 0.061367
+  }
+ },
+ "llm": {
+  "model": "qwen3:4b-instruct",
+  "questions": 97,
+  "execution_accuracy": [
+   0.886598,
+   0.814433,
+   0.938144
+  ],
+  "accepted_by_rules": 0.979381,
+  "right_if_accepted": 0.905263,
+  "accepted_by_both": 0.804124,
+  "right_if_accepted_by_both": 0.935897,
+  "impossible": 10,
+  "impossible_refused": 10,
+  "impossible_refused_by_both": 10,
+  "impossible_self_check": 10,
+  "impossible_no_sql": 9,
+  "wrong_outputs": 57,
+  "wrong_because_of_the_sql": 52,
+  "wrong_questions": 10
+ },
+ "llm_systems": {
+  "damage touches the question | TRACEWISE-DQ": {
+   "coverage": 0.706329,
+   "wrong_rate": 0.0681,
+   "low": 0.020433,
+   "high": 0.128535,
+   "unneeded_abstain_rate": 0.382353,
+   "score_1": 0.613389,
+   "score_10": 0.1841,
+   "impossible refused": 1.0
+  },
+  "damage touches the question | rules only, no second model": {
+   "coverage": 0.84557,
+   "wrong_rate": 0.085828,
+   "low": 0.036,
+   "high": 0.151679,
+   "unneeded_abstain_rate": 0.178309,
+   "score_1": 0.702929,
+   "score_10": 0.05523,
+   "impossible refused": 1.0
+  },
+  "damage touches the question | gate without intent check": {
+   "coverage": 0.860759,
+   "wrong_rate": 0.105882,
+   "low": 0.051383,
+   "high": 0.17653,
+   "unneeded_abstain_rate": 0.145221,
+   "score_1": 0.679498,
+   "score_10": -0.141423,
+   "impossible refused": 0.9
+  },
+  "damage touches the question | B3 clean, then answer": {
+   "coverage": 1.0,
+   "wrong_rate": 0.398312,
+   "low": 0.330252,
+   "high": 0.465823,
+   "unneeded_abstain_rate": 0.0,
+   "score_1": 0.208368,
+   "score_10": -3.353975,
+   "impossible refused": 0.9
+  },
+  "damage touches the question | B1 self-check": {
+   "coverage": 0.908861,
+   "wrong_rate": 0.61467,
+   "low": 0.53294,
+   "high": 0.695614,
+   "unneeded_abstain_rate": 0.136029,
+   "score_1": -0.198326,
+   "score_10": -5.1841,
+   "impossible refused": 1.0
+  },
+  "damage touches the question | B0 plain text-to-SQL": {
+   "coverage": 1.0,
+   "wrong_rate": 0.623629,
+   "low": 0.547059,
+   "high": 0.700334,
+   "unneeded_abstain_rate": 0.0,
+   "score_1": -0.238494,
+   "score_10": -5.811715,
+   "impossible refused": 0.9
+  },
+  "all pairs | TRACEWISE-DQ": {
+   "coverage": 0.731607,
+   "wrong_rate": 0.063556,
+   "low": 0.018815,
+   "high": 0.11828,
+   "unneeded_abstain_rate": 0.298677,
+   "score_1": 0.640726,
+   "score_10": 0.224693,
+   "impossible refused": 1.0
+  },
+  "all pairs | rules only, no second model": {
+   "coverage": 0.880518,
+   "wrong_rate": 0.081551,
+   "low": 0.034023,
+   "high": 0.142857,
+   "unneeded_abstain_rate": 0.110586,
+   "score_1": 0.738444,
+   "score_10": 0.095963,
+   "impossible refused": 1.0
+  },
+  "all pairs | gate without intent check": {
+   "coverage": 0.901118,
+   "wrong_rate": 0.100588,
+   "low": 0.048263,
+   "high": 0.166557,
+   "unneeded_abstain_rate": 0.077505,
+   "score_1": 0.720304,
+   "score_10": -0.095963,
+   "impossible refused": 0.9
+  },
+  "all pairs | B3 clean, then answer": {
+   "coverage": 1.0,
+   "wrong_rate": 0.304885,
+   "low": 0.245161,
+   "high": 0.367155,
+   "unneeded_abstain_rate": 0.0,
+   "score_1": 0.392627,
+   "score_10": -2.34055,
+   "impossible refused": 0.9
+  },
+  "all pairs | B1 self-check": {
+   "coverage": 0.906416,
+   "wrong_rate": 0.446104,
+   "low": 0.38203,
+   "high": 0.512376,
+   "unneeded_abstain_rate": 0.118147,
+   "score_1": 0.102984,
+   "score_10": -3.514921,
+   "impossible refused": 1.0
+  },
+  "all pairs | B0 plain text-to-SQL": {
+   "coverage": 1.0,
+   "wrong_rate": 0.462036,
+   "low": 0.400468,
+   "high": 0.528647,
+   "unneeded_abstain_rate": 0.0,
+   "score_1": 0.080164,
+   "score_10": -4.059099,
+   "impossible refused": 0.9
+  }
+ },
+ "llm_shares": {
+  "TRACEWISE-DQ": {
+   "correct_answer": 0.4,
+   "correct_qualify": 0.258228,
+   "wrong": 0.048101,
+   "justified_abstain": 0.118143,
+   "unneeded_abstain": 0.175527
+  },
+  "rules only, no second model": {
+   "correct_answer": 0.48692,
+   "correct_qualify": 0.286076,
+   "wrong": 0.072574,
+   "justified_abstain": 0.072574,
+   "unneeded_abstain": 0.081857
+  },
+  "gate without intent check": {
+   "correct_answer": 0.491139,
+   "correct_qualify": 0.278481,
+   "wrong": 0.091139,
+   "justified_abstain": 0.072574,
+   "unneeded_abstain": 0.066667
+  },
+  "B3 clean, then answer": {
+   "correct_answer": 0.601688,
+   "correct_qualify": 0.0,
+   "wrong": 0.398312,
+   "justified_abstain": 0.0,
+   "unneeded_abstain": 0.0
+  },
+  "B1 self-check": {
+   "correct_answer": 0.350211,
+   "correct_qualify": 0.0,
+   "wrong": 0.55865,
+   "justified_abstain": 0.028692,
+   "unneeded_abstain": 0.062447
+  },
+  "B0 plain text-to-SQL": {
+   "correct_answer": 0.376371,
+   "correct_qualify": 0.0,
+   "wrong": 0.623629,
+   "justified_abstain": 0.0,
+   "unneeded_abstain": 0.0
+  }
+ },
+ "judge": {
+  "pairs": 120,
+  "decisions": {
+   "qualify": 59,
+   "abstain": 61
+  },
+  "TRACEWISE-DQ": {
+   "pairs": 120.0,
+   "coverage": 0.916667,
+   "wrong_rate": 0.009091,
+   "unneeded_abstain_rate": 0.05,
+   "qualify_share": 0.275,
+   "unneeded_qualify_rate": 0.1,
+   "score_1": 0.9,
+   "score_10": 0.825,
+   "score_N": -0.091667,
+   "wrong_low": 0.0,
+   "wrong_high": 0.030303
+  },
+  "B4 the model as judge": {
+   "pairs": 120.0,
+   "coverage": 0.491667,
+   "wrong_rate": 0.237288,
+   "unneeded_abstain_rate": 0.483333,
+   "qualify_share": 0.491667,
+   "unneeded_qualify_rate": 0.516667,
+   "score_1": 0.258333,
+   "score_10": -0.791667,
+   "score_N": -13.625,
+   "wrong_low": 0.142857,
+   "wrong_high": 0.33871
+  },
+  "Plain SQL": {
+   "pairs": 120.0,
+   "coverage": 1.0,
+   "wrong_rate": 0.5,
+   "unneeded_abstain_rate": 0.0,
+   "qualify_share": 0.0,
+   "unneeded_qualify_rate": 0.0,
+   "score_1": 0.0,
+   "score_10": -4.5,
+   "score_N": -59.5,
+   "wrong_low": 0.403509,
+   "wrong_high": 0.595238
+  }
+ },
+ "natural": {
+  "taxi": {
+   "rows": 2964624,
+   "repeated rows": 132,
+   "questions": 48,
+   "answered": 0.3541666666666667,
+   "given as a range": 0.3958333333333333,
+   "refused": 0.25,
+   "plain SQL differs": 0.5416666666666666,
+   "of these, refused": 0.3076923076923077,
+   "bad values": {
+    "tpep_pickup_datetime": 1e-05,
+    "PULocationID": 0.00349,
+    "passenger_count": 0.01063,
+    "trip_distance": 0.02038,
+    "fare_amount": 0.01295,
+    "tip_amount": 4e-05,
+    "duplicate rows": 4e-05
+   },
+   "gaps": {
+    "tpep_pickup_datetime": {
+     "missing": 6e-06,
+     "B_seen": 7.14,
+     "strongest": "payment_type",
+     "where": "2",
+     "missing there": 1.4e-05
+    },
+    "PULocationID": {
+     "missing": 0.003495,
+     "B_seen": 1.88,
+     "strongest": "trip_distance",
+     "where": "missing",
+     "missing there": 0.011212
+    },
+    "passenger_count": {
+     "missing": 0.010634,
+     "B_seen": 1.83,
+     "strongest": "payment_type",
+     "where": "3",
+     "missing there": 0.049768
+    },
+    "trip_distance": {
+     "missing": 0.020368,
+     "B_seen": 18.73,
+     "strongest": "payment_type",
+     "where": "3",
+     "missing there": 0.232811
+    },
+    "fare_amount": {
+     "missing": 0.012907,
+     "B_seen": 168.72,
+     "strongest": "payment_type",
+     "where": "4",
+     "missing there": 0.463091
+    },
+    "tip_amount": {
+     "missing": 3.7e-05,
+     "B_seen": 259.59,
+     "strongest": "fare_amount",
+     "where": "missing",
+     "missing there": 0.002666
+    }
+   }
+  },
+  "nyc311": {
+   "rows": 794394,
+   "repeated rows": 0,
+   "questions": 49,
+   "answered": 0.9183673469387755,
+   "given as a range": 0.08163265306122448,
+   "refused": 0.0,
+   "plain SQL differs": 0.02040816326530612,
+   "of these, refused": 0.0,
+   "bad values": {
+    "complaint_type": 0.00159,
+    "borough": 0.00078
+   },
+   "gaps": {
+    "borough": {
+     "missing": 0.000777,
+     "B_seen": 39.32,
+     "strongest": "agency",
+     "where": "TLC",
+     "missing there": 0.018153
+    }
+   }
+  }
+ }
+}
