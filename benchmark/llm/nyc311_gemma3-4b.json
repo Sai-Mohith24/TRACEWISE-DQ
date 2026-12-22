@@ -1,0 +1,1264 @@
+{
+ "CD004": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['borough'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['borough']",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND'",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND'",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND'",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['borough']"
+    ]
+   }
+  ],
+  "seconds": 119.9,
+  "at_once": 4,
+  "self_check": 0.9999992761420113,
+  "second_opinion": 0.8794235178727312
+ },
+ "CD008": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['complaint_type'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['complaint_type']",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent'",
+    "problems": [
+     "group_by of your plan is ['complaint_type'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent'",
+    "problems": [
+     "group_by of your plan is ['complaint_type'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent'",
+    "problems": [
+     "group_by of your plan is ['complaint_type'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   }
+  ],
+  "seconds": 123.0,
+  "at_once": 4,
+  "self_check": 0.9999983778893398,
+  "second_opinion": 0.8578308296792582
+ },
+ "CD003": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['borough'], the SQL groups by []",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'MANHATTAN'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'MANHATTAN'",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'MANHATTAN'",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'MANHATTAN'",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by []"
+    ]
+   }
+  ],
+  "seconds": 125.1,
+  "at_once": 4,
+  "self_check": 0.999998645040469,
+  "second_opinion": 0.8928960813470274
+ },
+ "CD005": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['complaint_type'], the SQL groups by []",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking'",
+    "problems": [
+     "group_by of your plan is ['complaint_type'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking'",
+    "problems": [
+     "group_by of your plan is ['complaint_type'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking'",
+    "problems": [
+     "group_by of your plan is ['complaint_type'], the SQL groups by []"
+    ]
+   }
+  ],
+  "seconds": 127.6,
+  "at_once": 4,
+  "self_check": 0.9999997364765864,
+  "second_opinion": 0.9288050444691118
+ },
+ "CD011": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['agency'], the SQL groups by []",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'DSNY'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'DSNY'",
+    "problems": [
+     "group_by of your plan is ['agency'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['agency']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'DSNY'",
+    "problems": [
+     "group_by of your plan is ['agency'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'DSNY'",
+    "problems": [
+     "group_by of your plan is ['agency'], the SQL groups by []"
+    ]
+   }
+  ],
+  "seconds": 70.4,
+  "at_once": 4,
+  "self_check": 0.9999992692619505,
+  "second_opinion": 0.817484546884513
+ },
+ "CD012": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['borough', 'complaint_type']",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND complaint_type = 'Noise - Residential'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND complaint_type = 'Noise - Residential'",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['borough', 'complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND complaint_type = 'Noise - Residential'",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND complaint_type = 'Noise - Residential'",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['borough', 'complaint_type']"
+    ]
+   }
+  ],
+  "seconds": 85.9,
+  "at_once": 4,
+  "self_check": 0.9999993622382621,
+  "second_opinion": 0.8005653096590905
+ },
+ "CD016": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['borough', 'complaint_type']",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' AND complaint_type = 'Street Condition'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' AND borough = 'STATEN ISLAND'",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['borough', 'complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' AND complaint_type = 'Street Condition'",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' AND complaint_type = 'Street Condition'",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['borough', 'complaint_type']"
+    ]
+   }
+  ],
+  "seconds": 94.8,
+  "at_once": 4,
+  "self_check": 0.9999997159967566,
+  "second_opinion": 0.6344902176920163
+ },
+ "CD014": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND complaint_type = 'HEAT/HOT WATER'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND complaint_type = 'HEAT/HOT WATER'",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['borough', 'complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND complaint_type = 'HEAT/HOT WATER'",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND complaint_type = 'HEAT/HOT WATER'",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by []"
+    ]
+   }
+  ],
+  "seconds": 129.3,
+  "at_once": 4,
+  "self_check": 0.9999995501348979,
+  "second_opinion": 0.7738691870366338
+ },
+ "CD017": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['agency', 'borough'], the SQL groups by []",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'MANHATTAN' AND agency = 'NYPD'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'MANHATTAN' AND agency = 'NYPD'",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'borough']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'MANHATTAN' AND agency = 'NYPD'",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'MANHATTAN' AND agency = 'NYPD'",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by []"
+    ]
+   }
+  ],
+  "seconds": 111.2,
+  "at_once": 4,
+  "self_check": 0.9999987309415935,
+  "second_opinion": 0.8399139117091452
+ },
+ "CD019": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['created_date'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['created_date']",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE date_trunc('month', created_date) = '2024-02-01'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE date_trunc('month', created_date) = '2024-02-01'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE date_trunc('month', created_date) = '2024-02-01'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE date_trunc('month', created_date) = '2024-02-01'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   }
+  ],
+  "seconds": 107.8,
+  "at_once": 4,
+  "self_check": 0.9999855527318621,
+  "second_opinion": 0.04092272532735864
+ },
+ "CD026": {
+  "ok": true,
+  "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 GROUP BY hour(created_date)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 GROUP BY hour(created_date)",
+    "problems": []
+   }
+  ],
+  "seconds": 24.4,
+  "at_once": 4,
+  "self_check": 0.9999980091626023,
+  "second_opinion": 0.40470345609595476
+ },
+ "CD020": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE dayofweek(created_date) IN (1, 7)",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE dayofweek(created_date) IN (1, 7)",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE dayofweek(created_date) IN (1, 7)",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE dayofweek(created_date) IN (1, 7)",
+    "problems": []
+   }
+  ],
+  "seconds": 111.1,
+  "at_once": 4,
+  "self_check": 0.999976246994213,
+  "second_opinion": 0.4343667199017779
+ },
+ "CD033": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' GROUP BY borough",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' GROUP BY borough",
+    "problems": []
+   }
+  ],
+  "seconds": 27.2,
+  "at_once": 4,
+  "self_check": 0.9999998568272491,
+  "second_opinion": 0.5183259847231806
+ },
+ "CD024": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' AND dayofweek(created_date) IN (1, 7)",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' AND dayofweek(created_date) IN (1, 7)",
+    "problems": [
+     "group_by of your plan is ['complaint_type', 'created_date'], the SQL groups by []",
+     "filter_columns of your plan is ['borough', 'complaint_type'], the SQL filters on ['complaint_type', 'created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' AND dayofweek(created_date) IN (1, 7)",
+    "problems": [
+     "filter_columns of your plan is ['created_date'], the SQL filters on ['complaint_type', 'created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' AND dayofweek(created_date) IN (1, 7)",
+    "problems": []
+   }
+  ],
+  "seconds": 107.1,
+  "at_once": 4,
+  "self_check": 0.9999636055087723,
+  "second_opinion": 0.3939583876557543
+ },
+ "CD028": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY borough ORDER BY v DESC",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY borough",
+    "problems": [
+     "order of your plan is desc, in the SQL it is none"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY borough ORDER BY v DESC",
+    "problems": []
+   }
+  ],
+  "seconds": 66.6,
+  "at_once": 4,
+  "self_check": 0.9999997692745453,
+  "second_opinion": 0.31214817906042786
+ },
+ "CD034": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY borough",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY borough",
+    "problems": []
+   }
+  ],
+  "seconds": 35.0,
+  "at_once": 4,
+  "self_check": 0.9999994015568856,
+  "second_opinion": 0.48579651844487765
+ },
+ "CD030": {
+  "ok": true,
+  "sql": "SELECT borough AS g, complaint_type AS v, COUNT(*) AS r FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough, complaint_type ORDER BY v DESC",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, complaint_type AS v, COUNT(*) AS r FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough, complaint_type ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, complaint_type AS v, COUNT(*) AS r FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough, complaint_type ORDER BY v DESC",
+    "problems": []
+   }
+  ],
+  "seconds": 78.4,
+  "at_once": 4,
+  "self_check": 0.9999156974892232,
+  "second_opinion": 0.15516169360094023
+ },
+ "CD040": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE hour(created_date) >= 0 AND hour(created_date) < 5 GROUP BY borough",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE hour(created_date) >= 0 AND hour(created_date) < 5 GROUP BY borough",
+    "problems": []
+   }
+  ],
+  "seconds": 30.0,
+  "at_once": 4,
+  "self_check": 0.9999952098560411,
+  "second_opinion": 0.1756001341617162
+ },
+ "CD041": {
+  "ok": true,
+  "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BROOKLYN' GROUP BY hour(created_date)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BROOKLYN' GROUP BY hour(created_date)",
+    "problems": []
+   }
+  ],
+  "seconds": 30.3,
+  "at_once": 4,
+  "self_check": 0.9999969566181063,
+  "second_opinion": 0.3395846373500365
+ },
+ "CD044": {
+  "ok": true,
+  "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY hour(created_date)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY hour(created_date)",
+    "problems": []
+   }
+  ],
+  "seconds": 29.5,
+  "at_once": 4,
+  "self_check": 0.9999982126448109,
+  "second_opinion": 0.4022323794724457
+ },
+ "CD035": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'HPD' GROUP BY borough",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'HPD' GROUP BY borough",
+    "problems": [
+     "filter_columns of your plan is ['agency', 'created_date'], the SQL filters on ['agency']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'HPD' GROUP BY borough",
+    "problems": []
+   }
+  ],
+  "seconds": 78.6,
+  "at_once": 4,
+  "self_check": 0.9999983830723256,
+  "second_opinion": 0.48683487655195223
+ },
+ "CD045": {
+  "ok": true,
+  "sql": "SELECT dayofweek(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY dayofweek(created_date)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY dayofweek(created_date)",
+    "problems": []
+   }
+  ],
+  "seconds": 33.7,
+  "at_once": 4,
+  "self_check": 0.9999138101589565,
+  "second_opinion": 0.24575772495992212
+ },
+ "CD046": {
+  "ok": true,
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type",
+    "problems": []
+   }
+  ],
+  "seconds": 35.9,
+  "at_once": 4,
+  "self_check": 0.9999742257803299,
+  "second_opinion": 0.18656839138763104
+ },
+ "CD050": {
+  "ok": true,
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC LIMIT 5",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC LIMIT 5",
+    "problems": []
+   }
+  ],
+  "seconds": 49.2,
+  "at_once": 4,
+  "self_check": 0.9999995583386424,
+  "second_opinion": 0.41121860538655153
+ },
+ "CD052": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 GROUP BY borough ORDER BY v ASC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 GROUP BY borough ORDER BY v ASC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 36.4,
+  "at_once": 4,
+  "self_check": 0.9999922930142673,
+  "second_opinion": 0.13257400228803431
+ },
+ "CD048": {
+  "ok": true,
+  "sql": "SELECT dayofweek(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY dayofweek(created_date)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY dayofweek(created_date)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency']"
+    ]
+   },
+   {
+    "sql": "SELECT dayofweek(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY dayofweek(created_date)",
+    "problems": []
+   }
+  ],
+  "seconds": 82.5,
+  "at_once": 4,
+  "self_check": 0.9999039409018149,
+  "second_opinion": 0.2629451989760399
+ },
+ "CD053": {
+  "ok": true,
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 27.8,
+  "at_once": 4,
+  "self_check": 0.9999992792639394,
+  "second_opinion": 0.451261291967018
+ },
+ "CD047": {
+  "ok": true,
+  "sql": "SELECT CASE WHEN hour(created_date) BETWEEN 0 AND 5 THEN 'night' WHEN hour(created_date) BETWEEN 6 AND 11 THEN 'morning' WHEN hour(created_date) BETWEEN 12 AND 17 THEN 'afternoon' WHEN hour(created_date) BETWEEN 18 AND 23 THEN 'evening' ELSE 'other' END AS g, COUNT(*) AS v FROM nyc311 GROUP BY g",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 GROUP BY hour(created_date)",
+    "problems": [
+     "the question mentions 5, the SQL does not",
+     "the question mentions 6, the SQL does not",
+     "the question mentions 11, the SQL does not",
+     "the question mentions 12, the SQL does not",
+     "the question mentions 17, the SQL does not",
+     "the question mentions 18, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT CASE WHEN hour(created_date) BETWEEN 0 AND 5 THEN 'night' WHEN hour(created_date) BETWEEN 6 AND 11 THEN 'morning' WHEN hour(created_date) BETWEEN 12 AND 17 THEN 'afternoon' WHEN hour(created_date) BETWEEN 18 AND 23 THEN 'evening' ELSE 'other' END AS g, COUNT(*) AS v FROM nyc311 GROUP BY g",
+    "problems": []
+   }
+  ],
+  "seconds": 112.8,
+  "at_once": 4,
+  "self_check": 0.9995748330458198,
+  "second_opinion": 0.09096790622704737
+ },
+ "CD056": {
+  "ok": true,
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 31.6,
+  "at_once": 4,
+  "self_check": 0.9999997438550015,
+  "second_opinion": 0.526356008707901
+ },
+ "CD054": {
+  "ok": true,
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 65.0,
+  "at_once": 4,
+  "self_check": 0.9999982450006317,
+  "second_opinion": 0.5190715874947981
+ },
+ "CD057": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 57.0,
+  "at_once": 4,
+  "self_check": 0.9999978562384222,
+  "second_opinion": 0.053533222916504336
+ },
+ "CD063": {
+  "ok": true,
+  "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY hour(created_date) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY hour(created_date) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 43.9,
+  "at_once": 4,
+  "self_check": 0.9999976343753841,
+  "second_opinion": 0.2623626464198562
+ },
+ "CD064": {
+  "ok": true,
+  "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 GROUP BY created_date ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 GROUP BY created_date ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 37.4,
+  "at_once": 4,
+  "self_check": 0.9999966204012961,
+  "second_opinion": 0.18692999894648074
+ },
+ "CD058": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 68.8,
+  "at_once": 4,
+  "self_check": 0.99999803263281,
+  "second_opinion": 0.09887146880368652
+ },
+ "CD066": {
+  "ok": true,
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE hour(created_date) BETWEEN 0 AND 5 GROUP BY complaint_type ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE hour(created_date) BETWEEN 0 AND 5 GROUP BY created_date ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE hour(created_date) BETWEEN 0 AND 5 GROUP BY complaint_type ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 84.7,
+  "at_once": 4,
+  "self_check": 3.2908910571234934e-07,
+  "second_opinion": 0.13970253004850894
+ },
+ "CD071": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('MANHATTAN', 'BROOKLYN') AND complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by ['borough']",
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']",
+     "the question mentions BROOKLYN, the SQL does not",
+     "the question mentions MANHATTAN, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('MANHATTAN', 'BROOKLYN') AND complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 74.9,
+  "at_once": 4,
+  "self_check": 0.9999978308489677,
+  "second_opinion": 0.2480841289399331
+ },
+ "CD073": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('MANHATTAN', 'BROOKLYN') AND complaint_type = 'Rodent' GROUP BY borough ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['borough', 'complaint_type'], the SQL groups by ['borough']",
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']",
+     "the question mentions BROOKLYN, the SQL does not",
+     "the question mentions MANHATTAN, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('MANHATTAN', 'BROOKLYN') AND complaint_type = 'Rodent' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 73.4,
+  "at_once": 4,
+  "self_check": 0.9999977258575025,
+  "second_opinion": 0.10018893454510844
+ },
+ "CD069": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'QUEENS') GROUP BY borough ORDER BY v DESC LIMIT 1",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the question mentions BROOKLYN, the SQL does not",
+     "the question mentions QUEENS, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'QUEENS') GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'QUEENS') GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 98.0,
+  "at_once": 4,
+  "self_check": 0.9999980634888735,
+  "second_opinion": 0.2530761147123536
+ },
+ "CD074": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "the question mentions Illegal Parking, the SQL does not; the question mentions HEAT/HOT WATER, the SQL does not",
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC LIMIT 1",
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the question mentions Illegal Parking, the SQL does not",
+     "the question mentions HEAT/HOT WATER, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type IN ('Illegal Parking', 'HEAT/HOT WATER') GROUP BY complaint_type ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the question mentions Illegal Parking, the SQL does not",
+     "the question mentions HEAT/HOT WATER, the SQL does not"
+    ]
+   }
+  ],
+  "seconds": 100.1,
+  "at_once": 4,
+  "self_check": 0.9999984885240644,
+  "second_opinion": 0.2960989725717119
+ },
+ "CD078": {
+  "ok": true,
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND agency IN ('NYPD', 'HPD') GROUP BY agency ORDER BY v DESC LIMIT 1",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BROOKLYN' GROUP BY agency ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by ['agency']",
+     "filter_columns of your plan is [], the SQL filters on ['borough']",
+     "the question mentions NYPD, the SQL does not",
+     "the question mentions HPD, the SQL does not",
+     "the question mentions BRONX, the SQL does not",
+     "the SQL filters on 'BROOKLYN', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND agency IN ('NYPD', 'HPD') GROUP BY agency ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by ['agency']"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND agency IN ('NYPD', 'HPD') GROUP BY agency ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 110.0,
+  "at_once": 4,
+  "self_check": 1.0091483632977674e-07,
+  "second_opinion": 0.07398821072355748
+ },
+ "CD079": {
+  "ok": true,
+  "sql": "SELECT month(created_date) AS g, COUNT(*) AS v FROM nyc311 GROUP BY month(created_date) ORDER BY v DESC LIMIT 1",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']",
+     "order of your plan is desc, in the SQL it is none",
+     "limit of your plan is 1, in the SQL it is missing"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 GROUP BY month(created_date) ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   },
+   {
+    "sql": "SELECT month(created_date) AS g, COUNT(*) AS v FROM nyc311 GROUP BY month(created_date) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 118.9,
+  "at_once": 4,
+  "self_check": 0.9188361999282749,
+  "second_opinion": 0.14440955449963405
+ },
+ "CD080": {
+  "ok": true,
+  "sql": "SELECT month(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-02-29 23:59:59' GROUP BY month(created_date) ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-02-29 23:59:59' GROUP BY created_date ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['complaint_type', 'created_date'], the SQL groups by ['created_date']",
+     "filter_columns of your plan is ['created_date'], the SQL filters on ['complaint_type', 'created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT month(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-02-29 23:59:59' GROUP BY month(created_date) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 127.4,
+  "at_once": 4,
+  "self_check": 0.9999673820558312,
+  "second_opinion": 0.13329771724593195
+ },
+ "CD083": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['created_date'], the SQL groups by []",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-01-01' AND created_date <= '2024-03-31'",
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "plan wants sum, SQL has ['count']",
+     "measure count is not aggregated"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, SUM(1) AS v FROM nyc311 WHERE created_date >= '2024-01-01' AND created_date <= '2024-03-31' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['created_date']",
+     "the question asks for a number of rows, the SQL does not count"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-01-01' AND created_date <= '2024-03-31'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []"
+    ]
+   }
+  ],
+  "seconds": 143.3,
+  "at_once": 4,
+  "self_check": 0.9999341824186215,
+  "second_opinion": 0.06318246169770282
+ },
+ "CD086": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "plan wants sum, SQL has ['count']; measure count is not aggregated",
+  "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' AND created_date >= '2024-01-01' AND created_date <= '2024-03-31' GROUP BY date_trunc('week', created_date)",
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' AND created_date >= '2024-01-01' AND created_date <= '2024-03-31' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "plan wants sum, SQL has ['count']",
+     "measure count is not aggregated",
+     "group_by of your plan is ['sold_at'], the SQL groups by ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' AND created_date >= '2024-01-01' AND created_date <= '2024-03-31' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "plan wants sum, SQL has ['count']",
+     "measure count is not aggregated"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' AND created_date >= '2024-01-01' AND created_date <= '2024-03-31' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "plan wants sum, SQL has ['count']",
+     "measure count is not aggregated"
+    ]
+   }
+  ],
+  "seconds": 173.0,
+  "at_once": 4,
+  "self_check": 0.9999930124644963,
+  "second_opinion": 0.34529660978278104
+ },
+ "CD089": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "measure count is not aggregated; group_by of your plan is ['created_date'], the SQL groups by []; filter_columns of your plan is ['borough'], the SQL filters on ['borough', 'created_date']",
+  "sql": "SELECT SUM(COUNT(*)) AS v FROM nyc311 WHERE borough = 'QUEENS' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59'",
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "plan wants sum, SQL has ['count']",
+     "measure count is not aggregated",
+     "filter_columns of your plan is ['borough'], the SQL filters on ['borough', 'created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT SUM(COUNT(*)) AS v FROM nyc311 WHERE borough = 'QUEENS' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT SUM(COUNT(*)) AS v FROM nyc311 WHERE borough = 'QUEENS' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59'",
+    "problems": [
+     "measure count is not aggregated",
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is ['borough'], the SQL filters on ['borough', 'created_date']"
+    ]
+   }
+  ],
+  "seconds": 162.3,
+  "at_once": 4,
+  "self_check": 0.999986564042872,
+  "second_opinion": 0.026601551507011763
+ },
+ "CD084": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "measure count is not aggregated; group_by of your plan is ['created_date'], the SQL groups by []; filter_columns of your plan is ['complaint_type', 'created_date'], the SQL filters on []",
+  "sql": "SELECT SUM(v) AS v FROM (SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59' GROUP BY g) AS sub",
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "plan wants sum, SQL has ['count']",
+     "measure count is not aggregated",
+     "filter_columns of your plan is ['complaint_type'], the SQL filters on ['complaint_type', 'created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT SUM(v) AS v FROM (SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59' GROUP BY g) AS sub",
+    "problems": [
+     "measure count is not aggregated",
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is ['complaint_type', 'created_date'], the SQL filters on []"
+    ]
+   },
+   {
+    "sql": "SELECT SUM(v) AS v FROM (SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59' GROUP BY g) AS sub",
+    "problems": [
+     "measure count is not aggregated",
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is ['complaint_type', 'created_date'], the SQL filters on []"
+    ]
+   }
+  ],
+  "seconds": 204.9,
+  "at_once": 4,
+  "self_check": 0.9999953040441386,
+  "second_opinion": 0.12341774157267062
+ },
+ "CD090": {
+  "ok": true,
+  "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date >= '2024-01-01' AND created_date <= '2024-03-31' GROUP BY created_date",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date >= '2024-01-01' AND created_date <= '2024-03-31' GROUP BY created_date",
+    "problems": [
+     "filter_columns of your plan is ['complaint_type'], the SQL filters on ['complaint_type', 'created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND created_date >= '2024-01-01' AND created_date <= '2024-03-31' GROUP BY created_date",
+    "problems": []
+   }
+  ],
+  "seconds": 88.4,
+  "at_once": 4,
+  "self_check": 0.9999851824907764,
+  "second_opinion": 0.35044791615246085
+ },
+ "CX02": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about satisfaction",
+  "tries": [],
+  "seconds": 17.6,
+  "at_once": 4
+ },
+ "CD091": {
+  "ok": true,
+  "sql": "SELECT date_trunc('month', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY date_trunc('month', created_date)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('month', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY date_trunc('month', created_date)",
+    "problems": []
+   }
+  ],
+  "seconds": 32.7,
+  "at_once": 4,
+  "self_check": 0.9999581794557878,
+  "second_opinion": 0.2067559259391022
+ },
+ "CX04": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about staff members",
+  "tries": [],
+  "seconds": 18.8,
+  "at_once": 4
+ },
+ "CD094": {
+  "ok": true,
+  "sql": "SELECT month(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59' GROUP BY month(created_date)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT month(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59' GROUP BY month(created_date)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type', 'created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT month(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' AND created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 23:59:59' GROUP BY month(created_date)",
+    "problems": []
+   }
+  ],
+  "seconds": 106.1,
+  "at_once": 4,
+  "self_check": 0.9999919673434432,
+  "second_opinion": 0.31248152423534203
+ },
+ "CX10": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'BRONX') AND complaint_type = 'Noise' GROUP BY borough, complaint_type ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'BRONX') AND complaint_type = 'Noise' GROUP BY borough, complaint_type ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['borough', 'complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'BRONX') AND complaint_type = 'Noise' GROUP BY borough, complaint_type ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 81.7,
+  "at_once": 4,
+  "self_check": 0.9752755136634652,
+  "second_opinion": 0.04354396769590633
+ },
+ "CX06": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['borough']",
+  "sql": "SELECT borough, complaint_type, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY borough, complaint_type ORDER BY v DESC LIMIT 1",
+  "tries": [
+   {
+    "sql": "SELECT borough, complaint_type FROM nyc311 WHERE borough = 'QUEENS' GROUP BY borough, complaint_type",
+    "problems": [
+     "plan wants count, SQL has no aggregate",
+     "filter_columns of your plan is [], the SQL filters on ['borough']",
+     "order of your plan is desc, in the SQL it is none"
+    ]
+   },
+   {
+    "sql": "SELECT borough, complaint_type, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' AND complaint_type = 'Illegal Parking' GROUP BY borough, complaint_type ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the SQL filters on 'Illegal Parking', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough, complaint_type, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY borough, complaint_type ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['borough']"
+    ]
+   }
+  ],
+  "seconds": 107.2,
+  "at_once": 4,
+  "self_check": 0.40163912408177294,
+  "second_opinion": 0.06557552171500013
+ },
+ "CX08": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['created_date'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['created_date']",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date BETWEEN '2024-12-01 00:00:00' AND '2024-12-31 23:59:59'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date BETWEEN '2024-12-01 00:00:00' AND '2024-12-31 23:59:59'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date BETWEEN '2024-12-01 00:00:00' AND '2024-12-31 23:59:59'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date BETWEEN '2024-12-01 00:00:00' AND '2024-12-31 23:59:59'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   }
+  ],
+  "seconds": 114.6,
+  "at_once": 4,
+  "self_check": 0.9999874548389156,
+  "second_opinion": 0.14062492996403103
+ }
+}
