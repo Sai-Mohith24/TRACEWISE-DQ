@@ -1,0 +1,35 @@
+{
+ "refused": 169,
+ "with_suggestion": 0.2781,
+ "right": [
+  0.9574,
+  0.85,
+  1.0
+ ],
+ "by_change": {
+  "every group with its range, without choosing a winner": {
+   "size": 14,
+   "mean": 0.8571428571428571
+  },
+  "only the top k": {
+   "size": 15,
+   "mean": 1.0
+  },
+  "per month instead of per day": {
+   "size": 8,
+   "mean": 1.0
+  },
+  "per week instead of per day": {
+   "size": 1,
+   "mean": 1.0
+  },
+  "the average instead of the total": {
+   "size": 2,
+   "mean": 1.0
+  },
+  "without one condition": {
+   "size": 7,
+   "mean": 1.0
+  }
+ }
+}
