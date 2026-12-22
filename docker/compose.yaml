@@ -58,7 +58,7 @@ services:
     depends_on: [master, namenode, mongo]
     ports: ["127.0.0.1:8888:8888", "127.0.0.1:7860:7860"]
     environment:
-      JUPYTER_TOKEN: ${JUPYTER_TOKEN:-tracewise}
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN:-}     # empty: Jupyter makes a new secret at every start. With a fixed, known one, any website you visit could use this server
       TRACEWISE_MASTER: spark://master:7077
       TRACEWISE_DATA: hdfs://namenode:9000/tracewise
       TRACEWISE_MONGO: mongodb://mongo:27017
