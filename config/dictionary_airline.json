@@ -1,0 +1,169 @@
+{
+  "dataset": "airline",
+  "table": "airline",
+  "source": "US Bureau of Transportation Statistics, Reporting Carrier On-Time Performance, January and February 2024",
+  "duplicate_key": [
+    "scheduled_departure",
+    "carrier",
+    "flight_number",
+    "origin",
+    "dest"
+  ],
+  "duplicate_needs": [
+    "scheduled_departure",
+    "carrier",
+    "origin"
+  ],
+  "note": "Held-out test data. Delay causes are only reported when a flight arrives 15 minutes late or more (14 CFR 234.4), so an empty cause is normal and is never filled.",
+  "columns": {
+    "scheduled_departure": {
+      "role": "time",
+      "min": "2024-01-01 00:00:00",
+      "max": "2024-02-29 23:59:59",
+      "note": "planned departure, in the local time of the departure airport"
+    },
+    "carrier": {
+      "role": "text",
+      "canonical": [
+        "AA",
+        "AS",
+        "B6",
+        "DL",
+        "F9",
+        "G4",
+        "HA",
+        "MQ",
+        "NK",
+        "OH",
+        "OO",
+        "UA",
+        "WN",
+        "YX",
+        "9E"
+      ],
+      "note": "airline code: AA American, AS Alaska, B6 JetBlue, DL Delta, F9 Frontier, G4 Allegiant, HA Hawaiian, MQ Envoy, NK Spirit, OH PSA, OO SkyWest, UA United, WN Southwest, YX Republic, 9E Endeavor"
+    },
+    "flight_number": {
+      "role": "code",
+      "note": "flight number"
+    },
+    "origin": {
+      "role": "text",
+      "note": "departure airport, 3-letter code"
+    },
+    "dest": {
+      "role": "text",
+      "note": "arrival airport, 3-letter code"
+    },
+    "dep_delay": {
+      "role": "number",
+      "min": -120,
+      "max": 3000,
+      "note": "minutes late at departure, negative means early; empty for cancelled flights",
+      "null_meaning": "not_applicable",
+      "null_ok_when": "cancelled = 1"
+    },
+    "arr_delay": {
+      "role": "number",
+      "min": -150,
+      "max": 3000,
+      "note": "minutes late at arrival, negative means early; empty for cancelled and diverted flights",
+      "null_meaning": "not_applicable",
+      "null_ok_when": "cancelled = 1 OR diverted = 1"
+    },
+    "distance": {
+      "role": "number",
+      "min": 20,
+      "max": 6000,
+      "note": "miles between the two airports"
+    },
+    "taxi_out": {
+      "role": "number",
+      "min": 1,
+      "max": 240,
+      "note": "minutes from leaving the gate to take-off",
+      "null_meaning": "not_applicable",
+      "null_ok_when": "cancelled = 1"
+    },
+    "air_time": {
+      "role": "number",
+      "min": 5,
+      "max": 900,
+      "note": "minutes in the air",
+      "null_meaning": "not_applicable",
+      "null_ok_when": "cancelled = 1 OR diverted = 1"
+    },
+    "cancelled": {
+      "role": "code",
+      "min": 0,
+      "max": 1,
+      "note": "1 if the flight was cancelled, otherwise 0",
+      "names": {
+        "0": "not cancelled",
+        "1": "cancelled"
+      }
+    },
+    "diverted": {
+      "role": "code",
+      "min": 0,
+      "max": 1,
+      "note": "1 if the flight landed at another airport, otherwise 0",
+      "names": {
+        "0": "not diverted",
+        "1": "diverted"
+      }
+    },
+    "carrier_delay": {
+      "role": "number",
+      "min": 0,
+      "max": 3000,
+      "note": "minutes of delay caused by the airline; only filled in when the arrival is 15 minutes late or more",
+      "null_meaning": "not_applicable",
+      "null_ok_when": "arr_delay < 15 OR cancelled = 1 OR diverted = 1"
+    },
+    "weather_delay": {
+      "role": "number",
+      "min": 0,
+      "max": 3000,
+      "note": "minutes of delay caused by weather; only filled in when the arrival is 15 minutes late or more",
+      "null_meaning": "not_applicable",
+      "null_ok_when": "arr_delay < 15 OR cancelled = 1 OR diverted = 1"
+    }
+  },
+  "evaluation": {
+    "hot": [
+      [
+        "arr_delay",
+        "carrier"
+      ],
+      [
+        "origin",
+        "dep_delay"
+      ],
+      [
+        "scheduled_departure",
+        "arr_delay"
+      ],
+      [
+        "carrier",
+        "distance"
+      ],
+      [
+        "dep_delay",
+        "scheduled_departure"
+      ],
+      [
+        "distance",
+        "origin"
+      ]
+    ],
+    "cold": [
+      "taxi_out",
+      "air_time"
+    ],
+    "group": [
+      "carrier",
+      "WN"
+    ]
+  }
+}

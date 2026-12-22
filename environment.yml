@@ -3,16 +3,15 @@ channels: [conda-forge]
 dependencies:
   - python=3.12
   - openjdk=17
-  - jupyterlab
-  - ipykernel
   - pip
-  - pip:
+  - pip:                       # the package versions that all results were made with
       - pyspark==4.3.0
-      - pandas>=2.2,<3
+      - pandas==2.3.3
       - pyarrow>=18
       - sqlglot==30.41.0
-      - numpy
-      - matplotlib
-      - pymongo
-      - gradio
-      - nbstripout
+      - numpy>=2
+      - matplotlib==3.11.2
+      - gradio==6.34.0
+      - pymongo==4.*
+      - jupyterlab==4.*
+      - ipykernel
