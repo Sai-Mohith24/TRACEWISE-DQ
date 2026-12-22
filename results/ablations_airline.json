@@ -1,0 +1,133 @@
+{
+ "pairs": 1040,
+ "variants": {
+  "full gate": {
+   "coverage": 0.792308,
+   "wrong rate": 0.020631,
+   "low": 0.009877,
+   "high": 0.032847,
+   "refused without need": 0.100917,
+   "score_10": 0.6125,
+   "answered plainly when damage is elsewhere": 1.0
+  },
+  "no relevance filter": {
+   "coverage": 0.630769,
+   "wrong rate": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "refused without need": 0.26789,
+   "score_10": 0.630769,
+   "answered plainly when damage is elsewhere": 0.423684
+  },
+  "chance only (B = 1)": {
+   "coverage": 0.955769,
+   "wrong rate": 0.140845,
+   "low": 0.109125,
+   "high": 0.175635,
+   "refused without need": 0.018349,
+   "score_10": -0.525,
+   "answered plainly when damage is elsewhere": 1.0
+  },
+  "no pattern test, trusting": {
+   "coverage": 0.885577,
+   "wrong rate": 0.057546,
+   "low": 0.041445,
+   "high": 0.075078,
+   "refused without need": 0.042202,
+   "score_10": 0.325,
+   "answered plainly when damage is elsewhere": 1.0
+  },
+  "no pattern test, cautious": {
+   "coverage": 0.709615,
+   "wrong rate": 0.017615,
+   "low": 0.008696,
+   "high": 0.028129,
+   "refused without need": 0.177982,
+   "score_10": 0.572115,
+   "answered plainly when damage is elsewhere": 1.0
+  },
+  "pattern hidden": {
+   "coverage": 0.792308,
+   "wrong rate": 0.020631,
+   "low": 0.009877,
+   "high": 0.032847,
+   "refused without need": 0.100917,
+   "score_10": 0.6125,
+   "answered plainly when damage is elsewhere": 1.0
+  },
+  "guessed thresholds": {
+   "coverage": 0.728846,
+   "wrong rate": 0.01715,
+   "low": 0.006536,
+   "high": 0.02953,
+   "refused without need": 0.119266,
+   "score_10": 0.591346,
+   "answered plainly when damage is elsewhere": 1.0
+  },
+  "first design, K = 2": {
+   "coverage": 0.802885,
+   "wrong rate": 0.227545,
+   "low": 0.177508,
+   "high": 0.282297,
+   "refused without need": 0.00367,
+   "score_10": -1.206731,
+   "answered plainly when damage is elsewhere": 1.0
+  },
+  "first design, K = 4": {
+   "coverage": 0.7,
+   "wrong rate": 0.144231,
+   "low": 0.106354,
+   "high": 0.1875,
+   "refused without need": 0.036697,
+   "score_10": -0.410577,
+   "answered plainly when damage is elsewhere": 1.0
+  },
+  "first design, K = all": {
+   "coverage": 0.675962,
+   "wrong rate": 0.119488,
+   "low": 0.083906,
+   "high": 0.159509,
+   "refused without need": 0.051376,
+   "score_10": -0.2125,
+   "answered plainly when damage is elsewhere": 1.0
+  }
+ },
+ "repairs": {
+  "without duplicates": {
+   "pairs": 600.0,
+   "coverage, full": 0.891667,
+   "coverage, without": 0.895,
+   "wrong, full": 0.02243,
+   "wrong, without": 0.385475,
+   "score_10, full": 0.671667,
+   "score_10, without": -2.9
+  },
+  "without labels": {
+   "pairs": 386.0,
+   "coverage, full": 0.831606,
+   "coverage, without": 0.831606,
+   "wrong, full": 0.037383,
+   "wrong, without": 0.168224,
+   "score_10, full": 0.489637,
+   "score_10, without": -0.707254
+  },
+  "without ranges": {
+   "pairs": 385.0,
+   "coverage, full": 0.72987,
+   "coverage, without": 0.81039,
+   "wrong, full": 0.046263,
+   "wrong, without": 0.291667,
+   "score_10, full": 0.358442,
+   "score_10, without": -1.78961
+  },
+  "without codes": {
+   "pairs": 569.0,
+   "coverage, full": 0.688928,
+   "coverage, without": 0.688928,
+   "wrong, full": 0.040816,
+   "wrong, without": 0.040816,
+   "score_10, full": 0.379613,
+   "score_10, without": 0.379613
+  }
+ }
+}
