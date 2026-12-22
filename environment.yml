@@ -1,0 +1,18 @@
+name: tracewise
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - openjdk=17
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      - pyspark==4.3.0
+      - pandas>=2.2,<3
+      - pyarrow>=18
+      - sqlglot==30.41.0
+      - numpy
+      - matplotlib
+      - pymongo
+      - gradio
+      - nbstripout

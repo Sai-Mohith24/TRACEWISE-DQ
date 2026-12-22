@@ -1,0 +1,122 @@
+[
+  {
+    "dataset": "taxi",
+    "id": "T01",
+    "question": "Average fare",
+    "gold_sql": "SELECT AVG(fare_amount) FROM taxi",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "taxi",
+    "id": "T02",
+    "question": "Average trip distance for card payments",
+    "gold_sql": "SELECT AVG(trip_distance) FROM taxi WHERE payment_type = 1",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "taxi",
+    "id": "T03",
+    "question": "Total recorded fares",
+    "gold_sql": "SELECT SUM(fare_amount) FROM taxi",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "taxi",
+    "id": "T04",
+    "question": "Number of cash trips",
+    "gold_sql": "SELECT COUNT(*) FROM taxi WHERE payment_type = 2",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "taxi",
+    "id": "T05",
+    "question": "Average fare by payment type",
+    "gold_sql": "SELECT payment_type, AVG(fare_amount) AS v FROM taxi GROUP BY payment_type",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "taxi",
+    "id": "T06",
+    "question": "Trips by hour of day",
+    "gold_sql": "SELECT hour(tpep_pickup_datetime) AS hr, COUNT(*) AS v FROM taxi GROUP BY hour(tpep_pickup_datetime)",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "taxi",
+    "id": "T07",
+    "question": "Which pickup zone has the most trips?",
+    "gold_sql": "SELECT PULocationID, COUNT(*) AS v FROM taxi GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "taxi",
+    "id": "T08",
+    "question": "Which payment type has the highest average fare?",
+    "gold_sql": "SELECT payment_type, AVG(fare_amount) AS v FROM taxi GROUP BY payment_type ORDER BY v DESC LIMIT 1",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "taxi",
+    "id": "T09",
+    "question": "Are weekend fares higher than weekday fares?",
+    "gold_sql": "SELECT dayofweek(tpep_pickup_datetime) IN (1, 7) AS weekend, AVG(fare_amount) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime) IN (1, 7) ORDER BY v DESC LIMIT 1",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "taxi",
+    "id": "T10",
+    "question": "Average distance of trips with a fare above 20",
+    "gold_sql": "SELECT AVG(trip_distance) FROM taxi WHERE fare_amount > 20",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "nyc311",
+    "id": "C01",
+    "question": "Number of requests in Queens",
+    "gold_sql": "SELECT COUNT(*) FROM nyc311 WHERE borough = 'QUEENS'",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "nyc311",
+    "id": "C02",
+    "question": "Requests by borough",
+    "gold_sql": "SELECT borough, COUNT(*) AS v FROM nyc311 GROUP BY borough",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "nyc311",
+    "id": "C03",
+    "question": "Which borough has the most requests?",
+    "gold_sql": "SELECT borough, COUNT(*) AS v FROM nyc311 GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "nyc311",
+    "id": "C04",
+    "question": "Top 3 complaint types in Brooklyn",
+    "gold_sql": "SELECT complaint_type, COUNT(*) AS v FROM nyc311 WHERE borough = 'BROOKLYN' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  },
+  {
+    "dataset": "nyc311",
+    "id": "C05",
+    "question": "Requests per month",
+    "gold_sql": "SELECT month(created_date) AS mo, COUNT(*) AS v FROM nyc311 GROUP BY month(created_date)",
+    "written_by": "Claude (draft)",
+    "checked_by": null
+  }
+]

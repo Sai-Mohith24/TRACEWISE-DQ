@@ -1,0 +1,65 @@
+# TRACEWISE-DQ on a small cluster: HDFS, Spark (1 master, 2 workers), MongoDB and Jupyter.
+# Start:  docker compose -f docker/compose.yaml up -d --build     Stop:  docker compose -f docker/compose.yaml down
+# Needs about 8 GB of memory for Docker. All ports are open on this computer only.
+name: tracewise
+
+x-spark: &spark
+  build: .
+  image: tracewise-spark
+  restart: unless-stopped
+  volumes: ["..:/work"]
+
+x-hadoop: &hadoop
+  image: apache/hadoop:3.5.0
+  platform: linux/amd64            # there is no Arm image; Docker Desktop on a Mac runs this one through Rosetta
+  restart: unless-stopped
+  environment: &hdfs
+    CORE-SITE.XML_fs.defaultFS: hdfs://namenode:9000
+    HDFS-SITE.XML_dfs.replication: "1"
+    HDFS-SITE.XML_dfs.permissions.enabled: "false"
+    HDFS-SITE.XML_dfs.namenode.rpc-bind-host: 0.0.0.0
+    HDFS-SITE.XML_dfs.namenode.datanode.registration.ip-hostname-check: "false"
+
+services:
+  namenode:
+    <<: *hadoop
+    hostname: namenode
+    command: ["hdfs", "namenode"]
+    environment: { <<: *hdfs, ENSURE_NAMENODE_DIR: /tmp/hadoop-hadoop/dfs/name }
+    ports: ["127.0.0.1:9870:9870"]
+    volumes: ["namenode:/tmp/hadoop-hadoop/dfs"]
+  datanode:
+    <<: *hadoop
+    command: ["hdfs", "datanode"]
+    depends_on: [namenode]
+    volumes: ["datanode:/tmp/hadoop-hadoop/dfs"]
+  master:
+    <<: *spark
+    hostname: master
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master --host master --port 7077 --webui-port 8080
+    ports: ["127.0.0.1:8080:8080"]
+  worker:
+    <<: *spark
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://master:7077 --cores 2 --memory 2g --work-dir /tmp/work
+    depends_on: [master]
+    deploy: { replicas: 2 }
+  mongo:
+    image: mongo:8.0-noble
+    restart: unless-stopped
+    ports: ["127.0.0.1:27017:27017"]
+    volumes: ["mongo:/data/db"]
+  jupyter:
+    <<: *spark
+    hostname: jupyter
+    command: jupyter lab --ip 0.0.0.0 --port 8888 --no-browser --notebook-dir /work
+    depends_on: [master, namenode, mongo]
+    ports: ["127.0.0.1:8888:8888", "127.0.0.1:7860:7860"]
+    environment:
+      JUPYTER_TOKEN: ${JUPYTER_TOKEN:-tracewise}
+      TRACEWISE_MASTER: spark://master:7077
+      TRACEWISE_DATA: hdfs://namenode:9000/tracewise
+      TRACEWISE_MONGO: mongodb://mongo:27017
+      TRACEWISE_LLM_URL: http://host.docker.internal:11434/v1
+    extra_hosts: ["host.docker.internal:host-gateway"]
+
+volumes: { namenode: , datanode: , mongo: }

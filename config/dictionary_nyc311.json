@@ -1,0 +1,98 @@
+{
+  "dataset": "nyc311",
+  "table": "nyc311",
+  "source": "NYC 311 Service Requests, dataset erm2-nwe9",
+  "duplicate_key": [
+    "unique_key"
+  ],
+  "columns": {
+    "unique_key": {
+      "role": "code",
+      "note": "request id"
+    },
+    "created_date": {
+      "role": "time",
+      "min": "2024-01-01 00:00:00",
+      "max": "2024-03-31 23:59:59",
+      "note": "time the request was opened"
+    },
+    "agency": {
+      "role": "text",
+      "canonical": [
+        "NYPD",
+        "HPD",
+        "DSNY",
+        "DOT",
+        "DEP",
+        "DOB",
+        "DPR",
+        "DOHMH",
+        "TLC",
+        "DHS",
+        "EDC",
+        "DCWP",
+        "DOE",
+        "OTI"
+      ],
+      "note": "agency code"
+    },
+    "complaint_type": {
+      "role": "text",
+      "note": "shown as Problem on the website; the most common spelling of each label is used"
+    },
+    "borough": {
+      "role": "text",
+      "canonical": [
+        "BROOKLYN",
+        "QUEENS",
+        "MANHATTAN",
+        "BRONX",
+        "STATEN ISLAND"
+      ],
+      "hidden_null": [
+        "Unspecified"
+      ],
+      "note": "Unspecified means missing"
+    },
+    "channel": {
+      "role": "text",
+      "null_meaning": "not_applicable",
+      "note": "how the request was made; not used by any question"
+    }
+  },
+  "evaluation": {
+    "hot": [
+      [
+        "borough",
+        "complaint_type"
+      ],
+      [
+        "created_date",
+        "agency"
+      ],
+      [
+        "complaint_type",
+        "created_date"
+      ],
+      [
+        "agency",
+        "borough"
+      ],
+      [
+        "borough",
+        "created_date"
+      ],
+      [
+        "complaint_type",
+        "agency"
+      ]
+    ],
+    "cold": [
+      "channel"
+    ],
+    "group": [
+      "borough",
+      "BRONX"
+    ]
+  }
+}
