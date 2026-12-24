@@ -1,0 +1,714 @@
+{
+ "bound": {
+  "1.25": {
+   "median": 1.5805115729221486,
+   "least": 1.3252583854170288,
+   "most": 3.980719947428515,
+   "columns": 11
+  },
+  "2.0": {
+   "median": 1.583138802257614,
+   "least": 1.3487307964118558,
+   "most": 2.6748504729182474,
+   "columns": 11
+  },
+  "6.0": {
+   "median": 1.6130101424127263,
+   "least": 1.2646737311769842,
+   "most": 2.3790588546383673,
+   "columns": 11
+  }
+ },
+ "no_assumption": {
+  "Taxi and 311": {
+   "gate": {
+    "coverage": 0.8623465486013282,
+    "wrong_rate": 0.0030338389731621937,
+    "wrong_low": 0.0011397310234784591,
+    "wrong_high": 0.005269186712485682,
+    "wrong": 13,
+    "score_10": 0.8335681223586234
+   },
+   "every filling": {
+    "coverage": 0.5743610384383175,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 0.5743610384383175
+   },
+   "every filling, no ranges": {
+    "coverage": 0.49567317367679614,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 0.49567317367679614
+   }
+  },
+  "Flights (held out)": {
+   "gate": {
+    "coverage": 0.7895327942497754,
+    "wrong_rate": 0.01849217638691323,
+    "wrong_low": 0.011132758140829391,
+    "wrong_high": 0.027737226277372264,
+    "wrong": 65,
+    "score_10": 0.6289308176100629
+   },
+   "every filling": {
+    "coverage": 0.6269092542677448,
+    "wrong_rate": 0.016481547832318165,
+    "wrong_low": 0.009583486914854404,
+    "wrong_high": 0.02448830409356725,
+    "wrong": 46,
+    "score_10": 0.5132524707996406
+   },
+   "every filling, no ranges": {
+    "coverage": 0.6028751123090745,
+    "wrong_rate": 0.01713859910581222,
+    "wrong_low": 0.009915534337128168,
+    "wrong_high": 0.025533536585365852,
+    "wrong": 46,
+    "score_10": 0.48921832884097033
+   }
+  }
+ },
+ "no_assumption_gaps": {
+  "Taxi and 311": {
+   "gate": {
+    "coverage": 0.7168141592920354,
+    "wrong_rate": 0.0075445816186556925,
+    "wrong_low": 0.0027529249827942187,
+    "wrong_high": 0.012987012987012988,
+    "wrong": 11,
+    "score_10": 0.6573254670599803
+   },
+   "every filling": {
+    "coverage": 0.22468043264503443,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 0.22468043264503443
+   },
+   "every filling, no ranges": {
+    "coverage": 0.09095378564405113,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 0.09095378564405113
+   }
+  },
+  "Flights (held out)": {
+   "gate": {
+    "coverage": 0.48792613636363635,
+    "wrong_rate": 0.023289665211062592,
+    "wrong_low": 0.008391608391608392,
+    "wrong_high": 0.041726618705035974,
+    "wrong": 16,
+    "score_10": 0.36292613636363635
+   },
+   "every filling": {
+    "coverage": 0.12642045454545456,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 0.12642045454545456
+   },
+   "every filling, no ranges": {
+    "coverage": 0.07315340909090909,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 0.07315340909090909
+   }
+  }
+ },
+ "no_assumption_first_seed": {
+  "Taxi and 311": {
+   "pairs": 1185,
+   "gate": {
+    "coverage": 0.9063291139240506,
+    "wrong_rate": 0.004655493482309125,
+    "wrong_low": 0.0009514747859181732,
+    "wrong_high": 0.008490566037735849,
+    "wrong": 5,
+    "score_10": 0.859915611814346
+   },
+   "every filling": {
+    "coverage": 0.5535864978902953,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 0.5535864978902953
+   }
+  },
+  "Flights (held out)": {
+   "pairs": 1040,
+   "gate": {
+    "coverage": 0.7923076923076923,
+    "wrong_rate": 0.02063106796116505,
+    "wrong_low": 0.009876543209876543,
+    "wrong_high": 0.032846715328467155,
+    "wrong": 17,
+    "score_10": 0.6125
+   },
+   "every filling": {
+    "coverage": 0.573076923076923,
+    "wrong_rate": 0.016778523489932886,
+    "wrong_low": 0.006745362563237774,
+    "wrong_high": 0.02847571189279732,
+    "wrong": 10,
+    "score_10": 0.4673076923076923
+   }
+  }
+ },
+ "by_damage": {
+  "Taxi and 311": {
+   "missing_random": {
+    "coverage": 0.8156424581005587,
+    "wrong_rate": 0.0017123287671232876,
+    "wrong_low": 0.0,
+    "wrong_high": 0.005309734513274336,
+    "wrong": 1,
+    "score_10": 0.8002793296089385
+   },
+   "missing_patterned": {
+    "coverage": 0.5385694249649369,
+    "wrong_rate": 0.020833333333333332,
+    "wrong_low": 0.005305039787798408,
+    "wrong_high": 0.04024767801857585,
+    "wrong": 8,
+    "score_10": 0.41514726507713884
+   },
+   "out_of_range": {
+    "coverage": 0.8099173553719008,
+    "wrong_rate": 0.004081632653061225,
+    "wrong_low": 0.0,
+    "wrong_high": 0.010416666666666666,
+    "wrong": 2,
+    "score_10": 0.7735537190082644
+   },
+   "label_variants": {
+    "coverage": 1.0,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 1.0
+   },
+   "mixed": {
+    "coverage": 0.9257731958762887,
+    "wrong_rate": 0.0014847809948032665,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0044943820224719105,
+    "wrong": 2,
+    "score_10": 0.9106529209621993
+   },
+   "duplicates": {
+    "coverage": 1.0,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 1.0
+   }
+  },
+  "Flights (held out)": {
+   "missing_random": {
+    "coverage": 0.632295719844358,
+    "wrong_rate": 0.012307692307692308,
+    "wrong_low": 0.0028735632183908046,
+    "wrong_high": 0.025806451612903226,
+    "wrong": 4,
+    "score_10": 0.546692607003891
+   },
+   "missing_patterned": {
+    "coverage": 0.37572254335260113,
+    "wrong_rate": 0.041025641025641026,
+    "wrong_low": 0.014563106796116505,
+    "wrong_high": 0.07222222222222222,
+    "wrong": 8,
+    "score_10": 0.20616570327552985
+   },
+   "out_of_range": {
+    "coverage": 0.44533333333333336,
+    "wrong_rate": 0.023952095808383235,
+    "wrong_low": 0.0,
+    "wrong_high": 0.06896551724137931,
+    "wrong": 4,
+    "score_10": 0.328
+   },
+   "label_variants": {
+    "coverage": 1.0,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 1.0
+   },
+   "mixed": {
+    "coverage": 0.856,
+    "wrong_rate": 0.0381619937694704,
+    "wrong_low": 0.02248062015503876,
+    "wrong_high": 0.05598159509202454,
+    "wrong": 49,
+    "score_10": 0.49666666666666665
+   },
+   "duplicates": {
+    "coverage": 1.0,
+    "wrong_rate": 0.0,
+    "wrong_low": 0.0,
+    "wrong_high": 0.0,
+    "wrong": 0,
+    "score_10": 1.0
+   }
+  }
+ },
+ "thresholds": {
+  "Taxi and 311": {
+   "B": [
+    {
+     "value": 1.0,
+     "coverage": 0.8728114308714027,
+     "wrong_rate": 0.056029513488586584,
+     "wrong_low": 0.03745056989997674,
+     "wrong_high": 0.0775592311130979,
+     "wrong": 243,
+     "score_10": 0.33487623264238275
+    },
+    {
+     "value": 1.1,
+     "coverage": 0.8687864761521433,
+     "wrong_rate": 0.009265693768820941,
+     "wrong_low": 0.0025474756831866605,
+     "wrong_high": 0.019099590723055934,
+     "wrong": 40,
+     "score_10": 0.7802374723284363
+    },
+    {
+     "value": 1.25,
+     "coverage": 0.8623465486013282,
+     "wrong_rate": 0.0030338389731621937,
+     "wrong_low": 0.0011397310234784591,
+     "wrong_high": 0.005269186712485682,
+     "wrong": 13,
+     "score_10": 0.8335681223586234
+    },
+    {
+     "value": 1.5,
+     "coverage": 0.8498691889716241,
+     "wrong_rate": 0.001894387875917594,
+     "wrong_low": 0.00047404598246029864,
+     "wrong_high": 0.0035169988276670576,
+     "wrong": 8,
+     "score_10": 0.8321593882068826
+    },
+    {
+     "value": 2,
+     "coverage": 0.8174683034815858,
+     "wrong_rate": 0.0019694731659281144,
+     "wrong_low": 0.0004904364884747426,
+     "wrong_high": 0.0036469730123997084,
+     "wrong": 8,
+     "score_10": 0.7997585027168445
+    },
+    {
+     "value": 3,
+     "coverage": 0.7927148319581405,
+     "wrong_rate": 0.002030972328002031,
+     "wrong_low": 0.0005089058524173028,
+     "wrong_high": 0.003788835564536499,
+     "wrong": 8,
+     "score_10": 0.775005031193399
+    },
+    {
+     "value": 4,
+     "coverage": 0.7731938015697324,
+     "wrong_rate": 0.0018219677251431546,
+     "wrong_low": 0.0005028916268544129,
+     "wrong_high": 0.0035371399696816574,
+     "wrong": 7,
+     "score_10": 0.7576977259005836
+    }
+   ],
+   "B_pattern": [
+    {
+     "value": 1.25,
+     "coverage": 0.8893137452203663,
+     "wrong_rate": 0.030776193708983934,
+     "wrong_low": 0.022554660529344073,
+     "wrong_high": 0.03906935908691835,
+     "wrong": 136,
+     "score_10": 0.5882471322197625
+    },
+    {
+     "value": 2,
+     "coverage": 0.8782451197424029,
+     "wrong_rate": 0.021081576535288724,
+     "wrong_low": 0.014854827819041188,
+     "wrong_high": 0.027009076820898828,
+     "wrong": 92,
+     "score_10": 0.6745824109478769
+    },
+    {
+     "value": 3,
+     "coverage": 0.8718051921915878,
+     "wrong_rate": 0.015466297322253,
+     "wrong_low": 0.010428736964078795,
+     "wrong_high": 0.020344980097302078,
+     "wrong": 67,
+     "score_10": 0.7234856107868787
+    },
+    {
+     "value": 4,
+     "coverage": 0.8671764942644395,
+     "wrong_rate": 0.009979113483406823,
+     "wrong_low": 0.00628053035589672,
+     "wrong_high": 0.013548236393366036,
+     "wrong": 43,
+     "score_10": 0.7719863151539545
+    },
+    {
+     "value": 6,
+     "coverage": 0.8623465486013282,
+     "wrong_rate": 0.0030338389731621937,
+     "wrong_low": 0.0011397310234784591,
+     "wrong_high": 0.005269186712485682,
+     "wrong": 13,
+     "score_10": 0.8335681223586234
+    },
+    {
+     "value": 8,
+     "coverage": 0.856912859730328,
+     "wrong_rate": 0.0018788163457022077,
+     "wrong_low": 0.0004616805170821791,
+     "wrong_high": 0.0037780401416765055,
+     "wrong": 8,
+     "score_10": 0.8392030589655867
+    },
+    {
+     "value": 12,
+     "coverage": 0.850875427651439,
+     "wrong_rate": 0.001892147587511826,
+     "wrong_low": 0.00046479200557750407,
+     "wrong_high": 0.0038049940546967895,
+     "wrong": 8,
+     "score_10": 0.8331656268866975
+    }
+   ],
+   "max_width": [
+    {
+     "value": 0.05,
+     "coverage": 0.748037834574361,
+     "wrong_rate": 0.002421307506053269,
+     "wrong_low": 0.0005436259853220984,
+     "wrong_high": 0.0047169811320754715,
+     "wrong": 9,
+     "score_10": 0.7281143087140269
+    },
+    {
+     "value": 0.1,
+     "coverage": 0.7860736566713624,
+     "wrong_rate": 0.002304147465437788,
+     "wrong_low": 0.0005136106831022085,
+     "wrong_high": 0.004485488126649077,
+     "wrong": 9,
+     "score_10": 0.7661501308110283
+    },
+    {
+     "value": 0.2,
+     "coverage": 0.8408130408532904,
+     "wrong_rate": 0.0023934897079942556,
+     "wrong_low": 0.0007209805335255948,
+     "wrong_high": 0.004346831388698238,
+     "wrong": 10,
+     "score_10": 0.8186757898973637
+    },
+    {
+     "value": 0.3,
+     "coverage": 0.8623465486013282,
+     "wrong_rate": 0.0030338389731621937,
+     "wrong_low": 0.0011397310234784591,
+     "wrong_high": 0.005269186712485682,
+     "wrong": 13,
+     "score_10": 0.8335681223586234
+    },
+    {
+     "value": 0.5,
+     "coverage": 0.8802575971020326,
+     "wrong_rate": 0.002972107910379515,
+     "wrong_low": 0.0011158223610801161,
+     "wrong_high": 0.0051557946648733465,
+     "wrong": 13,
+     "score_10": 0.8514791708593278
+    },
+    {
+     "value": 1.0,
+     "coverage": 0.9070235459851077,
+     "wrong_rate": 0.003106279121366763,
+     "wrong_low": 0.0013063357282821686,
+     "wrong_high": 0.00522252497729337,
+     "wrong": 14,
+     "score_10": 0.8760313946468102
+    }
+   ]
+  },
+  "Flights (held out)": {
+   "B": [
+    {
+     "value": 1.0,
+     "coverage": 0.8140161725067385,
+     "wrong_rate": 0.05518763796909492,
+     "wrong_low": 0.03776683087027915,
+     "wrong_high": 0.07390362750406064,
+     "wrong": 200,
+     "score_10": 0.3198562443845463
+    },
+    {
+     "value": 1.1,
+     "coverage": 0.8021114106019767,
+     "wrong_rate": 0.024642957154858584,
+     "wrong_low": 0.01502086230876217,
+     "wrong_high": 0.03563283922462942,
+     "wrong": 88,
+     "score_10": 0.584681042228212
+    },
+    {
+     "value": 1.25,
+     "coverage": 0.7895327942497754,
+     "wrong_rate": 0.01849217638691323,
+     "wrong_low": 0.011132758140829391,
+     "wrong_high": 0.027737226277372264,
+     "wrong": 65,
+     "score_10": 0.6289308176100629
+    },
+    {
+     "value": 1.5,
+     "coverage": 0.7787511230907457,
+     "wrong_rate": 0.017594462070954716,
+     "wrong_low": 0.010404624277456647,
+     "wrong_high": 0.02700348432055749,
+     "wrong": 61,
+     "score_10": 0.628032345013477
+    },
+    {
+     "value": 2,
+     "coverage": 0.7551662174303684,
+     "wrong_rate": 0.017251635930993457,
+     "wrong_low": 0.010169491525423728,
+     "wrong_high": 0.0262451535937966,
+     "wrong": 58,
+     "score_10": 0.6118598382749326
+    },
+    {
+     "value": 3,
+     "coverage": 0.7394429469901168,
+     "wrong_rate": 0.01701093560145808,
+     "wrong_low": 0.01031535514294135,
+     "wrong_high": 0.025184275184275184,
+     "wrong": 56,
+     "score_10": 0.601078167115903
+    },
+    {
+     "value": 4,
+     "coverage": 0.7318059299191375,
+     "wrong_rate": 0.016881522406384283,
+     "wrong_low": 0.010385756676557863,
+     "wrong_high": 0.024931590148981452,
+     "wrong": 55,
+     "score_10": 0.5959119496855346
+    }
+   ],
+   "B_pattern": [
+    {
+     "value": 1.25,
+     "coverage": 0.811769991015274,
+     "wrong_rate": 0.03431101272827892,
+     "wrong_low": 0.023632866172025282,
+     "wrong_high": 0.04612894523873752,
+     "wrong": 124,
+     "score_10": 0.5053908355795148
+    },
+    {
+     "value": 2,
+     "coverage": 0.8054806828391734,
+     "wrong_rate": 0.029001673173452314,
+     "wrong_low": 0.019198664440734557,
+     "wrong_high": 0.0396094839609484,
+     "wrong": 104,
+     "score_10": 0.5485175202156334
+    },
+    {
+     "value": 3,
+     "coverage": 0.8005390835579514,
+     "wrong_rate": 0.024971941638608306,
+     "wrong_low": 0.015793848711554447,
+     "wrong_high": 0.03563151796060255,
+     "wrong": 89,
+     "score_10": 0.5806379155435759
+    },
+    {
+     "value": 4,
+     "coverage": 0.7953728661275831,
+     "wrong_rate": 0.021745269697825472,
+     "wrong_low": 0.013198539736029205,
+     "wrong_high": 0.03190287972896669,
+     "wrong": 77,
+     "score_10": 0.605121293800539
+    },
+    {
+     "value": 6,
+     "coverage": 0.7895327942497754,
+     "wrong_rate": 0.01849217638691323,
+     "wrong_low": 0.011132758140829391,
+     "wrong_high": 0.027737226277372264,
+     "wrong": 65,
+     "score_10": 0.6289308176100629
+    },
+    {
+     "value": 8,
+     "coverage": 0.7848158131176999,
+     "wrong_rate": 0.01688609044075558,
+     "wrong_low": 0.009812167087188113,
+     "wrong_high": 0.02548508543295685,
+     "wrong": 59,
+     "score_10": 0.6390386343216532
+    },
+    {
+     "value": 12,
+     "coverage": 0.7800988319856245,
+     "wrong_rate": 0.01641232363950475,
+     "wrong_low": 0.00927267458707621,
+     "wrong_high": 0.02493765586034913,
+     "wrong": 57,
+     "score_10": 0.6392632524707996
+    }
+   ],
+   "max_width": [
+    {
+     "value": 0.05,
+     "coverage": 0.7237196765498652,
+     "wrong_rate": 0.015828677839851025,
+     "wrong_low": 0.0097442143727162,
+     "wrong_high": 0.022634391700723042,
+     "wrong": 51,
+     "score_10": 0.5977088948787062
+    },
+    {
+     "value": 0.1,
+     "coverage": 0.7457322551662174,
+     "wrong_rate": 0.01746987951807229,
+     "wrong_low": 0.01015228426395939,
+     "wrong_high": 0.02653762098033094,
+     "wrong": 58,
+     "score_10": 0.6024258760107817
+    },
+    {
+     "value": 0.2,
+     "coverage": 0.77785265049416,
+     "wrong_rate": 0.017037250938492638,
+     "wrong_low": 0.0100418410041841,
+     "wrong_high": 0.02573634543894767,
+     "wrong": 59,
+     "score_10": 0.6320754716981132
+    },
+    {
+     "value": 0.3,
+     "coverage": 0.7895327942497754,
+     "wrong_rate": 0.01849217638691323,
+     "wrong_low": 0.011132758140829391,
+     "wrong_high": 0.027737226277372264,
+     "wrong": 65,
+     "score_10": 0.6289308176100629
+    },
+    {
+     "value": 0.5,
+     "coverage": 0.8095238095238095,
+     "wrong_rate": 0.018312985571587125,
+     "wrong_low": 0.011022320198401764,
+     "wrong_high": 0.02735042735042735,
+     "wrong": 66,
+     "score_10": 0.6464510332434861
+    },
+    {
+     "value": 1.0,
+     "coverage": 0.8351302785265049,
+     "wrong_rate": 0.01828940290478752,
+     "wrong_low": 0.010910058541777541,
+     "wrong_high": 0.027540106951871656,
+     "wrong": 68,
+     "score_10": 0.6671159029649596
+    }
+   ]
+  }
+ },
+ "example": {
+  "b_star": 1.5794637514751162,
+  "b_star_small": 0.0
+ },
+ "aurc": {
+  "Taxi and 311": {
+   "Dataset alarm": 0.450341319657683,
+   "Possible worlds": 0.20435388241312777,
+   "Clean, then alarm": 0.10994437210144424,
+   "TRACEWISE-DQ": 0.05867073907929673
+  },
+  "Flights (held out)": {
+   "Dataset alarm": 0.4022517648821468,
+   "Possible worlds": 0.17530636472723207,
+   "Clean, then alarm": 0.07016593625747715,
+   "TRACEWISE-DQ": 0.04988463860498143
+  }
+ },
+ "plain_answers_only": {
+  "Taxi and 311": {
+   "Dataset alarm": {
+    "wrong at the coverage of the gate": 0.5084661022598547,
+    "largest coverage with at most 5% wrong": 0.0,
+    "largest coverage with no wrong answer": 0.0
+   },
+   "Possible worlds": {
+    "wrong at the coverage of the gate": 0.45870275314979,
+    "largest coverage with at most 5% wrong": 0.4381163211913866,
+    "largest coverage with no wrong answer": 0.0
+   },
+   "Clean, then alarm": {
+    "wrong at the coverage of the gate": 0.2435170988600733,
+    "largest coverage with at most 5% wrong": 0.39203058965586635,
+    "largest coverage with no wrong answer": 0.3274300664117529
+   },
+   "TRACEWISE-DQ": {
+    "wrong at the coverage of the gate": 0.20146067000809348,
+    "largest coverage with at most 5% wrong": 0.6864560273696921,
+    "largest coverage with no wrong answer": 0.6357415979070236
+   }
+  },
+  "Flights (held out)": {
+   "Dataset alarm": {
+    "wrong at the coverage of the gate": 0.43802047781569886,
+    "largest coverage with at most 5% wrong": 0.0,
+    "largest coverage with no wrong answer": 0.0
+   },
+   "Possible worlds": {
+    "wrong at the coverage of the gate": 0.3438566552901033,
+    "largest coverage with at most 5% wrong": 0.0,
+    "largest coverage with no wrong answer": 0.0
+   },
+   "Clean, then alarm": {
+    "wrong at the coverage of the gate": 0.1398179749715592,
+    "largest coverage with at most 5% wrong": 0.4573225516621743,
+    "largest coverage with no wrong answer": 0.3468104222821204
+   },
+   "TRACEWISE-DQ": {
+    "wrong at the coverage of the gate": 0.10622439944614769,
+    "largest coverage with at most 5% wrong": 0.7320305480682839,
+    "largest coverage with no wrong answer": 0.0
+   }
+  }
+ }
+}
