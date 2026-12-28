@@ -978,6 +978,24 @@
    }
   }
  },
+ "two_writers": {
+  "gemma3:4b": {
+   "pairs": 1185.0,
+   "coverage": 0.416034,
+   "wrong_rate": 0.004057,
+   "unneeded_abstain_rate": 0.573529,
+   "qualify_share": 0.150211,
+   "unneeded_qualify_rate": 0.069853,
+   "score_1": 0.412658,
+   "score_10": 0.397468,
+   "score_N": -1.585654,
+   "wrong_low": 0.0,
+   "wrong_high": 0.010661,
+   "wrong_outputs": 2.0,
+   "wrong_because_of_the_sql": 0.0,
+   "impossible_refused": 10.0
+  }
+ },
  "judge": {
   "pairs": 120,
   "decisions": {
