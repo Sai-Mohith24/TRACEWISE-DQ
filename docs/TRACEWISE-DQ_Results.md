@@ -10,7 +10,7 @@
 - **On new data (US flights),** which were never used for tuning, it answers 79%, and 1.8% of its answers are wrong. Plain SQL is wrong in 46% of these cases.
 - **Almost no false alarms.** When the damage is somewhere else, it answers 100% of the questions without a warning (99.8% on the flights).
 - **Its ranges can be trusted.** 99% of the ranges that it shows contain the true value (96% on the flights).
-- **With a small language model that writes the SQL,** 6.8% of the answers are wrong, against 62% for plain text-to-SQL. On the flights it is 9.9% against 54%. Most of these mistakes come from wrong SQL, not from dirty data. Four more models were tried in the same way (section 7). Every model gets much safer with the system, but it cannot save a very weak one: with Nemotron-Mini, 25.8% of the answers on taxi and 311 are still wrong. When two models must get the same result, at most 5.6% are wrong.
+- **With a small language model that writes the SQL,** 6.8% of the answers are wrong, against 62% for plain text-to-SQL. On the flights it is 9.9% against 54%. Most of these mistakes come from wrong SQL, not from dirty data. Six more models were tried in the same way (section 7). Every model gets much safer with the system. The two largest, with 14 billion parameters, come closest to the goal: at most 6.6% of their answers are wrong in both tests. But the system cannot save a very weak model: with Nemotron-Mini, 25.8% of the answers on taxi and 311 are still wrong. When two models must get the same result, at most 5.6% are wrong.
 - **On 100 million rows,** checking a question takes 1.2 times as long as the plain query. The first design needed 8 times as long.
 - **Version 2 repairs the weak point of the flights, and a second test confirms it.** On new data from the summer of 2024, version 2 answers 87% of the taxi and 311 cases, and 0.9% of that is wrong. On the flights it answers 80% with 0.6% wrong (version 1: 1.5%). None of its 5,897 plain answers is wrong. See section 13.
 - **Not solved:** believable wrong values, such as distances in the wrong unit. Nothing in the data shows them, so every system is wrong in about half of these cases.
@@ -29,7 +29,7 @@
 
 **How the test was kept fair**
 - Half of the taxi and 311 questions were used to choose the thresholds. The results below come from the other half.
-- The gate and all baselines were frozen in git before the test (commit `91711a3`), then the instructions for the language model and the rules that check its SQL (`b2b2442`), then the cut-offs of the two checks on the SQL (`76f89fc`). By then the language model had already answered the test questions, but nobody had looked at its answers, and the cut-offs use only the calibration half. `08_test` prints the last commit.
+- The gate and all baselines were frozen in git before the test (commit `91711a3`; the whole history is public at <https://github.com/Sai-Mohith24/TRACEWISE-DQ>), then the instructions for the language model and the rules that check its SQL (`b2b2442`), then the cut-offs of the two checks on the SQL (`76f89fc`). By then the language model had already answered the test questions, but nobody had looked at its answers, and the cut-offs use only the calibration half. `08_test` prints the last commit.
 - **No threshold was changed after the test.** The first run did show a counting mistake in the gate. It was fixed (commit `b8136ba`) and the test was repeated, see section 12.
 - **The airline data was downloaded only after that,** and it was tested once.
 - Every baseline got its own thresholds, chosen by the same rule on the same questions.
@@ -212,7 +212,7 @@ The flights show whether the method also works on data that it has never seen. T
 
 ### Other models write the SQL
 
-The evaluation plan asks whether the system also works with another language model. So four more open models wrote the SQL. They have 4 to 8 billion parameters, and all of them run on a laptop. Nothing else changed: the same gate, thresholds, rules, instructions and second opinion. A query that Spark refuses, or that returns more than 10,000 groups, counts as wrong SQL. Every model was chosen before its run, ran once, and is shown here. Claude is not in the list: it drafted the questions and the right SQL, so its result would not be fair.
+The evaluation plan asks whether the system also works with another language model. So six more open models wrote the SQL. They have 4 to 14 billion parameters, and all of them run on a laptop. Nothing else changed: the same gate, thresholds, rules, instructions and second opinion. A query that Spark refuses, or that returns more than 10,000 groups, counts as wrong SQL. Every model was chosen before its run, ran once, and is shown here. Claude is not in the list: it drafted the questions and the right SQL, so its result would not be fair.
 
 **Taxi and 311:**
 
@@ -223,6 +223,8 @@ The evaluation plan asks whether the system also works with another language mod
 | `nemotron-mini:4b` | 41% | 8 of 10 | 73% | 29% | 25.8% (11.0% to 41.3%) |
 | `qwen2.5:7b` | 91% | 9 of 10 | 57% | 77% | 3.0% (0.4% to 6.5%) |
 | `llama3.1:8b` | 86% | 9 of 10 | 60% | 79% | 7.7% (2.8% to 13.8%) |
+| `qwen2.5-coder:14b` | 94% | 9 of 10 | 55% | 85% | 6.6% (1.5% to 12.5%) |
+| `phi4:14b` | 95% | 8 of 10 | 59% | 83% | 4.9% (1.1% to 9.6%) |
 
 ![Every model alone and with TRACEWISE-DQ, taxi and 311](../Codes/figures/models_taxi_nyc311.png)
 
@@ -235,15 +237,18 @@ The evaluation plan asks whether the system also works with another language mod
 | `nemotron-mini:4b` | 45% | 9 of 10 | 67% | 26% | 7.8% (1.6% to 16.1%) |
 | `qwen2.5:7b` | 88% | 9 of 10 | 50% | 70% | 10.3% (4.6% to 16.7%) |
 | `llama3.1:8b` | 87% | 10 of 10 | 51% | 69% | 11.7% (5.4% to 18.7%) |
+| `qwen2.5-coder:14b` | 98% | 9 of 10 | 47% | 70% | 3.7% (1.7% to 6.4%) |
+| `phi4:14b` | 96% | 9 of 10 | 50% | 70% | 5.5% (2.3% to 9.7%) |
 
 ![Every model alone and with TRACEWISE-DQ, flights](../Codes/figures/models_airline.png)
 
-- **No model is safe alone.** Plain text-to-SQL is wrong in 57% to 73% of its answers on taxi and 311, and in 50% to 67% on the flights.
-- **With TRACEWISE-DQ, every model gets much safer.** Now 3.0% to 25.8% of the answers are wrong on taxi and 311, and 7.8% to 12.7% on the flights. 2 of 5 models meet the goal of 5% on taxi and 311, and 0 of 5 on the flights.
-- **A weak writer costs answers.** The system answers 29% to 79% of the pairs on taxi and 311, and 26% to 70% on the flights.
+- **No model is safe alone.** Plain text-to-SQL is wrong in 55% to 73% of its answers on taxi and 311, and in 47% to 67% on the flights.
+- **With TRACEWISE-DQ, every model gets much safer.** Now 3.0% to 25.8% of the answers are wrong on taxi and 311, and 3.7% to 12.7% on the flights. 3 of 7 models meet the goal of 5% on taxi and 311, and 1 of 7 on the flights.
+- **The two largest models come closest to the goal.** With Qwen2.5-Coder 14B and Phi-4 14B, at most 6.6% of the answers are wrong in both tests. No model meets the 5% in both tests.
+- **A weak writer costs answers.** The system answers 29% to 85% of the pairs on taxi and 311, and 26% to 70% on the flights.
 - **A very weak writer also costs safety.** Nemotron-Mini writes the right SQL at once for only 41% of the questions on taxi and 311. 25.8% of the answers are then wrong, and in 86 of these 89 wrong outputs the SQL is already wrong on clean data. The gate checks the data. It cannot repair a wrong query.
-- **The checks on the SQL do a large part of this work.** Without them, 3% to 42% of the answers would be wrong on taxi and 311, and 10% to 42% on the flights.
-- **Most wrong outputs come from wrong SQL.** Over all models and both tests, this holds for 494 of 574 wrong outputs.
+- **The checks on the SQL do a large part of this work.** Without them, 3% to 42% of the answers would be wrong on taxi and 311, and 3% to 42% on the flights.
+- **Most wrong outputs come from wrong SQL.** Over all models and both tests, this holds for 599 of 755 wrong outputs.
 - **The comparison is a little unfair to the other models.** The instructions and the rules were written with Qwen3. The rules compare the SQL with the short plan that the model writes next to it. Gemma, for example, often writes the right SQL and a wrong plan: on taxi and 311 the rules refused 36 of its questions, and in 18 of them the SQL was right.
 - **Typical mistakes of Gemma:** in 8 questions it copied a column name from the example in our instructions, and in 6 it grouped by the exact second instead of the day or the month.
 
@@ -255,8 +260,10 @@ The evaluation plan asks whether the system also works with another language mod
 | `nemotron-mini:4b` | 17% | 0.0% (0.0% to 0.0%) | 22% | 0.9% (0.0% to 2.8%) |
 | `qwen2.5:7b` | 64% | 0.3% (0.0% to 0.7%) | 59% | 3.6% (0.9% to 7.8%) |
 | `llama3.1:8b` | 63% | 2.1% (0.0% to 7.0%) | 58% | 3.7% (0.9% to 8.1%) |
+| `qwen2.5-coder:14b` | 67% | 3.0% (0.0% to 8.1%) | 61% | 1.9% (0.9% to 3.1%) |
+| `phi4:14b` | 72% | 2.9% (0.1% to 7.6%) | 61% | 1.9% (0.7% to 3.3%) |
 
-- **Every pair makes fewer mistakes than Qwen3 alone.** 4 of 4 pairs meet the goal of 5% on taxi and 311, and 3 of 4 on the flights. The pair with Gemma misses it there, with 5.6% wrong answers. With one writer and a second model that only says yes or no, Qwen3 has 6.8% and 9.9% wrong answers.
+- **Every pair makes fewer mistakes than Qwen3 alone.** 6 of 6 pairs meet the goal of 5% on taxi and 311, and 5 of 6 on the flights. The pair with Gemma misses it there, with 5.6% wrong answers. With one writer and a second model that only says yes or no, Qwen3 has 6.8% and 9.9% wrong answers.
 - **It costs answers,** above all when the second writer is weak, because then the two queries often disagree.
 - **Two models can still make the same mistake.** On the flights, 17 of the 24 wrong outputs with Gemma come from a wrong query. With Qwen2.5 and with Llama 3.1 it is 12 of 22 each.
 - **This is a trial, not a part of the system.** The rule was found with Qwen3 and Gemma on taxi and 311. It was saved in git (commit `e657668`) before the other pairs and the flights were looked at. It still needs a test with new questions.

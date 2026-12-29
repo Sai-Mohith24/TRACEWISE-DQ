@@ -26,8 +26,19 @@ We damaged three public datasets on purpose, in 255 versions, and asked the same
 | Second test with version 2 of the gate, new data: flights | 44.1% | 79.8% | 0.6% |
 
 - **When a small language model writes the SQL** (Qwen3 4B), 6.8% of the answers on taxi and 311 are wrong, and 9.9% on the flights. Without the gate it is 62.4% and 54.0%. This misses our goal of 5%, because the gate checks the data and cannot repair a wrong query.
+- **Seven language models compared.** Every one makes far fewer mistakes with the gate than alone. The two largest, with 14 billion parameters, come closest to the goal: at most 6.6% of their answers are wrong in both tests. A very weak writer cannot be saved, see Nemotron-Mini on taxi and 311.
 - **On 100 million rows,** the check takes about 1.2 times as long as the plain query.
 - **Not solved:** believable wrong values, such as a distance in the wrong unit. Nothing in the data shows them.
+
+| Writes the SQL | Taxi and 311: wrong alone | Wrong with the gate | Answered with the gate | Flights: wrong alone | Wrong with the gate | Answered with the gate |
+|---|---|---|---|---|---|---|
+| Qwen3 4B | 62.4% | 6.8% | 70.6% | 54.0% | 9.9% | 66.7% |
+| Gemma 3 4B | 70.8% | 3.7% | 46.0% | 61.2% | 12.7% | 45.3% |
+| Nemotron-Mini 4B | 73.5% | 25.8% | 29.1% | 67.5% | 7.8% | 25.8% |
+| Qwen2.5 7B | 57.2% | 3.0% | 77.2% | 50.4% | 10.3% | 69.9% |
+| Llama 3.1 8B | 60.3% | 7.7% | 78.6% | 51.4% | 11.7% | 68.8% |
+| Qwen2.5-Coder 14B | 55.4% | 6.6% | 84.9% | 47.0% | 3.7% | 69.8% |
+| Phi-4 14B | 59.0% | 4.9% | 83.4% | 50.0% | 5.5% | 69.6% |
 
 All numbers and limits are in [the results](docs/TRACEWISE-DQ_Results.md), the formulas and what is new about them in [the mathematics](docs/TRACEWISE-DQ_Maths_v2.md).
 
