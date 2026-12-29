@@ -1,0 +1,807 @@
+{
+ "TD001": {
+  "ok": true,
+  "sql": "SELECT AVG(fare_amount) AS v FROM taxi WHERE PULocationID = 132",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(fare_amount) AS v FROM taxi WHERE PULocationID = 132",
+    "problems": []
+   }
+  ],
+  "seconds": 12.2,
+  "at_once": 1,
+  "self_check": 0.9007078290844459,
+  "second_opinion": 0.44928212656684025
+ },
+ "TD003": {
+  "ok": true,
+  "sql": "SELECT AVG(trip_distance) AS v FROM taxi WHERE PULocationID = 132",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(trip_distance) AS v FROM taxi WHERE PULocationID = 132",
+    "problems": []
+   }
+  ],
+  "seconds": 4.7,
+  "at_once": 1,
+  "self_check": 0.9081054307146432,
+  "second_opinion": 0.6777341863110075
+ },
+ "TD004": {
+  "ok": true,
+  "sql": "SELECT AVG(tip_amount) AS v FROM taxi WHERE payment_type = 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(tip_amount) AS v FROM taxi WHERE payment_type = 1",
+    "problems": []
+   }
+  ],
+  "seconds": 4.2,
+  "at_once": 1,
+  "self_check": 0.926174687576383,
+  "second_opinion": 0.3199365818922654
+ },
+ "TD006": {
+  "ok": true,
+  "sql": "SELECT AVG(fare_amount) AS v FROM taxi WHERE trip_distance < 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(fare_amount) AS v FROM taxi WHERE trip_distance < 1",
+    "problems": []
+   }
+  ],
+  "seconds": 4.3,
+  "at_once": 1,
+  "self_check": 0.48534866245880187,
+  "second_opinion": 0.5113042009574356
+ },
+ "TD007": {
+  "ok": true,
+  "sql": "SELECT AVG(fare_amount) AS v FROM taxi WHERE dayofweek(tpep_pickup_datetime) IN (1, 7)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(fare_amount) AS v FROM taxi WHERE dayofweek(tpep_pickup_datetime) IN (1, 7)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.2,
+  "at_once": 1,
+  "self_check": 0.22948340851509255,
+  "second_opinion": 0.20127793311651984
+ },
+ "TD011": {
+  "ok": true,
+  "sql": "SELECT SUM(trip_distance) AS v FROM taxi",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT SUM(trip_distance) AS v FROM taxi",
+    "problems": []
+   }
+  ],
+  "seconds": 3.7,
+  "at_once": 1,
+  "self_check": 0.9153124345855792,
+  "second_opinion": 0.19655791456127739
+ },
+ "TD012": {
+  "ok": true,
+  "sql": "SELECT SUM(tip_amount) AS v FROM taxi WHERE payment_type = 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT SUM(tip_amount) AS v FROM taxi WHERE payment_type = 1",
+    "problems": []
+   }
+  ],
+  "seconds": 4.3,
+  "at_once": 1,
+  "self_check": 0.926021215653732,
+  "second_opinion": 0.15220023420515538
+ },
+ "TD013": {
+  "ok": true,
+  "sql": "SELECT SUM(fare_amount) AS v FROM taxi WHERE PULocationID = 230",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT SUM(fare_amount) AS v FROM taxi WHERE PULocationID = 230",
+    "problems": []
+   }
+  ],
+  "seconds": 4.8,
+  "at_once": 1,
+  "self_check": 0.8727809338025283,
+  "second_opinion": 0.6265733877296227
+ },
+ "TD014": {
+  "ok": true,
+  "sql": "SELECT SUM(fare_amount) AS v FROM taxi WHERE date(tpep_pickup_datetime) = '2024-01-15'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT SUM(fare_amount) AS v FROM taxi WHERE date(tpep_pickup_datetime) = '2024-01-15'",
+    "problems": []
+   }
+  ],
+  "seconds": 5.5,
+  "at_once": 1,
+  "self_check": 0.8864898713658326,
+  "second_opinion": 0.10334059602780224
+ },
+ "TD015": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM taxi WHERE trip_distance > 20",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM taxi WHERE trip_distance > 20",
+    "problems": []
+   }
+  ],
+  "seconds": 4.2,
+  "at_once": 1,
+  "self_check": 0.916626422491631,
+  "second_opinion": 0.750925304435759
+ },
+ "TD016": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM taxi WHERE fare_amount > 50",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM taxi WHERE fare_amount > 50",
+    "problems": []
+   }
+  ],
+  "seconds": 4.0,
+  "at_once": 1,
+  "self_check": 0.9078011513004453,
+  "second_opinion": 0.6803593525027368
+ },
+ "TD018": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM taxi WHERE hour(tpep_pickup_datetime) BETWEEN 7 AND 9 AND dayofweek(tpep_pickup_datetime) NOT IN (1, 7)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM taxi WHERE hour(tpep_pickup_datetime) BETWEEN 7 AND 9 AND dayofweek(tpep_pickup_datetime) NOT IN (1, 7)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.9,
+  "at_once": 1,
+  "self_check": 0.6317207003917855,
+  "second_opinion": 0.08247906785462009
+ },
+ "TD023": {
+  "ok": true,
+  "sql": "SELECT payment_type AS g, AVG(trip_distance) AS v FROM taxi GROUP BY payment_type",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT payment_type AS g, AVG(trip_distance) AS v FROM taxi GROUP BY payment_type",
+    "problems": []
+   }
+  ],
+  "seconds": 4.4,
+  "at_once": 1,
+  "self_check": 0.9061566622640603,
+  "second_opinion": 0.31912612608623897
+ },
+ "TD024": {
+  "ok": true,
+  "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.4,
+  "at_once": 1,
+  "self_check": 0.7309281948337861,
+  "second_opinion": 0.4546143118253539
+ },
+ "TD025": {
+  "ok": true,
+  "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.8,
+  "at_once": 1,
+  "self_check": 0.7203404820879086,
+  "second_opinion": 0.22578183018443232
+ },
+ "TD026": {
+  "ok": true,
+  "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, AVG(trip_distance) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, AVG(trip_distance) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.8,
+  "at_once": 1,
+  "self_check": 0.7348347148530714,
+  "second_opinion": 0.28222023647016975
+ },
+ "TD027": {
+  "ok": true,
+  "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, SUM(fare_amount) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, SUM(fare_amount) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.8,
+  "at_once": 1,
+  "self_check": 0.6966634993262679,
+  "second_opinion": 0.2194657468913573
+ },
+ "TD030": {
+  "ok": true,
+  "sql": "SELECT hour(tpep_pickup_datetime) AS g, SUM(fare_amount) AS v FROM taxi GROUP BY hour(tpep_pickup_datetime)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(tpep_pickup_datetime) AS g, SUM(fare_amount) AS v FROM taxi GROUP BY hour(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.4,
+  "at_once": 1,
+  "self_check": 0.822898214111378,
+  "second_opinion": 0.21904721335693372
+ },
+ "TD031": {
+  "ok": true,
+  "sql": "SELECT hour(tpep_pickup_datetime) AS g, AVG(tip_amount) AS v FROM taxi WHERE payment_type = 1 GROUP BY hour(tpep_pickup_datetime)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(tpep_pickup_datetime) AS g, AVG(tip_amount) AS v FROM taxi WHERE payment_type = 1 GROUP BY hour(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 6.0,
+  "at_once": 1,
+  "self_check": 0.8705353326748481,
+  "second_opinion": 0.1563454503800412
+ },
+ "TD034": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE PULocationID IN (132, 138) GROUP BY PULocationID",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE PULocationID IN (132, 138) GROUP BY PULocationID",
+    "problems": []
+   }
+  ],
+  "seconds": 5.8,
+  "at_once": 1,
+  "self_check": 0.8267836994918035,
+  "second_opinion": 0.6315955344148247
+ },
+ "TD036": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, AVG(trip_distance) AS v FROM taxi WHERE PULocationID IN (132, 138) GROUP BY PULocationID",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, AVG(trip_distance) AS v FROM taxi WHERE PULocationID IN (132, 138) GROUP BY PULocationID",
+    "problems": []
+   }
+  ],
+  "seconds": 6.4,
+  "at_once": 1,
+  "self_check": 0.8162522030390924,
+  "second_opinion": 0.3954326040995945
+ },
+ "TD038": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, SUM(fare_amount) AS v FROM taxi WHERE PULocationID IN (236, 237) GROUP BY PULocationID",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, SUM(fare_amount) AS v FROM taxi WHERE PULocationID IN (236, 237) GROUP BY PULocationID",
+    "problems": []
+   }
+  ],
+  "seconds": 6.2,
+  "at_once": 1,
+  "self_check": 0.8494681686553508,
+  "second_opinion": 0.5331763630805558
+ },
+ "TD040": {
+  "ok": true,
+  "sql": "SELECT CASE WHEN trip_distance < 1 THEN 'under 1' WHEN trip_distance BETWEEN 1 AND 3 THEN '1 to 3' WHEN trip_distance BETWEEN 3 AND 10 THEN '3 to 10' ELSE '10 or more' END AS g, COUNT(*) AS v FROM taxi GROUP BY g",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT CASE WHEN trip_distance < 1 THEN 'under 1' WHEN trip_distance BETWEEN 1 AND 3 THEN '1 to 3' WHEN trip_distance BETWEEN 3 AND 10 THEN '3 to 10' ELSE '10 or more' END AS g, COUNT(*) AS v FROM taxi GROUP BY g",
+    "problems": []
+   }
+  ],
+  "seconds": 7.4,
+  "at_once": 1,
+  "self_check": 0.8990389936994372,
+  "second_opinion": 0.1949934547070149
+ },
+ "TD041": {
+  "ok": true,
+  "sql": "SELECT CASE WHEN trip_distance < 1 THEN 'under 1' WHEN trip_distance BETWEEN 1 AND 3 THEN '1 to 3' WHEN trip_distance BETWEEN 3 AND 10 THEN '3 to 10' ELSE '10 or more' END AS g, AVG(fare_amount) AS v FROM taxi GROUP BY CASE WHEN trip_distance < 1 THEN 'under 1' WHEN trip_distance BETWEEN 1 AND 3 THEN '1 to 3' WHEN trip_distance BETWEEN 3 AND 10 THEN '3 to 10' ELSE '10 or more' END",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT CASE WHEN trip_distance < 1 THEN 'under 1' WHEN trip_distance BETWEEN 1 AND 3 THEN '1 to 3' WHEN trip_distance BETWEEN 3 AND 10 THEN '3 to 10' ELSE '10 or more' END AS g, AVG(fare_amount) AS v FROM taxi GROUP BY CASE WHEN trip_distance < 1 THEN 'under 1' WHEN trip_distance BETWEEN 1 AND 3 THEN '1 to 3' WHEN trip_distance BETWEEN 3 AND 10 THEN '3 to 10' ELSE '10 or more' END",
+    "problems": []
+   }
+  ],
+  "seconds": 11.0,
+  "at_once": 1,
+  "self_check": 0.8886913547426402,
+  "second_opinion": 0.12101642115744665
+ },
+ "TD047": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, SUM(trip_distance) AS v FROM taxi GROUP BY PULocationID ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, SUM(trip_distance) AS v FROM taxi GROUP BY PULocationID ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 5.5,
+  "at_once": 1,
+  "self_check": 0.9293212803900659,
+  "second_opinion": 0.4437431621432317
+ },
+ "TD048": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE payment_type = 2 GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE payment_type = 2 GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.7,
+  "at_once": 1,
+  "self_check": 0.9381903463631481,
+  "second_opinion": 0.0844315535868127
+ },
+ "TD050": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE dayofweek(tpep_pickup_datetime) IN (1, 7) GROUP BY PULocationID ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE dayofweek(tpep_pickup_datetime) IN (1, 7) GROUP BY PULocationID ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 6.5,
+  "at_once": 1,
+  "self_check": 0.6428532927148373,
+  "second_opinion": 0.36138628961191793
+ },
+ "TD051": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE trip_distance > 10 GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE trip_distance > 10 GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.6,
+  "at_once": 1,
+  "self_check": 0.9349071995522253,
+  "second_opinion": 0.19857021497002475
+ },
+ "TD054": {
+  "ok": true,
+  "sql": "SELECT hour(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY hour(tpep_pickup_datetime) ORDER BY v ASC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY hour(tpep_pickup_datetime) ORDER BY v ASC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.5,
+  "at_once": 1,
+  "self_check": 0.9094437161210454,
+  "second_opinion": 0.08090551177445492
+ },
+ "TD056": {
+  "ok": true,
+  "sql": "SELECT hour(tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi GROUP BY hour(tpep_pickup_datetime) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi GROUP BY hour(tpep_pickup_datetime) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.1,
+  "at_once": 1,
+  "self_check": 0.9335254272472885,
+  "second_opinion": 0.13449078600867326
+ },
+ "TD057": {
+  "ok": true,
+  "sql": "SELECT hour(tpep_pickup_datetime) AS g, AVG(trip_distance) AS v FROM taxi GROUP BY hour(tpep_pickup_datetime) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(tpep_pickup_datetime) AS g, AVG(trip_distance) AS v FROM taxi GROUP BY hour(tpep_pickup_datetime) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.9,
+  "at_once": 1,
+  "self_check": 0.9209301325914999,
+  "second_opinion": 0.11484620895768477
+ },
+ "TD058": {
+  "ok": true,
+  "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.8,
+  "at_once": 1,
+  "self_check": 0.9031262901266406,
+  "second_opinion": 0.3143447961467625
+ },
+ "TD059": {
+  "ok": true,
+  "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.1,
+  "at_once": 1,
+  "self_check": 0.8979614990211561,
+  "second_opinion": 0.26067121000423565
+ },
+ "TD061": {
+  "ok": true,
+  "sql": "SELECT date(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi WHERE tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime) ORDER BY v ASC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi WHERE tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime) ORDER BY v ASC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['tpep_pickup_datetime']"
+    ]
+   },
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi WHERE tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime) ORDER BY v ASC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 19.2,
+  "at_once": 1,
+  "self_check": 0.9231466992205305,
+  "second_opinion": 0.08653947719878957
+ },
+ "TD062": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, AVG(fare_amount) AS v FROM taxi WHERE PULocationID IN (132, 138) GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, AVG(fare_amount) AS v FROM taxi WHERE PULocationID IN (132, 138) GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.5,
+  "at_once": 1,
+  "self_check": 0.8364026355446651,
+  "second_opinion": 0.23730401328548045
+ },
+ "TD063": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE PULocationID IN (132, 138) GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE PULocationID IN (132, 138) GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.3,
+  "at_once": 1,
+  "self_check": 0.8352030519037456,
+  "second_opinion": 0.38074065775786853
+ },
+ "TD065": {
+  "ok": true,
+  "sql": "SELECT payment_type AS g, AVG(fare_amount) AS v FROM taxi WHERE payment_type IN (1, 2) GROUP BY payment_type ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT payment_type AS g, AVG(fare_amount) AS v FROM taxi WHERE payment_type IN (1, 2) GROUP BY payment_type ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.9,
+  "at_once": 1,
+  "self_check": 0.8887550476748635,
+  "second_opinion": 0.1936191907638188
+ },
+ "TD069": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE PULocationID IN (230, 186) GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, COUNT(*) AS v FROM taxi WHERE PULocationID IN (230, 186) GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.8,
+  "at_once": 1,
+  "self_check": 0.8416297601339453,
+  "second_opinion": 0.37141074665360824
+ },
+ "TD070": {
+  "ok": true,
+  "sql": "SELECT PULocationID AS g, AVG(fare_amount) AS v FROM taxi WHERE PULocationID IN (230, 186) GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT PULocationID AS g, AVG(fare_amount) AS v FROM taxi WHERE PULocationID IN (230, 186) GROUP BY PULocationID ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.7,
+  "at_once": 1,
+  "self_check": 0.8479612215675555,
+  "second_opinion": 0.21877362454597515
+ },
+ "TD072": {
+  "ok": true,
+  "sql": "SELECT dayofweek(tpep_pickup_datetime) IN (1, 7) AS g, AVG(trip_distance) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime) IN (1, 7) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(tpep_pickup_datetime) IN (1, 7) AS g, AVG(trip_distance) AS v FROM taxi GROUP BY dayofweek(tpep_pickup_datetime) IN (1, 7) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 7.0,
+  "at_once": 1,
+  "self_check": 0.1274932894217768,
+  "second_opinion": 0.07572878045395515
+ },
+ "TD075": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "the question mentions 15, the SQL does not",
+  "sql": "SELECT date(tpep_pickup_datetime) < '2024-01-16' AS g, COUNT(*) AS v FROM taxi GROUP BY date(tpep_pickup_datetime) < '2024-01-16' ORDER BY v DESC LIMIT 1",
+  "tries": [
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) < '2024-01-16' AS g, COUNT(*) AS v FROM taxi GROUP BY date(tpep_pickup_datetime) < '2024-01-16' ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the question mentions 15, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) < '2024-01-16' AS g, COUNT(*) AS v FROM taxi GROUP BY date(tpep_pickup_datetime) < '2024-01-16' ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the question mentions 15, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) < '2024-01-16' AS g, COUNT(*) AS v FROM taxi GROUP BY date(tpep_pickup_datetime) < '2024-01-16' ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the question mentions 15, the SQL does not"
+    ]
+   }
+  ],
+  "seconds": 21.6,
+  "at_once": 1,
+  "self_check": 0.39977551812377066,
+  "second_opinion": 0.08117010866547328
+ },
+ "TD076": {
+  "ok": true,
+  "sql": "SELECT date(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY date(tpep_pickup_datetime)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY date(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.4,
+  "at_once": 1,
+  "self_check": 0.8170898690345727,
+  "second_opinion": 0.32275345718406767
+ },
+ "TD078": {
+  "ok": true,
+  "sql": "SELECT date(tpep_pickup_datetime) AS g, SUM(fare_amount) AS v FROM taxi GROUP BY date(tpep_pickup_datetime)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, SUM(fare_amount) AS v FROM taxi GROUP BY date(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.8,
+  "at_once": 1,
+  "self_check": 0.8106768847494766,
+  "second_opinion": 0.20950747803896608
+ },
+ "TD080": {
+  "ok": true,
+  "sql": "SELECT date(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi WHERE payment_type = 2 AND tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi WHERE payment_type = 2 AND tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime)",
+    "problems": [
+     "filter_columns of your plan is ['payment_type'], the SQL filters on ['payment_type', 'tpep_pickup_datetime']"
+    ]
+   },
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi WHERE payment_type = 2 AND tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 19.7,
+  "at_once": 1,
+  "self_check": 0.8969392380684847,
+  "second_opinion": 0.20163628901743427
+ },
+ "TD082": {
+  "ok": true,
+  "sql": "SELECT date(tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi WHERE PULocationID = 138 AND tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi WHERE PULocationID = 138 AND tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime)",
+    "problems": [
+     "filter_columns of your plan is ['pulocationid'], the SQL filters on ['pulocationid', 'tpep_pickup_datetime']"
+    ]
+   },
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi WHERE PULocationID = 138 AND tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 20.9,
+  "at_once": 1,
+  "self_check": 0.9051706430394145,
+  "second_opinion": 0.18959581261249417
+ },
+ "TD083": {
+  "ok": true,
+  "sql": "SELECT date(tpep_pickup_datetime) AS g, AVG(tip_amount) AS v FROM taxi WHERE tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, AVG(tip_amount) AS v FROM taxi WHERE tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['tpep_pickup_datetime']"
+    ]
+   },
+   {
+    "sql": "SELECT date(tpep_pickup_datetime) AS g, AVG(tip_amount) AS v FROM taxi WHERE tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date(tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 19.3,
+  "at_once": 1,
+  "self_check": 0.5183957486489545,
+  "second_opinion": 0.10873199319558018
+ },
+ "TD084": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY date_trunc('week', tpep_pickup_datetime)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', tpep_pickup_datetime) AS g, COUNT(*) AS v FROM taxi GROUP BY date_trunc('week', tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 5.8,
+  "at_once": 1,
+  "self_check": 0.7678045412920678,
+  "second_opinion": 0.2866819055072048
+ },
+ "TD085": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi WHERE tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date_trunc('week', tpep_pickup_datetime)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi WHERE tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date_trunc('week', tpep_pickup_datetime)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['tpep_pickup_datetime']"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', tpep_pickup_datetime) AS g, AVG(fare_amount) AS v FROM taxi WHERE tpep_pickup_datetime >= '2024-01-01 00:00:00' AND tpep_pickup_datetime < '2024-02-01 00:00:00' GROUP BY date_trunc('week', tpep_pickup_datetime)",
+    "problems": []
+   }
+  ],
+  "seconds": 20.3,
+  "at_once": 1,
+  "self_check": 0.8913890792514646,
+  "second_opinion": 0.2196673609969558
+ },
+ "TX02": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about drivers",
+  "tries": [],
+  "seconds": 3.4,
+  "at_once": 1
+ },
+ "TX04": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about passenger ratings",
+  "tries": [],
+  "seconds": 3.5,
+  "at_once": 1
+ },
+ "TX06": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about rain",
+  "tries": [],
+  "seconds": 3.4,
+  "at_once": 1
+ },
+ "TX08": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "The data only goes up to 2024-01-31, so there is no information about trips in the next month.",
+  "tries": [],
+  "seconds": 4.8,
+  "at_once": 1
+ },
+ "TX10": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about car models",
+  "tries": [],
+  "seconds": 3.5,
+  "at_once": 1
+ }
+}
