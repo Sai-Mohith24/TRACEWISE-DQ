@@ -1,0 +1,55 @@
+dataset,id,type,split,feasible,accepted,stage,repairs,drafts,self_check,second_opinion,seconds,first_right,last_right
+nyc311,CD003,number,test,True,True,,0.0,1,0.25362243189391015,0.6634662230802041,3.7,True,True
+nyc311,CD004,number,test,True,True,,0.0,1,0.51252457374567,0.5979343995286295,3.7,True,True
+nyc311,CD005,number,test,True,True,,0.0,1,0.9999995597285687,0.9511491937311974,3.4,True,True
+nyc311,CD008,number,test,True,True,,0.0,1,0.9999994597826493,0.9107483020300122,3.5,True,True
+nyc311,CD011,number,test,True,True,,0.0,1,0.9999994995771163,0.8540198324594346,2.0,True,True
+nyc311,CD012,number,test,True,True,,0.0,1,0.9859592730734024,0.6257210930048459,2.6,True,True
+nyc311,CD014,number,test,True,True,,0.0,1,0.9192642095245387,0.524286069363268,2.7,True,True
+nyc311,CD016,number,test,True,True,,0.0,1,0.8385272888542464,0.47784116372507457,2.6,True,True
+nyc311,CD017,number,test,True,True,,0.0,1,0.9916616897809,0.5257620539066795,2.6,True,True
+nyc311,CD019,number,test,True,True,,1.0,2,0.9999975820636623,0.37571798426268377,5.4,True,True
+nyc311,CD020,number,test,True,True,,1.0,2,0.0036833609652234,0.5787262486567205,4.3,True,True
+nyc311,CD024,number,test,True,True,,0.0,1,0.9858115878620088,0.5834664099560362,2.6,True,True
+nyc311,CD026,table,test,True,True,,0.0,1,0.7099012080007573,0.5403998900221848,2.3,True,True
+nyc311,CD028,table,test,True,True,,0.0,1,0.9999972069411955,0.5816288992786587,2.2,True,True
+nyc311,CD030,table,test,True,True,,0.0,1,0.9999965412555788,0.6100961860980478,2.3,True,True
+nyc311,CD033,table,test,True,True,,0.0,1,0.9999929822725718,0.5418556954069029,2.3,True,True
+nyc311,CD034,table,test,True,True,,0.0,1,0.99999780897957,0.6048490427951813,2.2,True,True
+nyc311,CD035,table,test,True,True,,0.0,1,0.9999960754945565,0.541075018356641,2.3,True,True
+nyc311,CD040,table,test,True,True,,0.0,1,0.007744821595691831,0.2441840773897831,2.4,True,True
+nyc311,CD041,table,test,True,True,,0.0,1,0.9987114478489331,0.3745172695459926,2.7,True,True
+nyc311,CD044,table,test,True,True,,0.0,1,0.9932127650489662,0.47107903407753815,2.8,True,True
+nyc311,CD045,table,test,True,True,,0.0,1,0.9998850279315501,0.23459287158923514,3.0,True,True
+nyc311,CD046,table,test,True,True,,1.0,2,0.9959778224950279,0.5999743806029567,5.9,True,True
+nyc311,CD047,table,test,True,False,intent check,,3,0.99999858295087,0.10715047404423883,18.1,True,True
+nyc311,CD048,table,test,True,True,,0.0,1,0.9996647007641247,0.3029794462086981,2.7,True,True
+nyc311,CD050,ranking,test,True,True,,0.0,1,0.9999991461493827,0.49518295371968685,2.3,True,True
+nyc311,CD052,ranking,test,True,True,,0.0,1,0.9999964408097923,0.20037886994840426,2.0,True,True
+nyc311,CD053,ranking,test,True,True,,0.0,1,0.9999999334921079,0.5394193986447203,2.5,True,True
+nyc311,CD054,ranking,test,True,True,,0.0,1,0.999999923276387,0.5431632504096173,2.7,True,True
+nyc311,CD056,ranking,test,True,True,,0.0,1,0.9999999581181219,0.5559315805949381,2.8,True,True
+nyc311,CD057,ranking,test,True,True,,0.0,1,0.9999999641300407,0.06121675508156886,2.8,True,True
+nyc311,CD058,ranking,test,True,True,,0.0,1,0.9999999201229223,0.10055579306665484,2.6,True,True
+nyc311,CD063,ranking,test,True,True,,1.0,2,0.99999622239443,0.3479317302598298,5.7,True,True
+nyc311,CD064,ranking,test,True,True,,0.0,1,0.9999997910497194,0.16284212306725865,2.2,False,False
+nyc311,CD066,ranking,test,True,False,intent check,,3,0.9999359638063628,0.16285817574037575,8.2,True,True
+nyc311,CD069,comparison,test,True,True,,0.0,1,0.9999999421003345,0.3747862621684215,2.7,True,True
+nyc311,CD071,comparison,test,True,True,,0.0,1,0.9999998649234648,0.2340784238944474,3.1,True,True
+nyc311,CD073,comparison,test,True,True,,1.0,2,0.9999996564187618,0.2659998184906125,6.0,True,True
+nyc311,CD074,comparison,test,True,True,,1.0,2,0.9999990479993496,0.3317859418099625,5.6,True,True
+nyc311,CD078,comparison,test,True,False,intent check,,3,0.9999999479280332,0.17654157424655736,8.7,True,True
+nyc311,CD079,comparison,test,True,False,intent check,,3,0.9999724789411211,0.32743340030586915,10.9,False,False
+nyc311,CD080,comparison,test,True,True,,1.0,2,0.9994220906773574,0.20117790884158954,7.5,True,True
+nyc311,CD083,trend,test,True,True,,1.0,2,0.9999952585971108,0.5096712243758261,6.8,False,False
+nyc311,CD084,trend,test,True,True,,1.0,2,0.9999655177068201,0.3710060819605434,6.5,True,True
+nyc311,CD086,trend,test,True,True,,1.0,2,0.9999779401921327,0.3603810369495052,6.4,True,True
+nyc311,CD089,trend,test,True,False,intent check,,3,0.9999877609796888,0.3030604656871899,9.2,True,True
+nyc311,CD090,trend,test,True,True,,0.0,1,0.9999830972596796,0.3913460369781706,3.3,True,True
+nyc311,CD091,trend,test,True,True,,0.0,1,0.9987169850865071,0.18958509446808366,2.6,True,True
+nyc311,CD094,trend,test,True,True,,0.0,1,0.9985014637105974,0.22174182250212576,2.6,True,True
+nyc311,CX02,infeasible,test,False,False,feasibility,,0,,,1.5,False,False
+nyc311,CX04,infeasible,test,False,False,feasibility,,0,,,1.7,False,False
+nyc311,CX06,infeasible,test,False,True,,2.0,3,1.4543854920231685e-07,0.04528284081801391,7.6,False,False
+nyc311,CX08,infeasible,test,False,False,feasibility,,0,,,1.7,False,False
+nyc311,CX10,infeasible,test,False,True,,1.0,2,7.755862569337235e-05,0.1430115018674776,5.3,False,False

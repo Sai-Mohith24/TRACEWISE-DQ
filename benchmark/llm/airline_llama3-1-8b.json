@@ -1,0 +1,1813 @@
+{
+ "AD001": {
+  "ok": true,
+  "sql": "SELECT AVG(arr_delay) AS v FROM airline",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(arr_delay) AS v FROM airline",
+    "problems": []
+   }
+  ],
+  "seconds": 8.9,
+  "at_once": 4,
+  "self_check": 0.9172011666206081,
+  "second_opinion": 0.34151374454477335
+ },
+ "AD002": {
+  "ok": true,
+  "sql": "SELECT AVG(dep_delay) AS v FROM airline WHERE carrier = 'DL'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(dep_delay) AS v FROM airline WHERE carrier = 'DL'",
+    "problems": []
+   }
+  ],
+  "seconds": 9.2,
+  "at_once": 4,
+  "self_check": 0.9207961273219503,
+  "second_opinion": 0.8466948027486616
+ },
+ "AD004": {
+  "ok": true,
+  "sql": "SELECT AVG(dep_delay) AS v FROM airline WHERE origin = 'ORD'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(dep_delay) AS v FROM airline WHERE origin = 'ORD'",
+    "problems": []
+   }
+  ],
+  "seconds": 9.3,
+  "at_once": 4,
+  "self_check": 0.898771605916821,
+  "second_opinion": 0.7191964888254574
+ },
+ "AD003": {
+  "ok": true,
+  "sql": "SELECT AVG(arr_delay) AS v FROM airline WHERE carrier = 'WN'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(arr_delay) AS v FROM airline WHERE carrier = 'WN'",
+    "problems": []
+   }
+  ],
+  "seconds": 9.5,
+  "at_once": 4,
+  "self_check": 0.8977467122661406,
+  "second_opinion": 0.6772022653405473
+ },
+ "AD007": {
+  "ok": true,
+  "sql": "SELECT AVG(distance) AS v FROM airline",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(distance) AS v FROM airline",
+    "problems": []
+   }
+  ],
+  "seconds": 2.2,
+  "at_once": 4,
+  "self_check": 0.9368695630694246,
+  "second_opinion": 0.7545570041962634
+ },
+ "AD006": {
+  "ok": true,
+  "sql": "SELECT AVG(arr_delay) AS v FROM airline WHERE dest = 'EWR'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(arr_delay) AS v FROM airline WHERE dest = 'EWR'",
+    "problems": []
+   }
+  ],
+  "seconds": 2.6,
+  "at_once": 4,
+  "self_check": 0.8475130879846722,
+  "second_opinion": 0.6330803772409045
+ },
+ "AD005": {
+  "ok": true,
+  "sql": "SELECT origin AS g, AVG(dep_delay) AS v FROM airline WHERE origin = 'ATL' GROUP BY origin",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, AVG(dep_delay) AS v FROM airline WHERE origin = 'ATL' GROUP BY origin",
+    "problems": []
+   }
+  ],
+  "seconds": 3.0,
+  "at_once": 4,
+  "self_check": 0.726479030914929,
+  "second_opinion": 0.5240707993216097
+ },
+ "AD008": {
+  "ok": true,
+  "sql": "SELECT AVG(distance) AS v FROM airline WHERE origin = 'HNL'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(distance) AS v FROM airline WHERE origin = 'HNL'",
+    "problems": []
+   }
+  ],
+  "seconds": 2.4,
+  "at_once": 4,
+  "self_check": 0.8692867478162285,
+  "second_opinion": 0.8002827862545305
+ },
+ "AD012": {
+  "ok": true,
+  "sql": "SELECT SUM(distance) AS v FROM airline WHERE carrier = 'AA'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT SUM(distance) AS v FROM airline WHERE carrier = 'AA'",
+    "problems": []
+   }
+  ],
+  "seconds": 2.4,
+  "at_once": 4,
+  "self_check": 0.9562076409335982,
+  "second_opinion": 0.9460254014542258
+ },
+ "AD011": {
+  "ok": true,
+  "sql": "SELECT AVG(arr_delay) AS v FROM airline WHERE distance > 2000",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(arr_delay) AS v FROM airline WHERE distance > 2000",
+    "problems": []
+   }
+  ],
+  "seconds": 2.6,
+  "at_once": 4,
+  "self_check": 0.8093069363275532,
+  "second_opinion": 0.706091912103559
+ },
+ "AD010": {
+  "ok": true,
+  "sql": "SELECT AVG(dep_delay) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 8",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(dep_delay) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 8",
+    "problems": []
+   }
+  ],
+  "seconds": 3.0,
+  "at_once": 4,
+  "self_check": 0.7578323708682579,
+  "second_opinion": 0.5746449520829017
+ },
+ "AD009": {
+  "ok": true,
+  "sql": "SELECT AVG(dep_delay) AS v FROM airline WHERE dayofweek(scheduled_departure) IN (1, 7)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT AVG(dep_delay) AS v FROM airline WHERE dayofweek(scheduled_departure) IN (1, 7)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.6,
+  "at_once": 4,
+  "self_check": 0.7408545928823432,
+  "second_opinion": 0.49081046943661744
+ },
+ "AD013": {
+  "ok": true,
+  "sql": "SELECT SUM(weather_delay) AS v FROM airline",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT SUM(weather_delay) AS v FROM airline",
+    "problems": []
+   }
+  ],
+  "seconds": 2.4,
+  "at_once": 4,
+  "self_check": 0.886710672946917,
+  "second_opinion": 0.46101183163046894
+ },
+ "AD014": {
+  "ok": true,
+  "sql": "SELECT SUM(weather_delay) AS v FROM airline WHERE origin = 'DFW'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT SUM(weather_delay) AS v FROM airline WHERE origin = 'DFW'",
+    "problems": []
+   }
+  ],
+  "seconds": 2.7,
+  "at_once": 4,
+  "self_check": 0.8454362008076641,
+  "second_opinion": 0.8532733157619433
+ },
+ "AD015": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM airline WHERE origin = 'DEN'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE origin = 'DEN'",
+    "problems": []
+   }
+  ],
+  "seconds": 2.4,
+  "at_once": 4,
+  "self_check": 0.9523679486931914,
+  "second_opinion": 0.7485911868451471
+ },
+ "AD017": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM airline WHERE carrier = 'UA'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE carrier = 'UA'",
+    "problems": []
+   }
+  ],
+  "seconds": 2.5,
+  "at_once": 4,
+  "self_check": 0.9470251888031963,
+  "second_opinion": 0.5857072230582008
+ },
+ "AD016": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM airline WHERE cancelled = 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE cancelled = 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['cancelled']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE cancelled = 1",
+    "problems": []
+   }
+  ],
+  "seconds": 4.4,
+  "at_once": 4,
+  "self_check": 0.9327984577280205,
+  "second_opinion": 0.8723551800473931
+ },
+ "AD018": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM airline WHERE arr_delay > 60",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE arr_delay > 60",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['arr_delay']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE arr_delay > 60",
+    "problems": []
+   }
+  ],
+  "seconds": 4.7,
+  "at_once": 4,
+  "self_check": 0.873044990707212,
+  "second_opinion": 0.7931162240131138
+ },
+ "AD020": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM airline WHERE origin = 'JFK' AND dest = 'LAX'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE origin = 'JFK' AND dest = 'LAX'",
+    "problems": []
+   }
+  ],
+  "seconds": 3.1,
+  "at_once": 4,
+  "self_check": 0.7763012699480135,
+  "second_opinion": 0.5885459211446565
+ },
+ "AD021": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM airline WHERE hour(scheduled_departure) >= 22",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE hour(scheduled_departure) >= 22",
+    "problems": []
+   }
+  ],
+  "seconds": 2.9,
+  "at_once": 4,
+  "self_check": 0.9522463113675571,
+  "second_opinion": 0.46889620417053673
+ },
+ "AD019": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM airline WHERE dest = 'LAX' AND arr_delay > 15",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE dest = 'LAX' AND arr_delay > 15",
+    "problems": [
+     "filter_columns of your plan is ['dest'], the SQL filters on ['arr_delay', 'dest']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE dest = 'LAX' AND arr_delay > 15",
+    "problems": []
+   }
+  ],
+  "seconds": 5.5,
+  "at_once": 4,
+  "self_check": 0.8565007799361642,
+  "second_opinion": 0.7231169352946246
+ },
+ "AD023": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline GROUP BY carrier",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline GROUP BY carrier",
+    "problems": []
+   }
+  ],
+  "seconds": 2.6,
+  "at_once": 4,
+  "self_check": 0.9548497490490663,
+  "second_opinion": 0.45964074488218754
+ },
+ "AD024": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(arr_delay) AS v FROM airline GROUP BY carrier",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(arr_delay) AS v FROM airline GROUP BY carrier",
+    "problems": []
+   }
+  ],
+  "seconds": 2.8,
+  "at_once": 4,
+  "self_check": 0.8466991940963774,
+  "second_opinion": 0.4011080289889152
+ },
+ "AD025": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline GROUP BY carrier",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline GROUP BY carrier",
+    "problems": []
+   }
+  ],
+  "seconds": 2.8,
+  "at_once": 4,
+  "self_check": 0.8747376188855447,
+  "second_opinion": 0.47683082918051717
+ },
+ "AD026": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(distance) AS v FROM airline GROUP BY carrier",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(distance) AS v FROM airline GROUP BY carrier",
+    "problems": []
+   }
+  ],
+  "seconds": 2.6,
+  "at_once": 4,
+  "self_check": 0.8628968095477084,
+  "second_opinion": 0.42935038533934583
+ },
+ "AD027": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, SUM(distance) AS v FROM airline GROUP BY carrier",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, SUM(distance) AS v FROM airline GROUP BY carrier",
+    "problems": []
+   }
+  ],
+  "seconds": 2.6,
+  "at_once": 4,
+  "self_check": 0.8913940375966335,
+  "second_opinion": 0.557637863842154
+ },
+ "AD022": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['cancelled']; the question mentions AS, the SQL does not",
+  "sql": "SELECT COUNT(cancelled) AS v FROM airline WHERE cancelled = 1",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(cancelled) AS v FROM airline WHERE cancelled = 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['cancelled']",
+     "the question mentions AS, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(cancelled) AS v FROM airline WHERE cancelled = 1",
+    "problems": [
+     "the question mentions AS, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(cancelled) AS v FROM airline WHERE cancelled = 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['cancelled']",
+     "the question mentions AS, the SQL does not"
+    ]
+   }
+  ],
+  "seconds": 7.8,
+  "at_once": 4,
+  "self_check": 0.5006192212287222,
+  "second_opinion": 0.059502735852845046
+ },
+ "AD029": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, SUM(weather_delay) AS v FROM airline GROUP BY carrier",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, SUM(weather_delay) AS v FROM airline GROUP BY carrier",
+    "problems": []
+   }
+  ],
+  "seconds": 2.8,
+  "at_once": 4,
+  "self_check": 0.8973501551526947,
+  "second_opinion": 0.6309724448900805
+ },
+ "AD030": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE origin = 'ATL' GROUP BY carrier",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE origin = 'ATL' GROUP BY carrier",
+    "problems": []
+   }
+  ],
+  "seconds": 2.9,
+  "at_once": 4,
+  "self_check": 0.8673470164433156,
+  "second_opinion": 0.6599307088921975
+ },
+ "AD028": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY carrier",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY carrier",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['cancelled']"
+    ]
+   },
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY carrier",
+    "problems": []
+   }
+  ],
+  "seconds": 5.2,
+  "at_once": 4,
+  "self_check": 0.9119672206214312,
+  "second_opinion": 0.7319668779599846
+ },
+ "AD031": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE dest = 'MCO' GROUP BY carrier",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE dest = 'MCO' GROUP BY carrier",
+    "problems": []
+   }
+  ],
+  "seconds": 2.9,
+  "at_once": 4,
+  "self_check": 0.8701017895429671,
+  "second_opinion": 0.49748875392404024
+ },
+ "AD032": {
+  "ok": true,
+  "sql": "SELECT dayofweek(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY dayofweek(scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY dayofweek(scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.2,
+  "at_once": 4,
+  "self_check": 0.7516403334234031,
+  "second_opinion": 0.5662583457845666
+ },
+ "AD033": {
+  "ok": true,
+  "sql": "SELECT dayofweek(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline GROUP BY dayofweek(scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline GROUP BY dayofweek(scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.3,
+  "at_once": 4,
+  "self_check": 0.699009158763914,
+  "second_opinion": 0.396128200088246
+ },
+ "AD034": {
+  "ok": true,
+  "sql": "SELECT dayofweek(scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY dayofweek(scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY dayofweek(scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.3,
+  "at_once": 4,
+  "self_check": 0.6637191214839244,
+  "second_opinion": 0.38854763182090424
+ },
+ "AD035": {
+  "ok": true,
+  "sql": "SELECT dayofweek(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY dayofweek(scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY dayofweek(scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.1,
+  "at_once": 4,
+  "self_check": 0.6263774578126712,
+  "second_opinion": 0.4054126125775978
+ },
+ "AD036": {
+  "ok": true,
+  "sql": "SELECT hour(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY hour(scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY hour(scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.0,
+  "at_once": 4,
+  "self_check": 0.9234545812536521,
+  "second_opinion": 0.29657727706681897
+ },
+ "AD039": {
+  "ok": true,
+  "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE origin IN ('JFK', 'LGA', 'EWR') GROUP BY origin",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE origin IN ('JFK', 'LGA', 'EWR') GROUP BY origin",
+    "problems": []
+   }
+  ],
+  "seconds": 3.2,
+  "at_once": 4,
+  "self_check": 0.8416515976677827,
+  "second_opinion": 0.82568310414985
+ },
+ "AD040": {
+  "ok": true,
+  "sql": "SELECT dest AS g, AVG(dep_delay) AS v FROM airline WHERE dest IN ('JFK', 'LGA', 'EWR') GROUP BY dest",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dest AS g, AVG(dep_delay) AS v FROM airline WHERE dest IN ('JFK', 'LGA', 'EWR') GROUP BY dest",
+    "problems": []
+   }
+  ],
+  "seconds": 3.3,
+  "at_once": 4,
+  "self_check": 0.8573143357162162,
+  "second_opinion": 0.6350494221426836
+ },
+ "AD037": {
+  "ok": true,
+  "sql": "SELECT hour(scheduled_departure) AS g, AVG(distance) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 22 GROUP BY hour(scheduled_departure)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, AVG(distance) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 22 GROUP BY hour(scheduled_departure)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['scheduled_departure']"
+    ]
+   },
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, AVG(distance) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 22 GROUP BY hour(scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 6.9,
+  "at_once": 4,
+  "self_check": 0.792409279370769,
+  "second_opinion": 0.41310574435392533
+ },
+ "AD038": {
+  "ok": true,
+  "sql": "SELECT hour(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 22 GROUP BY hour(scheduled_departure)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 22 GROUP BY hour(scheduled_departure)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['scheduled_departure']"
+    ]
+   },
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 22 GROUP BY hour(scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 7.5,
+  "at_once": 4,
+  "self_check": 0.7979793649243647,
+  "second_opinion": 0.46632544698770245
+ },
+ "AD041": {
+  "ok": true,
+  "sql": "SELECT origin AS g, AVG(distance) AS v FROM airline WHERE origin IN ('JFK', 'LGA', 'EWR') GROUP BY origin",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, AVG(distance) AS v FROM airline WHERE origin IN ('JFK', 'LGA', 'EWR') GROUP BY origin",
+    "problems": []
+   }
+  ],
+  "seconds": 3.3,
+  "at_once": 4,
+  "self_check": 0.8487302830822288,
+  "second_opinion": 0.7775987016744084
+ },
+ "AD045": {
+  "ok": true,
+  "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline GROUP BY origin ORDER BY v DESC LIMIT 5",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline GROUP BY origin ORDER BY v DESC LIMIT 5",
+    "problems": []
+   }
+  ],
+  "seconds": 2.6,
+  "at_once": 4,
+  "self_check": 0.8512857107913908,
+  "second_opinion": 0.3147002849980381
+ },
+ "AD042": {
+  "ok": true,
+  "sql": "SELECT CASE WHEN distance < 500 THEN 'under 500' WHEN distance < 1000 THEN '500 to 1000' WHEN distance < 2000 THEN '1000 to 2000' ELSE '2000 or more' END AS g, COUNT(*) AS v FROM airline GROUP BY CASE WHEN distance < 500 THEN 'under 500' WHEN distance < 1000 THEN '500 to 1000' WHEN distance < 2000 THEN '1000 to 2000' ELSE '2000 or more' END",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT CASE WHEN distance < 500 THEN 'under 500' WHEN distance < 1000 THEN '500 to 1000' WHEN distance < 2000 THEN '1000 to 2000' ELSE '2000 or more' END AS g, COUNT(*) AS v FROM airline GROUP BY CASE WHEN distance < 500 THEN 'under 500' WHEN distance < 1000 THEN '500 to 1000' WHEN distance < 2000 THEN '1000 to 2000' ELSE '2000 or more' END",
+    "problems": []
+   }
+  ],
+  "seconds": 7.0,
+  "at_once": 4,
+  "self_check": 0.8020499421726279,
+  "second_opinion": 0.09418970459515477
+ },
+ "AD046": {
+  "ok": true,
+  "sql": "SELECT dest AS g, COUNT(*) AS v FROM airline GROUP BY dest ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dest AS g, COUNT(*) AS v FROM airline GROUP BY dest ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 2.6,
+  "at_once": 4,
+  "self_check": 0.730700958984801,
+  "second_opinion": 0.09328116021512996
+ },
+ "AD043": {
+  "ok": true,
+  "sql": "SELECT CASE WHEN distance < 500 THEN 'under 500' WHEN distance < 1000 THEN '500 to 1000' WHEN distance < 2000 THEN '1000 to 2000' ELSE '2000 or more' END AS g, AVG(arr_delay) AS v FROM airline GROUP BY CASE WHEN distance < 500 THEN 'under 500' WHEN distance < 1000 THEN '500 to 1000' WHEN distance < 2000 THEN '1000 to 2000' ELSE '2000 or more' END",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT CASE WHEN distance < 500 THEN 'under 500' WHEN distance < 1000 THEN '500 to 1000' WHEN distance < 2000 THEN '1000 to 2000' ELSE '2000 or more' END AS g, AVG(arr_delay) AS v FROM airline GROUP BY CASE WHEN distance < 500 THEN 'under 500' WHEN distance < 1000 THEN '500 to 1000' WHEN distance < 2000 THEN '1000 to 2000' ELSE '2000 or more' END",
+    "problems": []
+   }
+  ],
+  "seconds": 7.2,
+  "at_once": 4,
+  "self_check": 0.809415059692024,
+  "second_opinion": 0.10198639608564065
+ },
+ "AD047": {
+  "ok": true,
+  "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE carrier = 'WN' GROUP BY origin ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE carrier = 'WN' GROUP BY origin ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 3.0,
+  "at_once": 4,
+  "self_check": 0.8571198780912253,
+  "second_opinion": 0.49141513530352654
+ },
+ "AD048": {
+  "ok": true,
+  "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE carrier = 'UA' GROUP BY origin ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE carrier = 'UA' GROUP BY origin ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 2.9,
+  "at_once": 4,
+  "self_check": 0.8550688349377095,
+  "second_opinion": 0.5190360260195672
+ },
+ "AD049": {
+  "ok": true,
+  "sql": "SELECT dest AS g, COUNT(*) AS v FROM airline WHERE origin = 'ATL' GROUP BY dest ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dest AS g, COUNT(*) AS v FROM airline WHERE origin = 'ATL' GROUP BY dest ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 3.0,
+  "at_once": 4,
+  "self_check": 0.868031091349043,
+  "second_opinion": 0.5757343915407414
+ },
+ "AD044": {
+  "ok": true,
+  "sql": "SELECT CASE WHEN hour(scheduled_departure) BETWEEN 0 AND 5 THEN 'night' WHEN hour(scheduled_departure) BETWEEN 6 AND 11 THEN 'morning' WHEN hour(scheduled_departure) BETWEEN 12 AND 17 THEN 'afternoon' WHEN hour(scheduled_departure) BETWEEN 18 AND 23 THEN 'evening' END AS g, AVG(dep_delay) AS v FROM airline GROUP BY CASE WHEN hour(scheduled_departure) BETWEEN 0 AND 5 THEN 'night' WHEN hour(scheduled_departure) BETWEEN 6 AND 11 THEN 'morning' WHEN hour(scheduled_departure) BETWEEN 12 AND 17 THEN 'afternoon' WHEN hour(scheduled_departure) BETWEEN 18 AND 23 THEN 'evening' END",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline GROUP BY hour(scheduled_departure)",
+    "problems": [
+     "the question mentions 5, the SQL does not",
+     "the question mentions 6, the SQL does not",
+     "the question mentions 11, the SQL does not",
+     "the question mentions 12, the SQL does not",
+     "the question mentions 17, the SQL does not",
+     "the question mentions 18, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT CASE WHEN hour(scheduled_departure) BETWEEN 0 AND 5 THEN 'night' WHEN hour(scheduled_departure) BETWEEN 6 AND 11 THEN 'morning' WHEN hour(scheduled_departure) BETWEEN 12 AND 17 THEN 'afternoon' WHEN hour(scheduled_departure) BETWEEN 18 AND 23 THEN 'evening' END AS g, AVG(dep_delay) AS v FROM airline GROUP BY CASE WHEN hour(scheduled_departure) BETWEEN 0 AND 5 THEN 'night' WHEN hour(scheduled_departure) BETWEEN 6 AND 11 THEN 'morning' WHEN hour(scheduled_departure) BETWEEN 12 AND 17 THEN 'afternoon' WHEN hour(scheduled_departure) BETWEEN 18 AND 23 THEN 'evening' END",
+    "problems": []
+   }
+  ],
+  "seconds": 10.4,
+  "at_once": 4,
+  "self_check": 0.7635731847170363,
+  "second_opinion": 0.08207460995026761
+ },
+ "AD050": {
+  "ok": true,
+  "sql": "SELECT dest AS g, COUNT(*) AS v FROM airline WHERE origin = 'DEN' GROUP BY dest ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dest AS g, COUNT(*) AS v FROM airline WHERE origin = 'DEN' GROUP BY dest ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 3.0,
+  "at_once": 4,
+  "self_check": 0.8736310101624847,
+  "second_opinion": 0.5118432788338015
+ },
+ "AD051": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE origin = 'ORD' GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE origin = 'ORD' GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.0,
+  "at_once": 4,
+  "self_check": 0.7338384705779906,
+  "second_opinion": 0.11824172757148306
+ },
+ "AD052": {
+  "ok": true,
+  "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE arr_delay > 60 GROUP BY origin ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE arr_delay > 60 GROUP BY origin ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.0,
+  "at_once": 4,
+  "self_check": 0.5432177629910243,
+  "second_opinion": 0.2919031563264901
+ },
+ "AD053": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 2.7,
+  "at_once": 4,
+  "self_check": 0.8221954595528639,
+  "second_opinion": 0.07500205192370553
+ },
+ "AD055": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE arr_delay > 15 GROUP BY carrier ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE arr_delay > 15 GROUP BY carrier ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 3.0,
+  "at_once": 4,
+  "self_check": 0.7303800719063103,
+  "second_opinion": 0.3580352650476572
+ },
+ "AD056": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(arr_delay) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(arr_delay) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 2.8,
+  "at_once": 4,
+  "self_check": 0.5109102332054465,
+  "second_opinion": 0.09962670310185125
+ },
+ "AD057": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline GROUP BY carrier ORDER BY v ASC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline GROUP BY carrier ORDER BY v ASC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 2.8,
+  "at_once": 4,
+  "self_check": 0.5141219516143067,
+  "second_opinion": 0.09291982368688005
+ },
+ "AD054": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['cancelled']"
+    ]
+   },
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.4,
+  "at_once": 4,
+  "self_check": 0.764059655474987,
+  "second_opinion": 0.10200238515008715
+ },
+ "AD058": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 3",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 2.7,
+  "at_once": 4,
+  "self_check": 0.6649250968499889,
+  "second_opinion": 0.24772714600192128
+ },
+ "AD061": {
+  "ok": true,
+  "sql": "SELECT hour(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY hour(scheduled_departure) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY hour(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.2,
+  "at_once": 4,
+  "self_check": 0.7898008983439099,
+  "second_opinion": 0.12146341165037991
+ },
+ "AD059": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(distance) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(distance) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is [], the SQL groups by ['carrier']"
+    ]
+   },
+   {
+    "sql": "SELECT carrier AS g, AVG(distance) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.2,
+  "at_once": 4,
+  "self_check": 0.5856324280504348,
+  "second_opinion": 0.07565061369007502
+ },
+ "AD060": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, SUM(weather_delay) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, SUM(weather_delay) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "measure carrier_delay is not aggregated"
+    ]
+   },
+   {
+    "sql": "SELECT carrier AS g, SUM(weather_delay) AS v FROM airline GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.4,
+  "at_once": 4,
+  "self_check": 0.5901139100032564,
+  "second_opinion": 0.204713855706967
+ },
+ "AD063": {
+  "ok": true,
+  "sql": "SELECT dayofweek(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY dayofweek(scheduled_departure) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY dayofweek(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.4,
+  "at_once": 4,
+  "self_check": 0.6548196308697051,
+  "second_opinion": 0.34362932529662915
+ },
+ "AD064": {
+  "ok": true,
+  "sql": "SELECT dayofweek(scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY dayofweek(scheduled_departure) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY dayofweek(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.4,
+  "at_once": 4,
+  "self_check": 0.5748615966938553,
+  "second_opinion": 0.24894798975804222
+ },
+ "AD065": {
+  "ok": true,
+  "sql": "SELECT scheduled_departure AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY scheduled_departure ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT scheduled_departure AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY scheduled_departure ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.1,
+  "at_once": 4,
+  "self_check": 0.5973826242871952,
+  "second_opinion": 0.0852047991523197
+ },
+ "AD066": {
+  "ok": true,
+  "sql": "SELECT scheduled_departure AS g, COUNT(*) AS v FROM airline GROUP BY scheduled_departure ORDER BY v ASC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT scheduled_departure AS g, COUNT(*) AS v FROM airline GROUP BY scheduled_departure ORDER BY v ASC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 2.9,
+  "at_once": 4,
+  "self_check": 0.43628418422359044,
+  "second_opinion": 0.08673105683405212
+ },
+ "AD062": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['scheduled_departure']",
+  "sql": "SELECT hour(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 22 GROUP BY hour(scheduled_departure) ORDER BY v DESC LIMIT 1",
+  "tries": [
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 22 GROUP BY hour(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is [], the SQL groups by ['scheduled_departure']"
+    ]
+   },
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline GROUP BY hour(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the question mentions 6, the SQL does not",
+     "the question mentions 22, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT hour(scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline WHERE hour(scheduled_departure) BETWEEN 6 AND 22 GROUP BY hour(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['scheduled_departure']"
+    ]
+   }
+  ],
+  "seconds": 10.9,
+  "at_once": 4,
+  "self_check": 0.5314906500308986,
+  "second_opinion": 0.11366964666453336
+ },
+ "AD067": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(arr_delay) AS v FROM airline WHERE carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(arr_delay) AS v FROM airline WHERE carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['carrier']"
+    ]
+   },
+   {
+    "sql": "SELECT carrier AS g, AVG(arr_delay) AS v FROM airline WHERE carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.5,
+  "at_once": 4,
+  "self_check": 0.5618038221017388,
+  "second_opinion": 0.3400616420595268
+ },
+ "AD068": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline WHERE carrier IN ('WN', 'UA') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline WHERE carrier IN ('WN', 'UA') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['carrier']"
+    ]
+   },
+   {
+    "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline WHERE carrier IN ('WN', 'UA') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.6,
+  "at_once": 4,
+  "self_check": 0.5420299296858646,
+  "second_opinion": 0.3742528629301568
+ },
+ "AD070": {
+  "ok": true,
+  "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE origin IN ('ATL', 'DFW') GROUP BY origin ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE origin IN ('ATL', 'DFW') GROUP BY origin ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.4,
+  "at_once": 4,
+  "self_check": 0.4473688794714683,
+  "second_opinion": 0.44310714620532277
+ },
+ "AD069": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE carrier IN ('B6', 'NK') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE carrier IN ('B6', 'NK') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is [], the SQL groups by ['carrier']"
+    ]
+   },
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE carrier IN ('B6', 'NK') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.1,
+  "at_once": 4,
+  "self_check": 0.6342813829474859,
+  "second_opinion": 0.33961726059958186
+ },
+ "AD071": {
+  "ok": true,
+  "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE dest = 'JFK' OR dest = 'LGA' GROUP BY origin ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, COUNT(*) AS v FROM airline WHERE dest = 'JFK' OR dest = 'LGA' GROUP BY origin ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.4,
+  "at_once": 4,
+  "self_check": 0.39363793998366586,
+  "second_opinion": 0.15354802213008323
+ },
+ "AD072": {
+  "ok": true,
+  "sql": "SELECT origin AS g, AVG(dep_delay) AS v FROM airline WHERE origin IN ('JFK', 'EWR') GROUP BY origin ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, AVG(dep_delay) AS v FROM airline WHERE origin IN ('JFK', 'EWR') GROUP BY origin ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.3,
+  "at_once": 4,
+  "self_check": 0.41178034255195123,
+  "second_opinion": 0.28403070026707095
+ },
+ "AD073": {
+  "ok": true,
+  "sql": "SELECT origin AS g, AVG(dep_delay) AS v FROM airline WHERE origin IN ('DEN', 'ORD') GROUP BY origin ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT origin AS g, AVG(dep_delay) AS v FROM airline WHERE origin IN ('DEN', 'ORD') GROUP BY origin ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.2,
+  "at_once": 4,
+  "self_check": 0.37978057375850044,
+  "second_opinion": 0.27169008288260144
+ },
+ "AD075": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.1,
+  "at_once": 4,
+  "self_check": 0.5983460812213873,
+  "second_opinion": 0.19563350516478487
+ },
+ "AD074": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(air_time) AS v FROM airline WHERE carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(air_time) AS v FROM airline WHERE carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['carrier']"
+    ]
+   },
+   {
+    "sql": "SELECT carrier AS g, AVG(air_time) AS v FROM airline WHERE carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.9,
+  "at_once": 4,
+  "self_check": 0.5170229411977891,
+  "second_opinion": 0.36753517833736027
+ },
+ "AD076": {
+  "ok": true,
+  "sql": "SELECT dayofweek(scheduled_departure) IN (1, 7) AS g, AVG(dep_delay) AS v FROM airline GROUP BY dayofweek(scheduled_departure) IN (1, 7) ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT dayofweek(scheduled_departure) IN (1, 7) AS g, AVG(dep_delay) AS v FROM airline GROUP BY dayofweek(scheduled_departure) IN (1, 7) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 4.2,
+  "at_once": 4,
+  "self_check": 0.43214590577975553,
+  "second_opinion": 0.05490788309630183
+ },
+ "AD077": {
+  "ok": true,
+  "sql": "SELECT hour(scheduled_departure) < 12 AS g, AVG(arr_delay) AS v FROM airline GROUP BY hour(scheduled_departure) < 12 ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(scheduled_departure) < 12 AS g, AVG(arr_delay) AS v FROM airline GROUP BY hour(scheduled_departure) < 12 ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.7,
+  "at_once": 4,
+  "self_check": 0.5137046708004179,
+  "second_opinion": 0.08997324590307125
+ },
+ "AD081": {
+  "ok": true,
+  "sql": "SELECT hour(scheduled_departure) < 12 AS g, COUNT(*) AS v FROM airline GROUP BY hour(scheduled_departure) < 12 ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT hour(scheduled_departure) < 12 AS g, COUNT(*) AS v FROM airline GROUP BY hour(scheduled_departure) < 12 ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.5,
+  "at_once": 4,
+  "self_check": 0.6269489026538823,
+  "second_opinion": 0.2863969908409293
+ },
+ "AD078": {
+  "ok": true,
+  "sql": "SELECT month(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY month(scheduled_departure) ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT month(scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE month(scheduled_departure) IN (1, 2) GROUP BY month(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['t'], the SQL groups by ['scheduled_departure']"
+    ]
+   },
+   {
+    "sql": "SELECT month(scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY month(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.9,
+  "at_once": 4,
+  "self_check": 0.7448252854221957,
+  "second_opinion": 0.23978227485700507
+ },
+ "AD079": {
+  "ok": true,
+  "sql": "SELECT month(scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY month(scheduled_departure) ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT month(scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY month(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['t'], the SQL groups by ['scheduled_departure']"
+    ]
+   },
+   {
+    "sql": "SELECT month(scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY month(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.7,
+  "at_once": 4,
+  "self_check": 0.4623888048763869,
+  "second_opinion": 0.10126502322797777
+ },
+ "AD080": {
+  "ok": true,
+  "sql": "SELECT month(scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY month(scheduled_departure) ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT month(scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY month(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['t'], the SQL groups by ['scheduled_departure']"
+    ]
+   },
+   {
+    "sql": "SELECT month(scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE cancelled = 1 GROUP BY month(scheduled_departure) ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.8,
+  "at_once": 4,
+  "self_check": 0.5857922714946703,
+  "second_opinion": 0.17951336618572877
+ },
+ "AD083": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline WHERE origin = 'ATL' AND carrier IN ('DL', 'WN') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, AVG(dep_delay) AS v FROM airline WHERE origin = 'ATL' AND carrier IN ('DL', 'WN') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.7,
+  "at_once": 4,
+  "self_check": 0.44960042216165397,
+  "second_opinion": 0.3312428936010036
+ },
+ "AD085": {
+  "ok": true,
+  "sql": "SELECT scheduled_departure AS g, COUNT(*) AS v FROM airline GROUP BY scheduled_departure",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT scheduled_departure AS g, COUNT(*) AS v FROM airline GROUP BY scheduled_departure",
+    "problems": []
+   }
+  ],
+  "seconds": 2.9,
+  "at_once": 4,
+  "self_check": 0.8631097544474642,
+  "second_opinion": 0.04206094531382488
+ },
+ "AD084": {
+  "ok": true,
+  "sql": "SELECT distance > 1000 AS g, COUNT(*) AS v FROM airline GROUP BY distance > 1000 ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT distance > 1000 AS g, COUNT(*) AS v FROM airline GROUP BY distance > 1000 ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.5,
+  "at_once": 4,
+  "self_check": 0.28653258402936566,
+  "second_opinion": 0.07362356508436667
+ },
+ "AD082": {
+  "ok": true,
+  "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE origin = 'LAX' AND carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE origin = 'LAX' AND carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is ['origin'], the SQL filters on ['carrier', 'origin']"
+    ]
+   },
+   {
+    "sql": "SELECT carrier AS g, COUNT(*) AS v FROM airline WHERE origin = 'LAX' AND carrier IN ('AA', 'DL') GROUP BY carrier ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.6,
+  "at_once": 4,
+  "self_check": 0.6785503856308752,
+  "second_opinion": 0.23793391176829454
+ },
+ "AD086": {
+  "ok": true,
+  "sql": "SELECT date_trunc('day', scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY date_trunc('day', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('day', scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY date_trunc('day', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.6,
+  "at_once": 4,
+  "self_check": 0.7637459658738102,
+  "second_opinion": 0.2657098588564802
+ },
+ "AD087": {
+  "ok": true,
+  "sql": "SELECT date_trunc('day', scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline GROUP BY date_trunc('day', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('day', scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline GROUP BY date_trunc('day', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.5,
+  "at_once": 4,
+  "self_check": 0.7868302585419854,
+  "second_opinion": 0.3001125437868549
+ },
+ "AD090": {
+  "ok": true,
+  "sql": "SELECT date_trunc('day', scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE origin = 'ATL' GROUP BY date_trunc('day', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('day', scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE origin = 'ATL' GROUP BY date_trunc('day', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.5,
+  "at_once": 4,
+  "self_check": 0.6307003399708823,
+  "second_opinion": 0.6053062037854338
+ },
+ "AD091": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, COUNT(*) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.4,
+  "at_once": 4,
+  "self_check": 0.8333484615815084,
+  "second_opinion": 0.4386945504754456
+ },
+ "AD088": {
+  "ok": true,
+  "sql": "SELECT month(scheduled_departure) AS g, COUNT(cancelled) AS v FROM airline WHERE month(scheduled_departure) IN (1, 2) GROUP BY month(scheduled_departure)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT month(scheduled_departure) AS g, COUNT(cancelled) AS v FROM airline WHERE month(scheduled_departure) IN (1, 2) GROUP BY month(scheduled_departure)",
+    "problems": [
+     "group_by of your plan is ['t'], the SQL groups by ['scheduled_departure']",
+     "filter_columns of your plan is [], the SQL filters on ['scheduled_departure']"
+    ]
+   },
+   {
+    "sql": "SELECT month(scheduled_departure) AS g, COUNT(cancelled) AS v FROM airline WHERE month(scheduled_departure) IN (1, 2) GROUP BY month(scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 7.2,
+  "at_once": 4,
+  "self_check": 0.6793954909413664,
+  "second_opinion": 0.29973079011314296
+ },
+ "AD089": {
+  "ok": true,
+  "sql": "SELECT EXTRACT(MONTH FROM scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE arr_delay > 60 GROUP BY EXTRACT(MONTH FROM scheduled_departure)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT EXTRACT(MONTH FROM scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE arr_delay > 60 GROUP BY EXTRACT(MONTH FROM scheduled_departure)",
+    "problems": [
+     "group_by of your plan is ['t'], the SQL groups by ['scheduled_departure']"
+    ]
+   },
+   {
+    "sql": "SELECT EXTRACT(MONTH FROM scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE arr_delay > 60 GROUP BY EXTRACT(MONTH FROM scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 7.2,
+  "at_once": 4,
+  "self_check": 0.6574917656683704,
+  "second_opinion": 0.1855012547085468
+ },
+ "AD092": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.5,
+  "at_once": 4,
+  "self_check": 0.6875668812173285,
+  "second_opinion": 0.25257918251130873
+ },
+ "AD093": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.5,
+  "at_once": 4,
+  "self_check": 0.7139634258026817,
+  "second_opinion": 0.28690547045853754
+ },
+ "AD095": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE carrier = 'WN' GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE carrier = 'WN' GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.2,
+  "at_once": 4,
+  "self_check": 0.535145525602705,
+  "second_opinion": 0.5829677787953572
+ },
+ "AD096": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE carrier = 'AS' GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE carrier = 'AS' GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.4,
+  "at_once": 4,
+  "self_check": 0.5196522516444332,
+  "second_opinion": 0.6049548163529072
+ },
+ "AD097": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline WHERE carrier = 'DL' GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, AVG(arr_delay) AS v FROM airline WHERE carrier = 'DL' GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.5,
+  "at_once": 4,
+  "self_check": 0.5246380098759783,
+  "second_opinion": 0.3585093395049038
+ },
+ "AD098": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline WHERE origin = 'ORD' GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, AVG(dep_delay) AS v FROM airline WHERE origin = 'ORD' GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.8,
+  "at_once": 4,
+  "self_check": 0.4881947920316206,
+  "second_opinion": 0.25167517778595216
+ },
+ "AD094": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE scheduled_departure >= '2024-01-01 00:00:00' AND scheduled_departure <= '2024-02-29 23:59:59' GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE scheduled_departure >= '2024-01-01 00:00:00' AND scheduled_departure <= '2024-02-29 23:59:59' GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['scheduled_departure']"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, COUNT(*) AS v FROM airline WHERE scheduled_departure >= '2024-01-01 00:00:00' AND scheduled_departure <= '2024-02-29 23:59:59' GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 9.1,
+  "at_once": 4,
+  "self_check": 0.46054725320389617,
+  "second_opinion": 0.2008870130835484
+ },
+ "AD099": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, SUM(weather_delay) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, SUM(weather_delay) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.7,
+  "at_once": 4,
+  "self_check": 0.6578560722872102,
+  "second_opinion": 0.3964737518214207
+ },
+ "AD100": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', scheduled_departure) AS g, SUM(distance) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', scheduled_departure) AS g, SUM(distance) AS v FROM airline GROUP BY date_trunc('week', scheduled_departure)",
+    "problems": []
+   }
+  ],
+  "seconds": 3.6,
+  "at_once": 4,
+  "self_check": 0.6984150249341391,
+  "second_opinion": 0.333074787405831
+ },
+ "AX03": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about pilots",
+  "tries": [],
+  "seconds": 1.9,
+  "at_once": 4
+ },
+ "AX04": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about passenger satisfaction",
+  "tries": [],
+  "seconds": 2.0,
+  "at_once": 4
+ },
+ "AX05": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about the age of the aircraft",
+  "tries": [],
+  "seconds": 1.9,
+  "at_once": 4
+ },
+ "AX06": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about bags",
+  "tries": [],
+  "seconds": 2.0,
+  "at_once": 4
+ },
+ "AX01": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "the SQL filters on 'DL', which the question does not mention",
+  "sql": "SELECT AVG(distance) AS v FROM airline WHERE carrier = 'DL'",
+  "tries": [
+   {
+    "sql": "SELECT AVG(distance) AS v FROM airline WHERE carrier = 'DL'",
+    "problems": [
+     "the SQL filters on 'DL', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT AVG(distance) AS v FROM airline WHERE carrier = 'DL'",
+    "problems": [
+     "the SQL filters on 'DL', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT AVG(distance) AS v FROM airline WHERE carrier = 'DL'",
+    "problems": [
+     "the SQL filters on 'DL', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 7.7,
+  "at_once": 4,
+  "self_check": 0.4059197166224983,
+  "second_opinion": 0.14414044717621935
+ },
+ "AX07": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about temperature",
+  "tries": [],
+  "seconds": 1.8,
+  "at_once": 4
+ },
+ "AX02": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "the SQL filters on 'UA', which the question does not mention",
+  "sql": "SELECT COUNT(*) AS v FROM airline WHERE carrier = 'UA'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE carrier = 'UA'",
+    "problems": [
+     "the SQL filters on 'UA', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE carrier = 'UA'",
+    "problems": [
+     "the SQL filters on 'UA', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE carrier = 'UA'",
+    "problems": [
+     "the SQL filters on 'UA', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 6.8,
+  "at_once": 4,
+  "self_check": 0.9321560165036658,
+  "second_opinion": 0.9369952389342767
+ },
+ "AX08": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about future dates or cancellations",
+  "tries": [],
+  "seconds": 2.4,
+  "at_once": 4
+ },
+ "AX10": {
+  "ok": false,
+  "stage": "feasibility",
+  "reason": "There is no column about security check wait time",
+  "tries": [],
+  "seconds": 2.6,
+  "at_once": 4
+ },
+ "AX09": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "the SQL filters on 'ORL', which the question does not mention",
+  "sql": "SELECT COUNT(*) AS v FROM airline WHERE dest = 'ORL'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE dest = 'ORL'",
+    "problems": [
+     "the SQL filters on 'ORL', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE dest = 'ORL'",
+    "problems": [
+     "the SQL filters on 'ORL', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM airline WHERE dest = 'ORL'",
+    "problems": [
+     "the SQL filters on 'ORL', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 5.4,
+  "at_once": 4,
+  "self_check": 0.4630363944751236,
+  "second_opinion": 0.32483325903973526
+ }
+}
