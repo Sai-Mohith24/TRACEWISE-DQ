@@ -1,11 +1,12 @@
 # How to run TRACEWISE-DQ
 
-Everything is a Jupyter notebook. The notebooks are in `Codes`, the documents in `Markdown Files`. The project report and the slides are in `Report and Slides`, the journal paper is in `Journal Paper`. For the final review, read `Final_Review_Guide.md` first.
+Everything is a Jupyter notebook. The notebooks are in `Codes`, the documents in `docs`. The project report and the slides are in `Report and Slides`.
 
 ## 1. Set up once (Terminal)
 
 ```bash
-cd Codes
+git clone https://github.com/Sai-Mohith24/TRACEWISE-DQ.git
+cd TRACEWISE-DQ/Codes
 conda env create -f environment.yml
 conda activate tracewise
 jupyter lab
@@ -13,31 +14,31 @@ jupyter lab
 
 In every notebook use **Kernel > Restart Kernel and Run All Cells**. The `lib_` notebooks hold shared functions. The others load them, so you never run them yourself.
 
-Run `90_tests` first (3 minutes). The last line must say `ALL TESTS PASSED`. On your Mac, `90_tests`, `01_ingest` and `02_clean_reference` ran on 23 December 2026, with the same row counts as before. On 24 December all tests passed there again, and the app answered typed questions with both language models. On 28 December the new version passed all tests on your Mac as well (in 71 seconds), the app gave the right answers of the demo, and the page for checking the questions opened. All other notebooks, and all times below, are from a Linux computer in the cloud with 4 cores and 16 GB of memory.
+Run `90_tests` first (3 minutes). The last line must say `ALL TESTS PASSED`. All tests, the first two notebooks and the app also ran on a Mac (Apple M5 Pro, 24 GB of memory). All other notebooks, and all times below, are from a Linux computer in the cloud with 4 cores and 16 GB of memory.
 
-The notebooks use the Spark, Java and Python of this environment, so an older Spark or Java on your Mac does no harm. In VS Code, choose the kernel `tracewise`.
+The notebooks use the Spark, Java and Python of this environment, so another Spark or Java on your computer does no harm. In VS Code, choose the kernel `tracewise`.
 
 ## 2. Try the app first (about 5 minutes)
 
-1. The notebooks look for the data in the folder `dataset` next to the project folder (`Big Data/dataset`). If the data is not there yet, run `01_ingest` and `02_clean_reference` once. They download about 170 MB and build the clean reference.
+1. The notebooks put the data into the folder `dataset` next to the project folder. If there is no such folder, they use `~/tracewise_data`. If the data is not there yet, run `01_ingest` and `02_clean_reference` once. They download about 170 MB and build the clean reference.
 2. Run `12_app` and open <http://127.0.0.1:7860>. The app uses all rows, so the first view of a dataset takes a few seconds. After that, an answer takes about a second, or a few seconds if a language model writes the SQL.
 3. Pick an example question and press **Ask**.
 4. Under **Damage the data on purpose**, choose "gaps with a pattern", press **Apply**, and watch the decision change.
 
-**Live demo for the review (3 minutes, no language model needed).** Start `12_app` before the review and keep the page open. What to say at each step is in `Final_Review_Guide.md`:
+**A demo in 3 minutes, no language model needed:**
 
 1. Data: **NYC yellow taxi**. Pick the example "Which payment type has the highest average fare?" and press **Ask**. It answers "0 (Flex Fare)".
 2. Under **Damage the data on purpose**, choose "gaps with a pattern", the column `fare_amount` and 10 percent. Press **Apply**. Now it refuses, says what caused it, and offers a safer question.
 3. Press **Ask the safer question**. You get all five groups, each with its possible range.
 4. Choose "none" and press **Apply**. The data is clean again, and so is the answer.
 
-If the app does not start during the review, show the film `TRACEWISE-DQ demo.mp4` in `Report and Slides`. It has the same steps, 87 seconds, without sound.
+The film `TRACEWISE-DQ demo.mp4` in `Report and Slides` shows the same steps (87 seconds, without sound).
 
-To type your own questions in English, you need [Ollama](https://ollama.com) and two models (4.5 GB). On your Mac both are installed since 24 December 2026; `ollama list` shows them. On another computer, plug it in and leave the lid open while they download, because a download that breaks off can start again from the beginning. `caffeinate -i` keeps a Mac awake until the command has finished:
+To type your own questions in English, you need [Ollama](https://ollama.com) and two models (4.5 GB). 
 
 ```bash
-caffeinate -i ollama pull qwen3:4b-instruct
-caffeinate -i ollama pull llama3.2:3b
+ollama pull qwen3:4b-instruct
+ollama pull llama3.2:3b
 ```
 
 Without the models, the examples and your own SQL still work. When a model is missing, `12_app` says which one and shows the command to get it.
@@ -67,7 +68,7 @@ You can also run `08`, `09` and `14` again. `08` and `09` take about a minute ea
 | `12_app` | The demo | |
 | `13_paper` | The figures of the journal paper and two extra checks. It reads saved results and changes nothing in the gate | 2 min |
 | `14_version_2` | Version 2 of the gate, and the second test on data from the summer of 2024 | 4 min |
-| `15_check_questions` | A page in the browser on which you two check the questions | |
+| `15_check_questions` | A page in the browser on which people check the questions | |
 | `16_check_formulas` | Checks the six formulas of the paper again on random data. It uses no code of the project and no data. The end must say `ALL SIX FORMULAS HOLD` | 10 sec |
 
 `04`, `06`, `08`, `09` and `11` use taxi and 311. The copies `06_llm_sql_airline`, `08_test_airline`, `09_ablations_airline` and `11_agent_airline` use the flights. For `04`, start Jupyter with `export TRACEWISE_DATASETS=airline`.
@@ -125,9 +126,8 @@ The second command shows the address of Jupyter with a secret that is new at eve
 - HDFS and MongoDB in Docker have no password. Do not put private data there, and stop the containers when you do not need them.
 - API keys belong in environment variables, never in a notebook.
 
-## 8. What you still have to do
+## 8. What is still open
 
-1. **Check the questions.** Claude wrote the questions and the SQL. Until a person has checked them, all results are provisional. `Draft_Questions_Review.md` starts with a short list: 98 questions instead of 330, and first the 12 with an unclear wording. The quickest way is `15_check_questions`: run all cells, open <http://127.0.0.1:7861>, write your name and press **Right**, **Wrong** or **Not sure** for each question. Everything is saved at once. Then the second person does the same.
+1. **Check the questions.** Claude wrote the questions and the SQL. Until a person has checked them, all results are provisional. `Draft_Questions_Review.md` starts with a short list: 98 questions instead of 330, and first the 12 with an unclear wording. The quickest way is `15_check_questions`: run all cells, open <http://127.0.0.1:7861>, write your name and press **Right**, **Wrong** or **Not sure** for each question. Everything is saved at once. Then a second person does the same.
 2. **Check the rules** in `Codes/config/dictionary_*.json`, such as fares from 0.01 to 500.
-3. **Complete the report.** Add what each of you did (section "Use of AI tools"). When the questions are checked, change the word "provisional" in the slides and the report.
-4. If you change a question or a rule, run `02`, `04`, `06`, `07` and `08` again. To unlock `07`, start Jupyter with `export TRACEWISE_RECALIBRATE=1`, and say in your report that you did this. Delete the files `results/evidence*.zip` first, so that the old evidence is not used.
+3. If you change a question or a rule, run `02`, `04`, `06`, `07` and `08` again. To unlock `07`, start Jupyter with `export TRACEWISE_RECALIBRATE=1`, and say so when you report results. Delete the files `results/evidence*.zip` first, so that the old evidence is not used.

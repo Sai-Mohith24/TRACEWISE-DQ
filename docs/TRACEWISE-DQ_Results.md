@@ -521,9 +521,8 @@ The search for rows that may be repeated runs once for each dataset. Without ope
 | `Codes/results/*.json` | all numbers of this report |
 | `Codes/14_version_2.ipynb` | version 2 of the gate and the second test |
 | `Codes/results/evidence*.zip` | the evidence of every run, so that `08_test`, `09_ablations` and `14_version_2` can be repeated in minutes. The first file holds the first test, the second everything about version 2, and the others the other language models |
-| `Codes/figures/` | figures for your slides |
+| `Codes/figures/` | all figures |
 | `TRACEWISE-DQ_Maths_v2.md` | the mathematics |
 | `How_to_Run.md` | how to run everything |
-| `Final_Review_Guide.md` | who says what, the live demo, and questions that may come |
 | `Report and Slides/` | the project report, and the slides for the first and the final review |
-| `Journal Paper/` | the draft of the journal paper |
+

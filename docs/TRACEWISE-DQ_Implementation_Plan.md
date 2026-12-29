@@ -197,7 +197,7 @@ Add two papers that a reviewer may raise:
 
 ## B0. Status (28 Dec 2026)
 
-**Everything in this plan is built and has been run once from start to end.** The numbers are in `TRACEWISE-DQ_Results.md`, the instructions in `How_to_Run.md`, and the current mathematics in `TRACEWISE-DQ_Maths_v2.md`. The project report and the slides for the first and the final review are in the folder `Report and Slides`, the draft of the journal paper is in `Journal Paper`. For the talk, the demo and the questions afterwards, read `Final_Review_Guide.md`. Parts A and B below are the plan as it was written. Where they differ from this section, this section is right.
+**Everything in this plan is built and has been run once from start to end.** The numbers are in `TRACEWISE-DQ_Results.md`, the instructions in `How_to_Run.md`, and the current mathematics in `TRACEWISE-DQ_Maths_v2.md`. The project report and the slides for the first and the final review are in the folder `Report and Slides`. Parts A and B below are the plan as it was written. Where they differ from this section, this section is right.
 
 ### What changed while building, and why
 
@@ -371,4 +371,4 @@ Do not cut: gold SQL cross-checking, the frozen thresholds, the airline test, B0
 13. G²SQL: https://www.sciencedirect.com/science/article/abs/pii/S0957417426001892
 14. Azure yellow taxi dataset (50 GB, 1.5B rows): https://learn.microsoft.com/en-us/azure/open-datasets/dataset-taxi-yellow
 
-The timing and simulation figures in A3.3 and A4.1 are from small synthetic tests run on a 4-thread cloud machine with PySpark 4.3.0, not on your Mac or real data.
+The timing and simulation figures in A3.3 and A4.1 are from small synthetic tests run on a 4-thread cloud machine with PySpark 4.3.0, not on real data.

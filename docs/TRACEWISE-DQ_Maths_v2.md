@@ -1,6 +1,6 @@
 # TRACEWISE-DQ: mathematical basis, version 2
 
-22AIE312 Big Data Analytics, Group D-16.
+22AIE312 Big Data Analytics, Group D-16. E. Sai Mohith, K. Pushpak Siva Sai.
 Version 2, 22 December 2026, with section 10 added on 28 December and section 13 (which formulas are new?) on 29 December. It replaces sections 2 to 5 and 9 of the version of 16 December. The glossary, the outcome labels and the metrics of the old file stay valid.
 
 ## 0. The idea in one paragraph
