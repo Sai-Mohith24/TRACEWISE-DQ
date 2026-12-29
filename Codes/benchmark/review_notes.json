@@ -1,0 +1,1722 @@
+{
+ "T01": {
+  "step": 6,
+  "answer": "18.51",
+  "gap": null
+ },
+ "T02": {
+  "step": 6,
+  "answer": "3.28",
+  "gap": null
+ },
+ "T03": {
+  "step": 6,
+  "answer": "52,372,442.91",
+  "gap": null
+ },
+ "T04": {
+  "step": 6,
+  "answer": "416,098",
+  "gap": null
+ },
+ "T05": {
+  "step": 4,
+  "answer": "1: 18.39; 3: 17.21; 2: 18.60; 4: 19.70; 0: 20.37",
+  "gap": null
+ },
+ "T06": {
+  "step": 6,
+  "answer": "18: 203,577; 14: 175,257; 12: 157,535; 13: 162,733; 6: 38,914 ... (24 rows)",
+  "gap": null
+ },
+ "T07": {
+  "step": 3,
+  "answer": "161: 138,622",
+  "gap": null,
+  "model": "It returned all groups, not only the first one."
+ },
+ "T08": {
+  "step": 6,
+  "answer": "0: 20.37",
+  "gap": null
+ },
+ "T09": {
+  "step": 6,
+  "answer": "False: 18.71",
+  "gap": null
+ },
+ "T10": {
+  "step": 6,
+  "answer": "8.66",
+  "gap": null
+ },
+ "C01": {
+  "step": 6,
+  "answer": "190,286",
+  "gap": null
+ },
+ "C02": {
+  "step": 6,
+  "answer": "BRONX: 163,024; MANHATTAN: 165,931; BROOKLYN: 247,099; QUEENS: 190,286; STATEN ISLAND: 27,437",
+  "gap": null
+ },
+ "C03": {
+  "step": 6,
+  "answer": "BROOKLYN: 247,099",
+  "gap": null
+ },
+ "C04": {
+  "step": 6,
+  "answer": "Illegal Parking: 47,599; HEAT/HOT WATER: 26,906; Noise - Residential: 20,500",
+  "gap": null
+ },
+ "C05": {
+  "step": 6,
+  "answer": "1: 287,060; 3: 266,451; 2: 240,266",
+  "gap": null
+ },
+ "TD001": {
+  "step": 4,
+  "answer": "62.78",
+  "gap": null
+ },
+ "TD002": {
+  "step": 6,
+  "answer": "42.33",
+  "gap": null
+ },
+ "TD003": {
+  "step": 6,
+  "answer": "15.84",
+  "gap": null
+ },
+ "TD004": {
+  "step": 6,
+  "answer": "4.16",
+  "gap": null
+ },
+ "TD005": {
+  "step": 6,
+  "answer": "64.65",
+  "gap": null
+ },
+ "TD006": {
+  "step": 6,
+  "answer": "7.73",
+  "gap": null
+ },
+ "TD007": {
+  "step": 1,
+  "answer": "17.91",
+  "gap": null,
+  "unclear": "One average for both days together, or one for each day?",
+  "ours": "17.91",
+  "other": "Saturday 17.26, Sunday 18.72",
+  "clearer": "What is the average fare of all trips on Saturdays and Sundays together?"
+ },
+ "TD008": {
+  "step": 1,
+  "answer": "18.82",
+  "gap": null,
+  "unclear": "Our SQL stops at 4:59. Does 5:00 to 5:59 count too?",
+  "ours": "18.82",
+  "other": "19.52",
+  "clearer": "What is the average fare for pickups from midnight to 4:59 am?"
+ },
+ "TD009": {
+  "step": 6,
+  "answer": "3.30",
+  "gap": null
+ },
+ "TD010": {
+  "step": 6,
+  "answer": "3.32",
+  "gap": null
+ },
+ "TD011": {
+  "step": 6,
+  "answer": "9,332,074.13",
+  "gap": null
+ },
+ "TD012": {
+  "step": 6,
+  "answer": "9,420,960.45",
+  "gap": null
+ },
+ "TD013": {
+  "step": 4,
+  "answer": "1,825,096.82",
+  "gap": null
+ },
+ "TD014": {
+  "step": 6,
+  "answer": "1,448,379.94",
+  "gap": null
+ },
+ "TD015": {
+  "step": 6,
+  "answer": "28,536",
+  "gap": null
+ },
+ "TD016": {
+  "step": 6,
+  "answer": "176,941",
+  "gap": null
+ },
+ "TD017": {
+  "step": 6,
+  "answer": "138,622",
+  "gap": null
+ },
+ "TD018": {
+  "step": 3,
+  "answer": "270,346",
+  "gap": null,
+  "model": "It left out Friday."
+ },
+ "TD019": {
+  "step": 6,
+  "answer": "165,087",
+  "gap": null
+ },
+ "TD020": {
+  "step": 6,
+  "answer": "43,691",
+  "gap": null
+ },
+ "TD021": {
+  "step": 6,
+  "answer": "1: 2,266,160; 3: 9,767; 2: 416,098; 4: 22,553; 0: 115,067",
+  "gap": null
+ },
+ "TD022": {
+  "step": 6,
+  "answer": "1: 41,676,269.07; 3: 168,105.96; 2: 7,739,484.27; 4: 444,332.50; 0: 2,344,251.11",
+  "gap": null
+ },
+ "TD023": {
+  "step": 6,
+  "answer": "1: 3.28; 3: 2.85; 2: 3.32; 4: 3.42; 0: 3.50",
+  "gap": null
+ },
+ "TD024": {
+  "step": 4,
+  "answer": "6: 390,800; 5: 410,295; 7: 401,548; 1: 322,005; 3: 442,961 ... (7 rows)",
+  "gap": null
+ },
+ "TD025": {
+  "step": 6,
+  "answer": "6: 18.21; 5: 18.63; 7: 17.26; 1: 18.72; 3: 18.62 ... (7 rows)",
+  "gap": null
+ },
+ "TD026": {
+  "step": 6,
+  "answer": "6: 3.21; 5: 3.23; 7: 2.99; 1: 3.56; 3: 3.26 ... (7 rows)",
+  "gap": null
+ },
+ "TD027": {
+  "step": 6,
+  "answer": "6: 7,117,178.09; 5: 7,643,091.64; 7: 6,931,321.22; 1: 6,027,420.30; 3: 8,249,218.60 ... (7 rows)",
+  "gap": null
+ },
+ "TD028": {
+  "step": 6,
+  "answer": "18: 17.03; 14: 19.30; 12: 17.82; 13: 18.44; 6: 22.02 ... (24 rows)",
+  "gap": null
+ },
+ "TD029": {
+  "step": 6,
+  "answer": "18: 2.87; 14: 3.34; 12: 2.99; 13: 3.17; 6: 4.73 ... (24 rows)",
+  "gap": null
+ },
+ "TD030": {
+  "step": 6,
+  "answer": "18: 3,466,871.27; 14: 3,382,325.66; 12: 2,807,520.69; 13: 3,000,901.13; 6: 857,000.46 ... (24 rows)",
+  "gap": null
+ },
+ "TD031": {
+  "step": 6,
+  "answer": "18: 4.10; 14: 4.28; 12: 3.98; 13: 4.11; 6: 4.15 ... (24 rows)",
+  "gap": null
+ },
+ "TD032": {
+  "step": 6,
+  "answer": "13: 6,280; 18: 7,946; 14: 7,839; 12: 4,433; 16: 10,628 ... (24 rows)",
+  "gap": null
+ },
+ "TD033": {
+  "step": 6,
+  "answer": "12: 27,785; 18: 26,173; 14: 30,127; 13: 28,761; 17: 27,151 ... (24 rows)",
+  "gap": null
+ },
+ "TD034": {
+  "step": 4,
+  "answer": "138: 87,020; 132: 137,290",
+  "gap": null
+ },
+ "TD035": {
+  "step": 3,
+  "answer": "138: 42.33; 132: 62.78",
+  "gap": null,
+  "model": "It gave one average for both airports together. The automatic check made it repair this."
+ },
+ "TD036": {
+  "step": 3,
+  "answer": "138: 9.71; 132: 15.84",
+  "gap": null,
+  "model": "It gave one average for both airports together. The automatic check made it repair this."
+ },
+ "TD037": {
+  "step": 6,
+  "answer": "237: 12.38; 236: 12.87",
+  "gap": null
+ },
+ "TD038": {
+  "step": 6,
+  "answer": "237: 1,714,689.62; 236: 1,704,188.73",
+  "gap": null
+ },
+ "TD039": {
+  "step": 3,
+  "answer": "138: 10.26; 132: 12.40",
+  "gap": null,
+  "model": "It gave one average for both airports together. The automatic check made it repair this."
+ },
+ "TD040": {
+  "step": 1,
+  "answer": "3 to 10: 537,274; 1 to 3: 1,413,823; under 1: 654,917; 10 or more: 223,631",
+  "gap": null,
+  "unclear": "Which band has a trip of exactly 3 miles? Our SQL puts it in the higher one.",
+  "ours": "\"1 to 3\": 1,413,823",
+  "other": "\"1 to 3\": 1,422,529",
+  "clearer": "How many trips fall in each distance band: under 1, 1 to under 3, 3 to under 10, 10 or more miles?"
+ },
+ "TD041": {
+  "step": 1,
+  "answer": "3 to 10: 27.16; 1 to 3: 12.94; under 1: 7.73; 10 or more: 64.53",
+  "gap": null,
+  "unclear": "Which band has a trip of exactly 3 miles? Our SQL puts it in the higher one.",
+  "ours": "\"1 to 3\": 12.94",
+  "other": "\"1 to 3\": 12.97",
+  "clearer": "What is the average fare in each distance band: under 1, 1 to under 3, 3 to under 10, 10 or more miles?"
+ },
+ "TD042": {
+  "step": 3,
+  "answer": "afternoon: 1,056,725; evening: 927,802; night: 213,530; morning: 631,588",
+  "gap": null,
+  "model": "It counted only night and not night. The automatic check made it repair this."
+ },
+ "TD043": {
+  "step": 3,
+  "answer": "afternoon: 18.74; evening: 18.20; night: 19.52; morning: 18.25",
+  "gap": null,
+  "model": "It gave one average per hour. The automatic check made it repair this."
+ },
+ "TD044": {
+  "step": 2,
+  "answer": "161: 138,622; 237: 138,498; 132: 137,290; 236: 132,465; 162: 103,297",
+  "gap": 0.0008945189075327148
+ },
+ "TD045": {
+  "step": 6,
+  "answer": "132: 8,619,160.98",
+  "gap": 0.5726001801627818
+ },
+ "TD046": {
+  "step": 6,
+  "answer": "132: 8,619,160.98; 138: 3,683,827.85; 161: 2,148,112.05",
+  "gap": 0.150371685685575
+ },
+ "TD047": {
+  "step": 6,
+  "answer": "132: 2,174,511.74; 138: 844,787.94; 161: 322,470.23",
+  "gap": 0.060317629940594836
+ },
+ "TD048": {
+  "step": 6,
+  "answer": "132: 32,139",
+  "gap": 0.3710134104981487
+ },
+ "TD049": {
+  "step": 1,
+  "answer": "79: 17,736",
+  "gap": 0.23483310780333785,
+  "unclear": "Our SQL stops at 4:59. Does 5:00 to 5:59 count too?",
+  "ours": "zone 79",
+  "other": "zone 79",
+  "clearer": "Which pickup zone has the most trips from midnight to 4:59 am?"
+ },
+ "TD050": {
+  "step": 2,
+  "answer": "132: 35,266; 79: 27,792; 142: 27,781",
+  "gap": 0.00039579735175590097
+ },
+ "TD051": {
+  "step": 3,
+  "answer": "132: 112,976",
+  "gap": 0.7006089788981731,
+  "model": "It returned all groups, not only the first one."
+ },
+ "TD052": {
+  "step": 6,
+  "answer": "236: 19,254; 237: 14,302; 186: 12,912",
+  "gap": 0.09718920430708992
+ },
+ "TD053": {
+  "step": 6,
+  "answer": "18: 203,577",
+  "gap": 0.029517086900779557
+ },
+ "TD054": {
+  "step": 6,
+  "answer": "4: 15,090",
+  "gap": 0.1267361111111111
+ },
+ "TD055": {
+  "step": 2,
+  "answer": "18: 203,577; 17: 197,568; 16: 182,390",
+  "gap": 0.0062942047261363016
+ },
+ "TD056": {
+  "step": 4,
+  "answer": "5: 27.52",
+  "gap": 0.14753272766746683
+ },
+ "TD057": {
+  "step": 6,
+  "answer": "5: 6.23",
+  "gap": 0.21863922729731108
+ },
+ "TD058": {
+  "step": 6,
+  "answer": "4: 474,333",
+  "gap": 0.06613918913505913
+ },
+ "TD059": {
+  "step": 6,
+  "answer": "2: 19.73",
+  "gap": 0.05135023388993693
+ },
+ "TD060": {
+  "step": 2,
+  "answer": "2024-01-27: 105,653",
+  "gap": 0.0014008120924157382
+ },
+ "TD061": {
+  "step": 6,
+  "answer": "2024-01-07: 64,353",
+  "gap": 0.10713839750260146
+ },
+ "TD062": {
+  "step": 6,
+  "answer": "132: 62.78",
+  "gap": 0.32569844558203087
+ },
+ "TD063": {
+  "step": 6,
+  "answer": "132: 137,290",
+  "gap": 0.36615922499817904
+ },
+ "TD064": {
+  "step": 6,
+  "answer": "132: 15.84",
+  "gap": 0.3870772031136061
+ },
+ "TD065": {
+  "step": 6,
+  "answer": "2: 18.60",
+  "gap": 0.011260532695215117
+ },
+ "TD066": {
+  "step": 2,
+  "answer": "2: 3.32",
+  "gap": 0.00959704742302292
+ },
+ "TD067": {
+  "step": 6,
+  "answer": "237: 138,498",
+  "gap": 0.043560195815102024
+ },
+ "TD068": {
+  "step": 4,
+  "answer": "236: 12.87",
+  "gap": 0.03766679387048568
+ },
+ "TD069": {
+  "step": 6,
+  "answer": "230: 101,923",
+  "gap": 0.010252837926670134
+ },
+ "TD070": {
+  "step": 6,
+  "answer": "230: 17.91",
+  "gap": 0.10061527230572788
+ },
+ "TD071": {
+  "step": 3,
+  "answer": "True: 18.82",
+  "gap": 0.01756597311858728,
+  "model": "Its night ended at 3:59 am."
+ },
+ "TD072": {
+  "step": 3,
+  "answer": "False: 3.32",
+  "gap": 0.020578749566642223,
+  "model": "It gave one average per day of the week."
+ },
+ "TD073": {
+  "step": 6,
+  "answer": "False: 1,984,527",
+  "gap": 0.5741463834959162
+ },
+ "TD074": {
+  "step": 3,
+  "answer": "False: 4.21",
+  "gap": 0.05269446109149414,
+  "model": "It gave only the weekend, for all payment types."
+ },
+ "TD075": {
+  "step": 6,
+  "answer": "False: 1,529,411",
+  "gap": 0.14984657492328746
+ },
+ "TD076": {
+  "step": 6,
+  "answer": "2024-01-08: 76,658; 2024-01-06: 92,545; 2024-01-20: 103,179; 2024-01-19: 91,860; 2024-01-21: 80,079 ... (31 rows)",
+  "gap": null
+ },
+ "TD077": {
+  "step": 6,
+  "answer": "2024-01-08: 19.10; 2024-01-06: 17.68; 2024-01-20: 16.64; 2024-01-19: 17.55; 2024-01-21: 18.80 ... (31 rows)",
+  "gap": null
+ },
+ "TD078": {
+  "step": 6,
+  "answer": "2024-01-08: 1,464,463.69; 2024-01-06: 1,635,846.75; 2024-01-20: 1,717,025.51; 2024-01-19: 1,612,063.32; 2024-01-21: 1,505,292.65 ... (31 rows)",
+  "gap": null
+ },
+ "TD079": {
+  "step": 6,
+  "answer": "2024-01-08: 3.58; 2024-01-06: 3.20; 2024-01-20: 2.86; 2024-01-19: 3.07; 2024-01-21: 3.60 ... (31 rows)",
+  "gap": null
+ },
+ "TD080": {
+  "step": 6,
+  "answer": "2024-01-20: 13,740; 2024-01-19: 12,674; 2024-01-06: 15,074; 2024-01-08: 12,267; 2024-01-26: 14,048 ... (31 rows)",
+  "gap": null
+ },
+ "TD081": {
+  "step": 4,
+  "answer": "2024-01-19: 3,708; 2024-01-08: 4,813; 2024-01-06: 4,465; 2024-01-20: 3,715; 2024-01-21: 4,918 ... (31 rows)",
+  "gap": null
+ },
+ "TD082": {
+  "step": 6,
+  "answer": "2024-01-06: 40; 2024-01-19: 42.23; 2024-01-08: 42.27; 2024-01-20: 41.21; 2024-01-17: 42.98 ... (31 rows)",
+  "gap": null
+ },
+ "TD083": {
+  "step": 6,
+  "answer": "2024-01-08: 4.24; 2024-01-06: 3.91; 2024-01-20: 3.70; 2024-01-19: 3.98; 2024-01-21: 4.22 ... (31 rows)",
+  "gap": null
+ },
+ "TD084": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 579,733; 2024-01-22 00:00:00: 678,678; 2024-01-15 00:00:00: 648,176; 2024-01-08 00:00:00: 646,823; 2024-01-29 00:00:00: 276,235",
+  "gap": null
+ },
+ "TD085": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 19.56; 2024-01-22 00:00:00: 18.17; 2024-01-15 00:00:00: 18.32; 2024-01-08 00:00:00: 18.29; 2024-01-29 00:00:00: 18.10",
+  "gap": null
+ },
+ "TD086": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 11,338,238.60; 2024-01-22 00:00:00: 12,329,357.87; 2024-01-15 00:00:00: 11,874,060.65; 2024-01-08 00:00:00: 11,831,855.06; 2024-01-29 00:00:00: 4,998,930.73",
+  "gap": null
+ },
+ "TD087": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 3.67; 2024-01-22 00:00:00: 3.14; 2024-01-15 00:00:00: 3.24; 2024-01-08 00:00:00: 3.26; 2024-01-29 00:00:00: 3.13",
+  "gap": null
+ },
+ "TD088": {
+  "step": 6,
+  "answer": "2024-01-08: 7,349; 2024-01-06: 6,596; 2024-01-19: 6,309; 2024-01-20: 5,468; 2024-01-21: 7,581 ... (31 rows)",
+  "gap": null
+ },
+ "TD089": {
+  "step": 6,
+  "answer": "2024-01-22 00:00:00: 22,780; 2024-01-01 00:00:00: 21,917; 2024-01-15 00:00:00: 24,031; 2024-01-08 00:00:00: 23,350; 2024-01-29 00:00:00: 9,845",
+  "gap": null
+ },
+ "TD090": {
+  "step": 6,
+  "answer": "2024-01-08: 260,817.91; 2024-01-06: 281,608.53; 2024-01-20: 301,930.15; 2024-01-19: 297,062.33; 2024-01-21: 268,038.67 ... (31 rows)",
+  "gap": null
+ },
+ "CD001": {
+  "step": 4,
+  "answer": "247,099",
+  "gap": null
+ },
+ "CD002": {
+  "step": 6,
+  "answer": "163,024",
+  "gap": null
+ },
+ "CD003": {
+  "step": 6,
+  "answer": "165,931",
+  "gap": null
+ },
+ "CD004": {
+  "step": 6,
+  "answer": "27,437",
+  "gap": null
+ },
+ "CD005": {
+  "step": 6,
+  "answer": "123,075",
+  "gap": null
+ },
+ "CD006": {
+  "step": 6,
+  "answer": "106,446",
+  "gap": null
+ },
+ "CD007": {
+  "step": 6,
+  "answer": "68,496",
+  "gap": null
+ },
+ "CD008": {
+  "step": 6,
+  "answer": "8,628",
+  "gap": null
+ },
+ "CD009": {
+  "step": 6,
+  "answer": "316,870",
+  "gap": null
+ },
+ "CD010": {
+  "step": 6,
+  "answer": "228,105",
+  "gap": null
+ },
+ "CD011": {
+  "step": 4,
+  "answer": "65,610",
+  "gap": null
+ },
+ "CD012": {
+  "step": 6,
+  "answer": "17,944",
+  "gap": null
+ },
+ "CD013": {
+  "step": 6,
+  "answer": "36,358",
+  "gap": null
+ },
+ "CD014": {
+  "step": 6,
+  "answer": "39,311",
+  "gap": null
+ },
+ "CD015": {
+  "step": 6,
+  "answer": "3,421",
+  "gap": null
+ },
+ "CD016": {
+  "step": 6,
+  "answer": "2,466",
+  "gap": null
+ },
+ "CD017": {
+  "step": 6,
+  "answer": "58,581",
+  "gap": null
+ },
+ "CD018": {
+  "step": 6,
+  "answer": "17,345",
+  "gap": null
+ },
+ "CD019": {
+  "step": 6,
+  "answer": "240,266",
+  "gap": null
+ },
+ "CD020": {
+  "step": 6,
+  "answer": "196,360",
+  "gap": null
+ },
+ "CD021": {
+  "step": 1,
+  "answer": "73,159",
+  "gap": null,
+  "unclear": "Our SQL stops at 4:59. Does 5:00 to 5:59 count too?",
+  "ours": "73,159",
+  "other": "83,886",
+  "clearer": "How many requests were opened from midnight to 4:59 am?"
+ },
+ "CD022": {
+  "step": 4,
+  "answer": "81,662",
+  "gap": null
+ },
+ "CD023": {
+  "step": 6,
+  "answer": "51,325",
+  "gap": null
+ },
+ "CD024": {
+  "step": 6,
+  "answer": "26,689",
+  "gap": null
+ },
+ "CD025": {
+  "step": 6,
+  "answer": "DEP: 38,764; EDC: 7,006; NYPD: 316,870; DPR: 19,669; DOHMH: 19,126 ... (14 rows)",
+  "gap": null
+ },
+ "CD026": {
+  "step": 6,
+  "answer": "12: 47,699; 13: 45,761; 14: 46,327; 18: 36,279; 23: 30,192 ... (24 rows)",
+  "gap": null
+ },
+ "CD027": {
+  "step": 6,
+  "answer": "6: 114,898; 5: 121,438; 3: 121,791; 7: 97,491; 1: 98,869 ... (7 rows)",
+  "gap": null
+ },
+ "CD028": {
+  "step": 6,
+  "answer": "BRONX: 18,466; MANHATTAN: 17,072; BROOKLYN: 47,599; QUEENS: 36,358; STATEN ISLAND: 3,580",
+  "gap": null
+ },
+ "CD029": {
+  "step": 6,
+  "answer": "BRONX: 39,311; MANHATTAN: 23,340; BROOKLYN: 26,906; QUEENS: 15,754; STATEN ISLAND: 1,135",
+  "gap": null
+ },
+ "CD030": {
+  "step": 6,
+  "answer": "BRONX: 17,944; MANHATTAN: 14,808; BROOKLYN: 20,500; QUEENS: 13,720; STATEN ISLAND: 1,524",
+  "gap": null
+ },
+ "CD031": {
+  "step": 6,
+  "answer": "BRONX: 6,367; MANHATTAN: 1,186; BROOKLYN: 16,436; QUEENS: 17,947; STATEN ISLAND: 1,131",
+  "gap": null
+ },
+ "CD032": {
+  "step": 4,
+  "answer": "BRONX: 1,365; MANHATTAN: 2,128; BROOKLYN: 3,421; STATEN ISLAND: 219; QUEENS: 1,495",
+  "gap": null
+ },
+ "CD033": {
+  "step": 6,
+  "answer": "BRONX: 1,953; MANHATTAN: 3,146; BROOKLYN: 4,567; QUEENS: 6,744; STATEN ISLAND: 2,466",
+  "gap": null
+ },
+ "CD034": {
+  "step": 6,
+  "answer": "BRONX: 52,031; MANHATTAN: 58,581; BROOKLYN: 106,086; QUEENS: 91,388; STATEN ISLAND: 8,784",
+  "gap": null
+ },
+ "CD035": {
+  "step": 6,
+  "answer": "BRONX: 81,431; MANHATTAN: 47,626; BROOKLYN: 63,781; QUEENS: 31,670; STATEN ISLAND: 3,597",
+  "gap": null
+ },
+ "CD036": {
+  "step": 6,
+  "answer": "BRONX: 6,425; MANHATTAN: 9,531; BROOKLYN: 15,466; QUEENS: 17,345; STATEN ISLAND: 4,536",
+  "gap": null
+ },
+ "CD037": {
+  "step": 6,
+  "answer": "BRONX: 8,881; MANHATTAN: 11,441; BROOKLYN: 23,189; QUEENS: 17,838; STATEN ISLAND: 4,261",
+  "gap": null
+ },
+ "CD038": {
+  "step": 6,
+  "answer": "BRONX: 39,475; MANHATTAN: 41,995; BROOKLYN: 59,241; QUEENS: 49,165; STATEN ISLAND: 6,484",
+  "gap": null
+ },
+ "CD039": {
+  "step": 6,
+  "answer": "BRONX: 61,490; MANHATTAN: 59,473; BROOKLYN: 91,108; QUEENS: 65,518; STATEN ISLAND: 9,471",
+  "gap": null
+ },
+ "CD040": {
+  "step": 1,
+  "answer": "BRONX: 16,127; MANHATTAN: 15,399; BROOKLYN: 21,456; QUEENS: 18,617; STATEN ISLAND: 1,560",
+  "gap": null,
+  "unclear": "Our SQL stops at 4:59. Does 5:00 to 5:59 count too?",
+  "ours": "Brooklyn 21,456",
+  "other": "Brooklyn 24,753",
+  "clearer": "How many requests came from each borough from midnight to 4:59 am?"
+ },
+ "CD041": {
+  "step": 6,
+  "answer": "12: 15,316; 13: 14,459; 14: 14,250; 18: 11,064; 9: 16,979 ... (24 rows)",
+  "gap": null
+ },
+ "CD042": {
+  "step": 6,
+  "answer": "18: 7,958; 13: 9,846; 12: 9,839; 14: 10,045; 17: 8,618 ... (24 rows)",
+  "gap": null
+ },
+ "CD043": {
+  "step": 4,
+  "answer": "18: 3,255; 14: 2,077; 13: 1,738; 12: 1,721; 9: 1,520 ... (24 rows)",
+  "gap": null
+ },
+ "CD044": {
+  "step": 6,
+  "answer": "12: 6,252; 14: 5,745; 18: 5,609; 13: 5,896; 23: 4,766 ... (24 rows)",
+  "gap": null
+ },
+ "CD045": {
+  "step": 6,
+  "answer": "6: 13,150; 5: 15,942; 1: 14,263; 3: 18,001; 7: 13,229 ... (7 rows)",
+  "gap": null
+ },
+ "CD046": {
+  "step": 6,
+  "answer": "Noise - Vehicle: 9,093; Noise - Commercial: 15,165; Noise - Residential: 68,496; Noise - Street/Sidewalk: 15,718",
+  "gap": null
+ },
+ "CD047": {
+  "step": 6,
+  "answer": "afternoon: 268,700; evening: 205,019; night: 83,886; morning: 236,172",
+  "gap": null
+ },
+ "CD048": {
+  "step": 6,
+  "answer": "6: 46,258; 5: 44,221; 3: 41,090; 7: 47,785; 1: 50,647 ... (7 rows)",
+  "gap": null
+ },
+ "CD049": {
+  "step": 6,
+  "answer": "Illegal Parking: 123,075",
+  "gap": 0.13511273613650213
+ },
+ "CD050": {
+  "step": 6,
+  "answer": "Illegal Parking: 123,075; HEAT/HOT WATER: 106,446; Noise - Residential: 68,496; Blocked Driveway: 43,067; UNSANITARY CONDITION: 28,183",
+  "gap": 0.13511273613650213
+ },
+ "CD051": {
+  "step": 6,
+  "answer": "NYPD: 316,870; HPD: 228,105; DSNY: 65,610",
+  "gap": 0.18757811309251637
+ },
+ "CD052": {
+  "step": 6,
+  "answer": "STATEN ISLAND: 27,437",
+  "gap": 0.8316996270487781
+ },
+ "CD053": {
+  "step": 4,
+  "answer": "HEAT/HOT WATER: 39,311; Illegal Parking: 18,466; Noise - Residential: 17,944",
+  "gap": 0.028268168525939566
+ },
+ "CD054": {
+  "step": 6,
+  "answer": "Illegal Parking: 36,358; Blocked Driveway: 17,947; HEAT/HOT WATER: 15,754",
+  "gap": 0.12219312419903047
+ },
+ "CD055": {
+  "step": 6,
+  "answer": "HEAT/HOT WATER: 23,340; Illegal Parking: 17,072; Noise - Residential: 14,808",
+  "gap": 0.13261480787253982
+ },
+ "CD056": {
+  "step": 6,
+  "answer": "Illegal Parking: 3,580; Street Condition: 2,466; Noise - Residential: 1,524",
+  "gap": 0.25065616797900264
+ },
+ "CD057": {
+  "step": 6,
+  "answer": "BROOKLYN: 20,500",
+  "gap": 0.12468292682926829
+ },
+ "CD058": {
+  "step": 6,
+  "answer": "BRONX: 39,311",
+  "gap": 0.31556053013151536
+ },
+ "CD059": {
+  "step": 6,
+  "answer": "BROOKLYN: 47,599",
+  "gap": 0.23616042353830963
+ },
+ "CD060": {
+  "step": 6,
+  "answer": "QUEENS: 17,947",
+  "gap": 0.08419234412436619
+ },
+ "CD061": {
+  "step": 6,
+  "answer": "Derelict Vehicles: 12,364; Dirty Condition: 11,357; Illegal Dumping: 7,104",
+  "gap": 0.011824324324324325
+ },
+ "CD062": {
+  "step": 2,
+  "answer": "9: 49,509",
+  "gap": 0.003272132339574623
+ },
+ "CD063": {
+  "step": 6,
+  "answer": "22: 6,494",
+  "gap": 0.025100092392978134
+ },
+ "CD064": {
+  "step": 4,
+  "answer": "2024-01-18: 12,555",
+  "gap": 0.06945440063719634
+ },
+ "CD065": {
+  "step": 6,
+  "answer": "7: 97,491",
+  "gap": 0.01393763464786738
+ },
+ "CD066": {
+  "step": 1,
+  "answer": "Noise - Residential: 16,889",
+  "gap": 0.29682041565516015,
+  "unclear": "Our SQL stops at 4:59. Does 5:00 to 5:59 count too?",
+  "ours": "Noise - Residential",
+  "other": "Noise - Residential",
+  "clearer": "What is the most common complaint type from midnight to 4:59 am?"
+ },
+ "CD067": {
+  "step": 6,
+  "answer": "QUEENS: 190,286",
+  "gap": 0.14326855365082033
+ },
+ "CD068": {
+  "step": 6,
+  "answer": "MANHATTAN: 165,931",
+  "gap": 0.01751933032405036
+ },
+ "CD069": {
+  "step": 6,
+  "answer": "BROOKLYN: 247,099",
+  "gap": 0.22991999158232126
+ },
+ "CD070": {
+  "step": 6,
+  "answer": "BROOKLYN: 20,500",
+  "gap": 0.12468292682926829
+ },
+ "CD071": {
+  "step": 3,
+  "answer": "BROOKLYN: 26,906",
+  "gap": 0.1325354939418717,
+  "model": "It compared with the Bronx instead of Brooklyn."
+ },
+ "CD072": {
+  "step": 3,
+  "answer": "BROOKLYN: 47,599",
+  "gap": 0.23616042353830963,
+  "model": "It compared with the Bronx instead of Brooklyn. The automatic check made it repair this."
+ },
+ "CD073": {
+  "step": 3,
+  "answer": "BROOKLYN: 3,421",
+  "gap": 0.37795966091786026,
+  "model": "It compared with the Bronx instead of Brooklyn."
+ },
+ "CD074": {
+  "step": 6,
+  "answer": "Illegal Parking: 123,075",
+  "gap": 0.13511273613650213
+ },
+ "CD075": {
+  "step": 6,
+  "answer": "Noise - Street/Sidewalk: 15,718",
+  "gap": 0.0351825932052424
+ },
+ "CD076": {
+  "step": 6,
+  "answer": "Blocked Driveway: 17,947",
+  "gap": 0.12219312419903047
+ },
+ "CD077": {
+  "step": 6,
+  "answer": "NYPD: 316,870",
+  "gap": 0.28013065294915895
+ },
+ "CD078": {
+  "step": 4,
+  "answer": "HPD: 81,431",
+  "gap": 0.36104186366371527
+ },
+ "CD079": {
+  "step": 6,
+  "answer": "1: 287,060",
+  "gap": 0.07179335330592908
+ },
+ "CD080": {
+  "step": 3,
+  "answer": "1: 51,325",
+  "gap": 0.4093326838772528,
+  "model": "It returned all months, sorted by month."
+ },
+ "CD081": {
+  "step": 6,
+  "answer": "False: 473,719",
+  "gap": 0.3243716211509355
+ },
+ "CD082": {
+  "step": 6,
+  "answer": "2024-03-10: 7,771; 2024-03-15: 8,870; 2024-03-01: 8,949; 2024-01-19: 9,365; 2024-01-08: 9,752 ... (91 rows)",
+  "gap": null
+ },
+ "CD083": {
+  "step": 6,
+  "answer": "2024-01-22 00:00:00: 63,451; 2024-01-01 00:00:00: 60,460; 2024-02-26 00:00:00: 59,624; 2024-02-12 00:00:00: 54,897; 2024-01-15 00:00:00: 69,348 ... (13 rows)",
+  "gap": null
+ },
+ "CD084": {
+  "step": 6,
+  "answer": "2024-01-22 00:00:00: 8,407; 2024-01-01 00:00:00: 10,026; 2024-02-26 00:00:00: 5,714; 2024-02-12 00:00:00: 8,465; 2024-02-19 00:00:00: 7,973 ... (13 rows)",
+  "gap": null
+ },
+ "CD085": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 5,665; 2024-01-22 00:00:00: 5,488; 2024-02-26 00:00:00: 5,545; 2024-02-12 00:00:00: 5,108; 2024-03-04 00:00:00: 5,039 ... (13 rows)",
+  "gap": null
+ },
+ "CD086": {
+  "step": 6,
+  "answer": "2024-01-22 00:00:00: 9,752; 2024-01-01 00:00:00: 9,500; 2024-02-26 00:00:00: 9,681; 2024-02-12 00:00:00: 8,116; 2024-01-15 00:00:00: 7,351 ... (13 rows)",
+  "gap": null
+ },
+ "CD087": {
+  "step": 6,
+  "answer": "2024-01-22 00:00:00: 12,855; 2024-01-01 00:00:00: 12,908; 2024-02-26 00:00:00: 11,866; 2024-02-12 00:00:00: 11,626; 2024-02-19 00:00:00: 11,893 ... (13 rows)",
+  "gap": null
+ },
+ "CD088": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 12,273; 2024-01-22 00:00:00: 13,567; 2024-02-26 00:00:00: 12,436; 2024-02-12 00:00:00: 11,507; 2024-03-04 00:00:00: 12,286 ... (13 rows)",
+  "gap": null
+ },
+ "CD089": {
+  "step": 4,
+  "answer": "2024-01-22 00:00:00: 14,520; 2024-01-01 00:00:00: 13,619; 2024-02-26 00:00:00: 14,796; 2024-02-12 00:00:00: 12,890; 2024-01-15 00:00:00: 14,963 ... (13 rows)",
+  "gap": null
+ },
+ "CD090": {
+  "step": 6,
+  "answer": "2024-01-08: 1,336; 2024-01-20: 2,901; 2024-03-01: 1,030; 2024-03-26: 906; 2024-03-22: 1,102 ... (91 rows)",
+  "gap": null
+ },
+ "CD091": {
+  "step": 6,
+  "answer": "1: 103,949; 3: 114,149; 2: 98,772",
+  "gap": null
+ },
+ "CD092": {
+  "step": 6,
+  "answer": "1: 23,408; 3: 21,988; 2: 20,214",
+  "gap": null
+ },
+ "CD093": {
+  "step": 6,
+  "answer": "1: 2,869; 3: 2,893; 2: 2,866",
+  "gap": null
+ },
+ "CD094": {
+  "step": 6,
+  "answer": "1: 4,971; 3: 8,077; 2: 5,828",
+  "gap": null
+ },
+ "CD095": {
+  "step": 6,
+  "answer": "3: 9,823; 1: 9,471; 2: 8,143",
+  "gap": null
+ },
+ "TX01": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "TX02": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "TX03": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "TX04": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "TX05": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "TX06": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "TX07": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "TX08": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "TX09": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "TX10": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX01": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX02": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX03": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX04": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX05": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX06": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX07": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX08": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX09": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "CX10": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AD001": {
+  "step": 6,
+  "answer": "5.52",
+  "gap": null
+ },
+ "AD002": {
+  "step": 6,
+  "answer": "8.10",
+  "gap": null
+ },
+ "AD003": {
+  "step": 6,
+  "answer": "3.66",
+  "gap": null
+ },
+ "AD004": {
+  "step": 4,
+  "answer": "14.53",
+  "gap": null
+ },
+ "AD005": {
+  "step": 6,
+  "answer": "8.44",
+  "gap": null
+ },
+ "AD006": {
+  "step": 6,
+  "answer": "-1.29",
+  "gap": null
+ },
+ "AD007": {
+  "step": 6,
+  "answer": "834.63",
+  "gap": null
+ },
+ "AD008": {
+  "step": 6,
+  "answer": "1,312.71",
+  "gap": null
+ },
+ "AD009": {
+  "step": 6,
+  "answer": "12.87",
+  "gap": null
+ },
+ "AD010": {
+  "step": 6,
+  "answer": "5.35",
+  "gap": null
+ },
+ "AD011": {
+  "step": 6,
+  "answer": "1.84",
+  "gap": null
+ },
+ "AD012": {
+  "step": 6,
+  "answer": "150,123,032",
+  "gap": null
+ },
+ "AD013": {
+  "step": 6,
+  "answer": "1,259,706",
+  "gap": null
+ },
+ "AD014": {
+  "step": 4,
+  "answer": "69,699",
+  "gap": null
+ },
+ "AD015": {
+  "step": 6,
+  "answer": "45,120",
+  "gap": null
+ },
+ "AD016": {
+  "step": 6,
+  "answer": "23,391",
+  "gap": null
+ },
+ "AD017": {
+  "step": 6,
+  "answer": "5,049",
+  "gap": null
+ },
+ "AD018": {
+  "step": 6,
+  "answer": "69,313",
+  "gap": null
+ },
+ "AD019": {
+  "step": 3,
+  "answer": "5,166",
+  "gap": null,
+  "model": "It counted flights to Los Angeles, not from there."
+ },
+ "AD020": {
+  "step": 6,
+  "answer": "1,473",
+  "gap": null
+ },
+ "AD021": {
+  "step": 3,
+  "answer": "27,769",
+  "gap": null,
+  "model": "It started at 8 pm instead of 10 pm."
+ },
+ "AD022": {
+  "step": 6,
+  "answer": "0.02",
+  "gap": null
+ },
+ "AD023": {
+  "step": 6,
+  "answer": "WN: 220,596; DL: 145,602; OO: 110,139; F9: 28,536; B6: 38,815 ... (15 rows)",
+  "gap": null
+ },
+ "AD024": {
+  "step": 6,
+  "answer": "WN: 3.66; DL: 0.14; OO: 9.50; F9: 9.22; B6: 10.55 ... (15 rows)",
+  "gap": null
+ },
+ "AD025": {
+  "step": 6,
+  "answer": "WN: 10.05; DL: 8.10; OO: 14.68; F9: 14.51; B6: 17.03 ... (15 rows)",
+  "gap": null
+ },
+ "AD026": {
+  "step": 4,
+  "answer": "WN: 737.57; DL: 952.73; OO: 460.01; F9: 926.51; B6: 1,175.74 ... (15 rows)",
+  "gap": null
+ },
+ "AD027": {
+  "step": 1,
+  "answer": "WN: 162,704,932; DL: 138,718,995; OO: 50,664,973; F9: 26,438,751; B6: 45,636,289 ... (15 rows)",
+  "gap": null,
+  "unclear": "\"Flown\": our SQL also counts cancelled flights, which never flew.",
+  "ours": "American (AA) 150.1 million",
+  "other": "American (AA) 148.9 million",
+  "clearer": "What is the total distance of all planned flights of each airline, in miles?"
+ },
+ "AD028": {
+  "step": 6,
+  "answer": "WN: 4,032; OO: 3,093; DL: 575; YX: 1,365; F9: 346 ... (15 rows)",
+  "gap": null
+ },
+ "AD029": {
+  "step": 6,
+  "answer": "WN: 46,790; DL: 147,886; OO: 406,165; F9: 15,937; B6: 21,272 ... (15 rows)",
+  "gap": null
+ },
+ "AD030": {
+  "step": 6,
+  "answer": "WN: 5,601; DL: 32,696; OO: 1,532; B6: 511; F9: 1,476 ... (13 rows)",
+  "gap": null
+ },
+ "AD031": {
+  "step": 3,
+  "answer": "WN: 7,348; DL: 3,611; B6: 2,765; F9: 3,807; NK: 4,323 ... (8 rows)",
+  "gap": null,
+  "model": "It counted flights from Orlando, not to there."
+ },
+ "AD032": {
+  "step": 6,
+  "answer": "6: 149,482; 5: 168,124; 1: 147,565; 7: 127,479; 3: 152,860 ... (7 rows)",
+  "gap": null
+ },
+ "AD033": {
+  "step": 6,
+  "answer": "6: 11.84; 5: 8.01; 1: 13.53; 7: 12.10; 3: 14.30 ... (7 rows)",
+  "gap": null
+ },
+ "AD034": {
+  "step": 6,
+  "answer": "6: 6.45; 5: 1.36; 1: 7.50; 7: 6.42; 3: 8.38 ... (7 rows)",
+  "gap": null
+ },
+ "AD035": {
+  "step": 6,
+  "answer": "6: 3,521; 5: 2,209; 3: 5,157; 7: 2,301; 1: 2,982 ... (7 rows)",
+  "gap": null
+ },
+ "AD036": {
+  "step": 6,
+  "answer": "18: 67,724; 13: 66,164; 14: 63,148; 12: 64,920; 16: 63,673 ... (24 rows)",
+  "gap": null
+ },
+ "AD037": {
+  "step": 6,
+  "answer": "18: 799.97; 13: 806.83; 14: 818.31; 12: 822.07; 16: 817.46 ... (17 rows)",
+  "gap": null
+ },
+ "AD038": {
+  "step": 4,
+  "answer": "18: 16.13; 13: 13.57; 14: 13.81; 12: 11.85; 16: 14.94 ... (17 rows)",
+  "gap": null
+ },
+ "AD039": {
+  "step": 6,
+  "answer": "JFK: 18,713; EWR: 20,069; LGA: 25,344",
+  "gap": null
+ },
+ "AD040": {
+  "step": 6,
+  "answer": "JFK: 11.21; EWR: 8.43; LGA: 10.43",
+  "gap": null
+ },
+ "AD041": {
+  "step": 6,
+  "answer": "JFK: 1,210.42; EWR: 1,117.26; LGA: 755.86",
+  "gap": null
+ },
+ "AD042": {
+  "step": 1,
+  "answer": "500 to 1000: 389,119; 2000 or more: 63,947; under 500: 359,224; 1000 to 2000: 254,201",
+  "gap": null,
+  "unclear": "Which band has a trip of exactly 1000 miles? Our SQL puts it in the higher one.",
+  "ours": "\"500 to 1000\": 389,119",
+  "other": "\"500 to 1000\": 389,259",
+  "clearer": "How many flights fall in each distance band: under 500, 500 to under 1000, 1000 to under 2000, 2000 or more miles?"
+ },
+ "AD043": {
+  "step": 1,
+  "answer": "500 to 1000: 6.03; 2000 or more: 1.84; under 500: 5.24; 1000 to 2000: 6.03",
+  "gap": null,
+  "unclear": "Which band has a trip of exactly 1000 miles? Our SQL puts it in the higher one.",
+  "ours": "\"500 to 1000\": 6.032",
+  "other": "\"500 to 1000\": 6.030",
+  "clearer": "What is the average arrival delay in each distance band: under 500, 500 to under 1000, 1000 to under 2000, 2000 or more miles?"
+ },
+ "AD044": {
+  "step": 6,
+  "answer": "afternoon: 14.05; evening: 16.06; night: 7.32; morning: 7.25",
+  "gap": null
+ },
+ "AD045": {
+  "step": 6,
+  "answer": "ATL: 51,136; DFW: 46,249; DEN: 45,120; ORD: 39,874; CLT: 32,146",
+  "gap": 0.024411338623537806
+ },
+ "AD046": {
+  "step": 1,
+  "answer": "ATL: 51,096",
+  "gap": 0.09460623140754658,
+  "unclear": "\"Arriving flights\": our SQL also counts cancelled flights.",
+  "ours": "ATL, 51,096",
+  "other": "ATL, 50,754",
+  "clearer": "Which airport has the most planned arriving flights, counting cancelled ones too?"
+ },
+ "AD047": {
+  "step": 6,
+  "answer": "DEN: 15,392; LAS: 13,390; DAL: 11,190",
+  "gap": 0.01903485254691689
+ },
+ "AD048": {
+  "step": 6,
+  "answer": "DEN: 15,406; ORD: 13,177; EWR: 11,355",
+  "gap": 0.07538529282254514
+ },
+ "AD049": {
+  "step": 6,
+  "answer": "MCO: 1,525; FLL: 1,411; LGA: 1,267",
+  "gap": 0.05445935280189424
+ },
+ "AD050": {
+  "step": 6,
+  "answer": "PHX: 1,566; LAS: 1,375; SLC: 1,301",
+  "gap": 0.05381818181818182
+ },
+ "AD051": {
+  "step": 3,
+  "answer": "UA: 13,177",
+  "gap": 0.39250208696971994,
+  "model": "It returned all groups, not only the first one."
+ },
+ "AD052": {
+  "step": 3,
+  "answer": "DFW: 3,749",
+  "gap": 0.057882101893838356,
+  "model": "It returned all groups, not only the first one."
+ },
+ "AD053": {
+  "step": 4,
+  "answer": "WN: 220,596",
+  "gap": 0.30998295526664127
+ },
+ "AD054": {
+  "step": 6,
+  "answer": "UA: 5,049",
+  "gap": 0.2014260249554367
+ },
+ "AD055": {
+  "step": 2,
+  "answer": "WN: 41,743; AA: 35,121; OO: 21,236",
+  "gap": 0.007675645130909776
+ },
+ "AD056": {
+  "step": 6,
+  "answer": "AA: 12.04",
+  "gap": 0.12376351853911753
+ },
+ "AD057": {
+  "step": 6,
+  "answer": "YX: 2.43",
+  "gap": 0.7004745592204803
+ },
+ "AD058": {
+  "step": 6,
+  "answer": "B6: 17.03; AA: 16.68; OO: 14.68",
+  "gap": 0.011887067554189945
+ },
+ "AD059": {
+  "step": 6,
+  "answer": "AS: 1,392.75",
+  "gap": 0.1558138440416176
+ },
+ "AD060": {
+  "step": 6,
+  "answer": "OO: 406,165",
+  "gap": 0.5665973188236307
+ },
+ "AD061": {
+  "step": 6,
+  "answer": "6: 78,192",
+  "gap": 0.06495549416820134
+ },
+ "AD062": {
+  "step": 6,
+  "answer": "19: 17.23",
+  "gap": 0.04083243614237541
+ },
+ "AD063": {
+  "step": 6,
+  "answer": "5: 168,124",
+  "gap": 0.01227070495586591
+ },
+ "AD064": {
+  "step": 4,
+  "answer": "3: 8.38",
+  "gap": 0.04222234556045043
+ },
+ "AD065": {
+  "step": 3,
+  "answer": "2024-01-15: 2,962",
+  "gap": 0.287305874409183,
+  "model": "It counted all flights, not only cancelled ones."
+ },
+ "AD066": {
+  "step": 2,
+  "answer": "2024-01-13: 15,483",
+  "gap": 0.0011612154054577125
+ },
+ "AD067": {
+  "step": 6,
+  "answer": "AA: 12.04",
+  "gap": 0.9881508465575212
+ },
+ "AD068": {
+  "step": 6,
+  "answer": "UA: 11.86",
+  "gap": 0.15255833414202022
+ },
+ "AD069": {
+  "step": 6,
+  "answer": "NK: 40,344",
+  "gap": 0.0378990680150704
+ },
+ "AD070": {
+  "step": 6,
+  "answer": "ATL: 51,136",
+  "gap": 0.09556867959949937
+ },
+ "AD071": {
+  "step": 6,
+  "answer": "LGA: 25,344",
+  "gap": 0.26163983585858586
+ },
+ "AD072": {
+  "step": 6,
+  "answer": "JFK: 11.21",
+  "gap": 0.2477420968819086
+ },
+ "AD073": {
+  "step": 6,
+  "answer": "DEN: 15.15",
+  "gap": 0.04095032936526624
+ },
+ "AD074": {
+  "step": 6,
+  "answer": "AA: 986.26",
+  "gap": 0.033996459699725756
+ },
+ "AD075": {
+  "step": 6,
+  "answer": "AA: 1,373",
+  "gap": 0.5812090313182812
+ },
+ "AD076": {
+  "step": 4,
+  "answer": "True: 12.87",
+  "gap": 0.1309607742045241
+ },
+ "AD077": {
+  "step": 6,
+  "answer": "False: 8.47",
+  "gap": 0.8276427359362333
+ },
+ "AD078": {
+  "step": 6,
+  "answer": "1: 547,270",
+  "gap": 0.05125258099292854
+ },
+ "AD079": {
+  "step": 3,
+  "answer": "1: 10.35",
+  "gap": 0.9426411121321241,
+  "model": "It gave one average for both months together."
+ },
+ "AD080": {
+  "step": 6,
+  "answer": "1: 20,389",
+  "gap": 0.8527637451567022
+ },
+ "AD081": {
+  "step": 6,
+  "answer": "False: 617,398",
+  "gap": 0.27260373373415525
+ },
+ "AD082": {
+  "step": 6,
+  "answer": "DL: 5,324",
+  "gap": 0.1117580766341097
+ },
+ "AD083": {
+  "step": 6,
+  "answer": "WN: 10.62",
+  "gap": 0.4744581544516153
+ },
+ "AD084": {
+  "step": 6,
+  "answer": "False: 748,483",
+  "gap": 0.5751299628715683
+ },
+ "AD085": {
+  "step": 6,
+  "answer": "2024-01-19: 18,698; 2024-01-08: 18,471; 2024-02-04: 18,400; 2024-01-20: 15,535; 2024-02-22: 19,122 ... (60 rows)",
+  "gap": null
+ },
+ "AD086": {
+  "step": 6,
+  "answer": "2024-01-19: 26.13; 2024-01-08: 18.23; 2024-02-04: 14.98; 2024-01-20: 4.81; 2024-02-22: -1.64 ... (60 rows)",
+  "gap": null
+ },
+ "AD087": {
+  "step": 4,
+  "answer": "2024-01-19: 27.14; 2024-01-08: 20.76; 2024-02-04: 20.01; 2024-01-20: 11.78; 2024-02-22: 5.24 ... (60 rows)",
+  "gap": null
+ },
+ "AD088": {
+  "step": 6,
+  "answer": "2024-02-04: 446; 2024-01-08: 656; 2024-01-20: 304; 2024-01-19: 973; 2024-01-06: 386 ... (60 rows)",
+  "gap": null
+ },
+ "AD089": {
+  "step": 6,
+  "answer": "2024-01-19: 3,034; 2024-02-22: 587; 2024-02-04: 1,941; 2024-01-06: 1,466; 2024-01-08: 2,092 ... (60 rows)",
+  "gap": null
+ },
+ "AD090": {
+  "step": 6,
+  "answer": "2024-01-08: 845; 2024-01-06: 782; 2024-01-19: 916; 2024-01-20: 756; 2024-02-22: 921 ... (60 rows)",
+  "gap": null
+ },
+ "AD091": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 126,699; 2024-01-22 00:00:00: 123,453; 2024-02-26 00:00:00: 73,698; 2024-02-12 00:00:00: 124,122; 2024-02-19 00:00:00: 128,536 ... (9 rows)",
+  "gap": null
+ },
+ "AD092": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 2.96; 2024-01-22 00:00:00: 5.10; 2024-02-26 00:00:00: 3.28; 2024-02-12 00:00:00: 3.38; 2024-02-19 00:00:00: -2.40 ... (9 rows)",
+  "gap": null
+ },
+ "AD093": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 9.65; 2024-01-22 00:00:00: 11.37; 2024-02-26 00:00:00: 9.40; 2024-02-12 00:00:00: 9.20; 2024-02-19 00:00:00: 5.26 ... (9 rows)",
+  "gap": null
+ },
+ "AD094": {
+  "step": 6,
+  "answer": "2024-01-22 00:00:00: 3,481; 2024-01-01 00:00:00: 1,150; 2024-02-26 00:00:00: 313; 2024-02-12 00:00:00: 1,357; 2024-01-15 00:00:00: 8,223 ... (9 rows)",
+  "gap": null
+ },
+ "AD095": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 28,496; 2024-01-22 00:00:00: 25,372; 2024-02-26 00:00:00: 14,516; 2024-02-12 00:00:00: 25,367; 2024-02-19 00:00:00: 25,337 ... (9 rows)",
+  "gap": null
+ },
+ "AD096": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 4,539; 2024-01-22 00:00:00: 3,868; 2024-02-26 00:00:00: 2,411; 2024-02-12 00:00:00: 4,042; 2024-02-19 00:00:00: 4,254 ... (9 rows)",
+  "gap": null
+ },
+ "AD097": {
+  "step": 4,
+  "answer": "2024-01-22 00:00:00: -1.35; 2024-01-01 00:00:00: -5.03; 2024-02-26 00:00:00: -2.01; 2024-02-12 00:00:00: -1.13; 2024-02-05 00:00:00: -6.88 ... (9 rows)",
+  "gap": null
+ },
+ "AD098": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 8.29; 2024-01-22 00:00:00: 17.16; 2024-02-26 00:00:00: 11.97; 2024-02-12 00:00:00: 4.87; 2024-02-19 00:00:00: 4.55 ... (9 rows)",
+  "gap": null
+ },
+ "AD099": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 71,699; 2024-01-22 00:00:00: 146,720; 2024-02-26 00:00:00: 49,891; 2024-02-12 00:00:00: 84,258; 2024-02-19 00:00:00: 26,494 ... (9 rows)",
+  "gap": null
+ },
+ "AD100": {
+  "step": 6,
+  "answer": "2024-01-01 00:00:00: 109,030,180; 2024-01-22 00:00:00: 102,314,144; 2024-02-26 00:00:00: 61,012,369; 2024-02-12 00:00:00: 103,766,655; 2024-02-19 00:00:00: 107,360,811 ... (9 rows)",
+  "gap": null
+ },
+ "AX01": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AX02": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AX03": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AX04": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AX05": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AX06": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AX07": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AX08": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AX09": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ },
+ "AX10": {
+  "step": 5,
+  "answer": "not run",
+  "gap": null
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "frozen": true,
+  "frozen_at": "2026-12-22T13:31:02+00:00",
+  "rule": "highest coverage with a wrong rate of at most 5% overall and for every type of damage, and an upper bound of at most 10%, on calibration questions",
+  "B": 1.25,
+  "B_pattern": 6,
+  "max_width": 0.3,
+  "match_cut_off": 0.1,
+  "baselines": {
+    "alarm": 0.02,
+    "clean_then_alarm": 0.002,
+    "first_design": [
+      0.005,
+      0.1
+    ],
+    "self_check": 0.7
+  },
+  "calibration": {
+    "pairs": 5223,
+    "questions": 103,
+    "coverage": 0.8526,
+    "wrong_rate": 0.0031,
+    "wrong_rate_upper": 0.0049,
+    "hardest_type": "missing_patterned",
+    "hardest_wrong_rate": 0.0203
+  },
+  "cut_offs_added_at": "2026-12-22T15:39:06+00:00"
+}

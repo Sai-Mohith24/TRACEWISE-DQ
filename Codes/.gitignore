@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.part
+spark-warehouse/
+metastore_db/
+derby.log
+tracewise_data/
+tracewise_logs/

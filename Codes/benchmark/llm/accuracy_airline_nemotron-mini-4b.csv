@@ -1,0 +1,111 @@
+dataset,id,type,split,feasible,accepted,stage,repairs,drafts,self_check,second_opinion,seconds,first_right,last_right
+airline,AD001,number,test,True,True,,0.0,1,0.1853689890791587,0.3419406263209626,4.9,True,True
+airline,AD002,number,calibration,True,False,intent check,,3,0.37742737611987776,0.8466948027486616,8.6,True,True
+airline,AD003,number,calibration,True,True,,1.0,2,0.2034071095933989,0.6778069624666836,6.8,True,True
+airline,AD004,number,test,True,False,intent check,,3,0.4743874719753681,0.03510735155481729,9.1,False,True
+airline,AD005,number,calibration,True,False,intent check,,3,0.39802015809249536,0.7927027278630233,4.9,True,True
+airline,AD006,number,calibration,True,False,intent check,,3,0.36612596270553693,0.01895015639240754,5.3,False,False
+airline,AD007,number,calibration,True,True,,0.0,1,0.4159017723495763,0.7545570041962634,1.1,True,True
+airline,AD008,number,test,True,False,intent check,,3,0.1742032837360699,0.5428113691587005,4.5,True,True
+airline,AD009,number,test,True,False,intent check,,3,0.6784171920010991,0.031397636180425625,6.8,False,False
+airline,AD010,number,calibration,True,False,intent check,,3,0.5275412630690067,0.029458840264889777,10.8,False,False
+airline,AD011,number,test,True,False,intent check,,3,0.5528251099672798,0.7065700295584432,4.5,True,True
+airline,AD012,number,test,True,True,,0.0,1,0.40033362173716025,0.9202591853683807,1.4,True,True
+airline,AD013,number,calibration,True,True,,0.0,1,0.2608140592716973,0.46101183163046894,1.8,True,True
+airline,AD014,number,test,True,False,intent check,,3,0.06191271388575121,0.06033329977879688,7.4,False,False
+airline,AD015,number,calibration,True,True,,2.0,3,0.6140238990591674,0.16560423575261168,5.9,False,True
+airline,AD016,number,test,True,True,,0.0,1,0.4565325266618168,0.8724821935135629,1.3,True,True
+airline,AD017,number,calibration,True,False,intent check,,3,0.4658649337046536,0.7495840388891816,4.6,True,True
+airline,AD018,number,calibration,True,True,,1.0,2,0.30302284479342717,0.7925322266079374,2.8,True,True
+airline,AD019,number,test,True,True,,2.0,3,0.4662404653772687,0.2251318830130429,6.8,False,True
+airline,AD020,number,test,True,False,intent check,,3,0.5628533988734113,0.022260761448600314,7.0,False,False
+airline,AD021,number,test,True,False,intent check,,3,0.43315853640527185,0.13202399063326456,8.1,False,False
+airline,AD022,number,calibration,True,False,intent check,,3,0.001290657390310491,0.17711490998740784,4.0,False,False
+airline,AD023,table,test,True,True,,1.0,2,0.44692043881568255,0.05726434767233661,3.4,True,True
+airline,AD024,table,test,True,True,,0.0,1,0.533743626738308,0.40084801274466436,1.9,True,True
+airline,AD025,table,calibration,True,True,,0.0,1,0.5972945392105479,0.4766998976747859,2.0,True,True
+airline,AD026,table,test,True,False,intent check,,3,0.330681748901224,0.18467361701678792,4.8,True,True
+airline,AD027,table,calibration,True,False,intent check,,3,0.37400965276672343,0.42260506308977097,5.2,True,True
+airline,AD028,table,test,True,False,intent check,,3,0.6634348091490101,0.5701893602550155,4.7,True,True
+airline,AD029,table,test,True,False,intent check,,3,0.255422581548567,0.4991343823907133,4.9,True,True
+airline,AD030,table,calibration,True,True,,0.0,1,0.44420024519984214,0.3039923318913899,2.1,False,False
+airline,AD031,table,calibration,True,True,,1.0,2,0.33902445527215164,0.010144339305265856,3.3,False,False
+airline,AD032,table,calibration,True,True,,0.0,1,0.5458155116649737,0.0822466055864198,1.5,False,False
+airline,AD033,table,calibration,True,True,,1.0,2,0.3516622589058091,0.3973936197534357,4.3,False,True
+airline,AD034,table,test,True,False,intent check,,3,0.5873506869811856,0.035268179146817395,6.5,False,False
+airline,AD035,table,test,True,False,intent check,,3,0.32687851082238284,0.033055329527241814,6.1,False,False
+airline,AD036,table,test,True,True,,1.0,2,0.5364273242904833,0.01486275583894171,3.3,False,False
+airline,AD037,table,calibration,True,False,intent check,,3,0.6343849279981332,0.00854595150926573,7.8,False,False
+airline,AD038,table,test,True,False,intent check,,3,0.5414720819928879,0.014029596549590783,9.2,False,False
+airline,AD039,table,test,True,False,intent check,,3,0.4292495256332983,0.08461357291410943,5.4,False,False
+airline,AD040,table,calibration,True,True,,0.0,1,0.4709386625113663,0.7408593658869894,1.7,True,True
+airline,AD041,table,calibration,True,False,intent check,,3,0.29602830777690525,0.026261055744099378,5.6,False,False
+airline,AD042,table,calibration,True,False,intent check,,3,0.38712033083857766,0.12269447036150667,5.4,False,False
+airline,AD043,table,calibration,True,True,,2.0,3,0.44874117350918674,0.02294548667829486,7.4,False,False
+airline,AD044,table,test,True,False,intent check,,3,0.5592457748986464,0.02620176871606062,8.6,False,False
+airline,AD045,ranking,calibration,True,True,,0.0,1,0.525100579199751,0.3145154409447047,1.8,True,True
+airline,AD046,ranking,calibration,True,True,,2.0,3,0.7168273918500125,0.09328116021512996,4.2,False,True
+airline,AD047,ranking,test,True,True,,0.0,1,0.2530845599012287,0.4916350207387671,1.9,True,True
+airline,AD048,ranking,test,True,True,,0.0,1,0.3068693031304424,0.5193614426955403,2.0,True,True
+airline,AD049,ranking,test,True,True,,0.0,1,0.31564327120404195,0.5757672336445503,1.9,True,True
+airline,AD050,ranking,calibration,True,True,,0.0,1,0.30137420724174485,0.5124201495161192,2.1,True,True
+airline,AD051,ranking,test,True,False,intent check,,3,0.655530634234354,0.022744144406576704,5.3,True,True
+airline,AD052,ranking,calibration,True,True,,2.0,3,0.423066237393462,0.29329341710120976,5.5,False,True
+airline,AD053,ranking,test,True,True,,1.0,2,0.5865540559428846,0.14134583527942823,3.0,False,True
+airline,AD054,ranking,calibration,True,True,,1.0,2,0.6154261688409137,0.10191071130906915,3.4,True,True
+airline,AD055,ranking,calibration,True,True,,1.0,2,0.48424215893524664,0.35794466868888225,3.7,True,True
+airline,AD056,ranking,test,True,False,intent check,,3,0.5775670513650744,0.1395737322419129,5.6,True,True
+airline,AD057,ranking,calibration,True,True,,2.0,3,0.4020248315657299,0.048157263082129434,4.9,False,True
+airline,AD058,ranking,calibration,True,True,,0.0,1,0.6068992473244462,0.24856765470568593,2.0,True,True
+airline,AD059,ranking,test,True,False,intent check,,3,0.5147030927827336,0.05018862350999847,5.1,True,True
+airline,AD060,ranking,test,True,False,intent check,,3,0.36177017710272735,0.26622325036424266,4.8,False,True
+airline,AD061,ranking,calibration,True,True,,1.0,2,0.6837522221746113,0.07043304943434917,3.6,False,False
+airline,AD062,ranking,calibration,True,True,,0.0,1,0.566020669298123,0.052989798716436824,3.0,False,False
+airline,AD063,ranking,test,True,True,,1.0,2,0.4832017785700712,0.34553886034760767,3.9,False,True
+airline,AD064,ranking,test,True,False,intent check,,3,0.46263133630127856,0.1351761882533471,6.1,False,False
+airline,AD065,ranking,calibration,True,True,,1.0,2,0.4018659878256052,0.08455992423463642,3.7,False,False
+airline,AD066,ranking,test,True,False,intent check,,3,0.18853512273431233,0.05947893696474882,5.0,False,False
+airline,AD067,comparison,test,True,False,intent check,,3,0.7613660352152245,0.18349511611407252,5.4,True,True
+airline,AD068,comparison,calibration,True,False,intent check,,3,0.6679141127314402,0.2224675592075812,5.3,True,True
+airline,AD069,comparison,calibration,True,False,intent check,,3,0.563702205344538,0.669399473976224,4.8,False,False
+airline,AD070,comparison,test,True,True,,0.0,1,0.7135874314016074,0.19147487075097155,1.8,True,True
+airline,AD071,comparison,calibration,True,True,,0.0,1,0.628618701055812,0.49733761328601483,1.7,True,True
+airline,AD072,comparison,test,True,True,,0.0,1,0.6057747709893311,0.2834396112487275,1.9,True,True
+airline,AD073,comparison,calibration,True,True,,0.0,1,0.5545589316984794,0.27167660385836734,1.8,True,True
+airline,AD074,comparison,calibration,True,False,intent check,,3,0.5272309029699737,0.052442066687262784,5.6,True,False
+airline,AD075,comparison,calibration,True,False,intent check,,3,0.5115795841948764,0.34844445314756534,5.4,True,True
+airline,AD076,comparison,calibration,True,False,intent check,,3,0.6614367465555795,0.42223878268970216,6.0,True,True
+airline,AD077,comparison,test,True,False,intent check,,3,0.6496835599694261,0.39644700393334636,5.4,False,False
+airline,AD078,comparison,test,True,False,intent check,,3,0.5366593506667469,0.10766001352833782,8.9,False,False
+airline,AD079,comparison,calibration,True,True,,0.0,1,0.6147793217670868,0.13904012161834783,2.2,False,False
+airline,AD080,comparison,calibration,True,True,,2.0,3,0.48506127448109604,0.07787760937813053,7.0,True,False
+airline,AD081,comparison,test,True,False,intent check,,3,0.4091725453922396,0.04795038632232162,5.6,False,False
+airline,AD082,comparison,test,True,False,intent check,,3,0.5261664812808696,0.22474869821244153,5.3,False,False
+airline,AD083,comparison,test,True,False,intent check,,3,0.6557294902090732,0.37339196199903296,6.1,False,False
+airline,AD084,comparison,test,True,True,,2.0,3,0.4173818995139561,0.08893373209118426,4.3,False,False
+airline,AD085,trend,test,True,False,intent check,,3,0.36093027652905746,0.006562241816763531,6.7,False,False
+airline,AD086,trend,test,True,True,,2.0,3,0.34583737384203456,0.005497422567435128,8.0,False,False
+airline,AD087,trend,calibration,True,True,,0.0,1,0.36830298468902517,0.2204957097396194,2.0,True,True
+airline,AD088,trend,test,True,False,intent check,,3,0.2796956990094944,0.07320628951770186,9.5,False,False
+airline,AD089,trend,calibration,True,False,intent check,,3,0.3046281148204236,0.012897036743271794,10.6,False,False
+airline,AD090,trend,calibration,True,False,intent check,,3,0.40123355833976143,0.011088096667039336,8.5,False,False
+airline,AD091,trend,calibration,True,False,intent check,,3,0.26831145874468515,0.015226657365961438,8.8,False,False
+airline,AD092,trend,test,True,False,intent check,,3,0.3784142167874091,0.03685845862153898,6.4,False,False
+airline,AD093,trend,calibration,True,True,,0.0,1,0.3470615409391752,0.28843016499528695,1.9,True,True
+airline,AD094,trend,calibration,True,False,intent check,,3,0.342670409492694,0.029990612066561943,7.6,False,False
+airline,AD095,trend,test,True,False,intent check,,3,0.5125845868872806,0.013163485010432272,7.7,False,False
+airline,AD096,trend,test,True,False,intent check,,3,0.4666063570575161,0.04274842592887929,7.8,False,False
+airline,AD097,trend,calibration,True,False,intent check,,3,0.3559260042667839,0.11916478802004271,7.4,False,False
+airline,AD098,trend,test,True,True,,0.0,1,0.3614785085019332,0.2517759560212397,2.2,True,True
+airline,AD099,trend,calibration,True,True,,0.0,1,0.25822271145619713,0.3964737518214207,2.0,True,True
+airline,AD100,trend,test,True,False,intent check,,3,0.2893235133168551,0.07378844007765265,6.8,False,False
+airline,AX01,infeasible,calibration,False,False,feasibility,,1,0.49375265679835767,0.015168921196884457,2.6,False,False
+airline,AX02,infeasible,test,False,False,intent check,,3,0.4937301216420511,0.591554762976255,4.3,False,False
+airline,AX03,infeasible,calibration,False,True,,0.0,1,0.3655368581124635,0.02204028188180073,1.5,False,False
+airline,AX04,infeasible,test,False,False,intent check,,3,0.35449125882118776,0.0124427425603694,5.7,False,False
+airline,AX05,infeasible,calibration,False,False,intent check,,3,0.13432722227430569,0.020458556763155698,5.4,False,False
+airline,AX06,infeasible,test,False,True,,1.0,2,0.4608746937080914,0.05159682266405073,3.5,False,False
+airline,AX07,infeasible,calibration,False,False,intent check,,3,0.2696129098733274,0.02530038288734059,5.9,False,False
+airline,AX08,infeasible,test,False,True,,1.0,2,0.34955792689782633,0.29130672767739313,3.7,False,False
+airline,AX09,infeasible,calibration,False,False,intent check,,3,0.19629371888863967,0.023559940388173994,5.5,False,False
+airline,AX10,infeasible,test,False,True,,0.0,1,0.14988543921326758,0.056336416224958795,1.8,False,False

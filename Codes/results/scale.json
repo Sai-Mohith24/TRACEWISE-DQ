@@ -1,0 +1,295 @@
+{
+ "details": [
+  {
+   "rows": 1000000,
+   "question": "T01",
+   "type": "number",
+   "base": 0.13062238693237305,
+   "one_pass": 0.2488865852355957,
+   "separate": 1.0407733917236328
+  },
+  {
+   "rows": 1000000,
+   "question": "T02",
+   "type": "number",
+   "base": 0.11448955535888672,
+   "one_pass": 0.24242067337036133,
+   "separate": 1.097153902053833
+  },
+  {
+   "rows": 1000000,
+   "question": "T05",
+   "type": "table",
+   "base": 0.14714622497558594,
+   "one_pass": 0.21329426765441895,
+   "separate": 1.3405766487121582
+  },
+  {
+   "rows": 1000000,
+   "question": "T06",
+   "type": "table",
+   "base": 0.16594386100769043,
+   "one_pass": 0.20252418518066406,
+   "separate": 1.3470840454101562
+  },
+  {
+   "rows": 1000000,
+   "question": "T07",
+   "type": "ranking",
+   "base": 0.1331491470336914,
+   "one_pass": 0.1744081974029541,
+   "separate": 1.1500303745269775
+  },
+  {
+   "rows": 1000000,
+   "question": "T08",
+   "type": "ranking",
+   "base": 0.14591360092163086,
+   "one_pass": 0.21093487739562988,
+   "separate": 1.2631351947784424
+  },
+  {
+   "rows": 1000000,
+   "question": "TD064",
+   "type": "comparison",
+   "base": 0.14789032936096191,
+   "one_pass": 0.22919654846191406,
+   "separate": 1.3570294380187988
+  },
+  {
+   "rows": 1000000,
+   "question": "TD066",
+   "type": "comparison",
+   "base": 0.19776034355163574,
+   "one_pass": 0.21893000602722168,
+   "separate": 1.2907826900482178
+  },
+  {
+   "rows": 1000000,
+   "question": "TD077",
+   "type": "trend",
+   "base": 0.17335867881774902,
+   "one_pass": 0.24509310722351074,
+   "separate": 1.5438437461853027
+  },
+  {
+   "rows": 1000000,
+   "question": "TD079",
+   "type": "trend",
+   "base": 0.17562484741210938,
+   "one_pass": 0.2499535083770752,
+   "separate": 1.5438292026519775
+  },
+  {
+   "rows": 10008737,
+   "question": "T01",
+   "type": "number",
+   "base": 0.29930806159973145,
+   "one_pass": 0.4117093086242676,
+   "separate": 1.5376222133636475
+  },
+  {
+   "rows": 10008737,
+   "question": "T02",
+   "type": "number",
+   "base": 0.2565937042236328,
+   "one_pass": 0.4814770221710205,
+   "separate": 1.7815747261047363
+  },
+  {
+   "rows": 10008737,
+   "question": "T05",
+   "type": "table",
+   "base": 0.4269387722015381,
+   "one_pass": 0.4480018615722656,
+   "separate": 2.90340518951416
+  },
+  {
+   "rows": 10008737,
+   "question": "T06",
+   "type": "table",
+   "base": 0.4210355281829834,
+   "one_pass": 0.4276754856109619,
+   "separate": 2.834226608276367
+  },
+  {
+   "rows": 10008737,
+   "question": "T07",
+   "type": "ranking",
+   "base": 0.3139059543609619,
+   "one_pass": 0.34177565574645996,
+   "separate": 2.5042717456817627
+  },
+  {
+   "rows": 10008737,
+   "question": "T08",
+   "type": "ranking",
+   "base": 0.3524000644683838,
+   "one_pass": 0.4275965690612793,
+   "separate": 2.6132659912109375
+  },
+  {
+   "rows": 10008737,
+   "question": "TD064",
+   "type": "comparison",
+   "base": 0.4230344295501709,
+   "one_pass": 0.4750525951385498,
+   "separate": 3.097968101501465
+  },
+  {
+   "rows": 10008737,
+   "question": "TD066",
+   "type": "comparison",
+   "base": 0.4195685386657715,
+   "one_pass": 0.5091326236724854,
+   "separate": 2.520005702972412
+  },
+  {
+   "rows": 10008737,
+   "question": "TD077",
+   "type": "trend",
+   "base": 0.42748188972473145,
+   "one_pass": 0.5343198776245117,
+   "separate": 3.3849518299102783
+  },
+  {
+   "rows": 10008737,
+   "question": "TD079",
+   "type": "trend",
+   "base": 0.4637899398803711,
+   "one_pass": 0.45499634742736816,
+   "separate": 3.093764543533325
+  },
+  {
+   "rows": 99994888,
+   "question": "T01",
+   "type": "number",
+   "base": 0.8203966617584229,
+   "one_pass": 2.2821507453918457,
+   "separate": 5.762670278549194
+  },
+  {
+   "rows": 99994888,
+   "question": "T02",
+   "type": "number",
+   "base": 1.0135669708251953,
+   "one_pass": 2.541527032852173,
+   "separate": 11.421756505966187
+  },
+  {
+   "rows": 99994888,
+   "question": "T05",
+   "type": "table",
+   "base": 2.218496322631836,
+   "one_pass": 2.5837130546569824,
+   "separate": 21.602235555648804
+  },
+  {
+   "rows": 99994888,
+   "question": "T06",
+   "type": "table",
+   "base": 2.638676643371582,
+   "one_pass": 2.3036062717437744,
+   "separate": 18.25467586517334
+  },
+  {
+   "rows": 99994888,
+   "question": "T07",
+   "type": "ranking",
+   "base": 1.922797679901123,
+   "one_pass": 1.9131693840026855,
+   "separate": 15.04634165763855
+  },
+  {
+   "rows": 99994888,
+   "question": "T08",
+   "type": "ranking",
+   "base": 2.0767173767089844,
+   "one_pass": 2.6994049549102783,
+   "separate": 16.84407114982605
+  },
+  {
+   "rows": 99994888,
+   "question": "TD064",
+   "type": "comparison",
+   "base": 2.4597456455230713,
+   "one_pass": 3.5350351333618164,
+   "separate": 20.32428002357483
+  },
+  {
+   "rows": 99994888,
+   "question": "TD066",
+   "type": "comparison",
+   "base": 2.167383909225464,
+   "one_pass": 2.6572203636169434,
+   "separate": 24.532927751541138
+  },
+  {
+   "rows": 99994888,
+   "question": "TD077",
+   "type": "trend",
+   "base": 3.3330440521240234,
+   "one_pass": 3.313901901245117,
+   "separate": 22.10754156112671
+  },
+  {
+   "rows": 99994888,
+   "question": "TD079",
+   "type": "trend",
+   "base": 2.98895525932312,
+   "one_pass": 3.134906053543091,
+   "separate": 23.855785131454468
+  }
+ ],
+ "totals": [
+  {
+   "rows": 1000000,
+   "prepare": 8.413611650466919,
+   "base": 1.5318989753723145,
+   "one_pass": 2.2356419563293457,
+   "separate": 12.974238634109497,
+   "shared": 0.5867505073547363,
+   "patterns": {
+    "tpep_pickup_datetime": 3.02,
+    "PULocationID": 2.92,
+    "passenger_count": 2.29,
+    "trip_distance": 20.39,
+    "fare_amount": 413.39,
+    "tip_amount": 4767.0
+   }
+  },
+  {
+   "rows": 10008737,
+   "prepare": 20.698488473892212,
+   "base": 3.8040568828582764,
+   "one_pass": 4.51173734664917,
+   "separate": 26.271056652069092,
+   "shared": 2.1448235511779785,
+   "patterns": {
+    "tpep_pickup_datetime": 3.64,
+    "PULocationID": 3.79,
+    "passenger_count": 1.95,
+    "trip_distance": 18.86,
+    "fare_amount": 400.32,
+    "tip_amount": 2643.43
+   }
+  },
+  {
+   "rows": 99994888,
+   "prepare": 179.19784331321716,
+   "base": 21.639780521392822,
+   "one_pass": 26.964634895324707,
+   "separate": 179.75228548049927,
+   "shared": 16.77338719367981,
+   "patterns": {
+    "tpep_pickup_datetime": 3.09,
+    "PULocationID": 3.71,
+    "passenger_count": 1.93,
+    "trip_distance": 19.17,
+    "payment_type": 40.53,
+    "fare_amount": 398.21,
+    "tip_amount": 2554.38
+   }
+  }
+ ]
+}

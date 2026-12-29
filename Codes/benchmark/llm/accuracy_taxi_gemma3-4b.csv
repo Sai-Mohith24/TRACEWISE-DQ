@@ -1,0 +1,54 @@
+dataset,id,type,split,feasible,accepted,stage,repairs,drafts,self_check,second_opinion,seconds,first_right,last_right
+taxi,TD001,number,test,True,False,intent check,,3,0.9997951868029696,0.24135501767018358,360.0,True,True
+taxi,TD003,number,test,True,True,,0.0,1,0.9998875967721603,0.5585455921716065,296.1,True,True
+taxi,TD004,number,test,True,False,intent check,,3,0.9999950030663912,0.16081888639173494,372.0,True,True
+taxi,TD006,number,test,True,True,,0.0,1,0.9999372631578328,0.30612631600386425,302.7,True,True
+taxi,TD007,number,test,True,True,,1.0,2,0.004600110166823353,0.07702138059423123,67.3,False,True
+taxi,TD011,number,test,True,True,,0.0,1,0.9999702073187351,0.08226289833148723,20.7,True,True
+taxi,TD012,number,test,True,True,,0.0,1,0.9999287755811057,0.022473249757172922,29.8,False,False
+taxi,TD013,number,test,True,True,,1.0,2,0.9999380435655175,0.3748844109708907,60.4,True,True
+taxi,TD014,number,test,True,True,,0.0,1,0.0003234217914139956,0.014988085427938325,43.1,False,False
+taxi,TD015,number,test,True,True,,0.0,1,0.9999994109275772,0.6400457596675683,21.9,True,True
+taxi,TD016,number,test,True,False,intent check,,3,0.9999996905049077,0.5356953013573356,65.6,True,True
+taxi,TD018,number,test,True,False,intent check,,3,0.999992558859837,0.2153640014884577,264.4,False,False
+taxi,TD023,table,test,True,True,,0.0,1,0.9999988347189919,0.21421898031351821,24.1,True,True
+taxi,TD024,table,test,True,True,,1.0,2,0.9985611682898329,0.30794064590434317,68.5,False,True
+taxi,TD025,table,test,True,False,intent check,,3,0.9988132158277977,0.07441829656171582,98.9,False,False
+taxi,TD026,table,test,True,False,intent check,,3,0.9998138558749915,0.14270190192138774,120.3,False,False
+taxi,TD027,table,test,True,True,,0.0,1,0.9992622579996718,0.14512753932039552,35.7,True,True
+taxi,TD030,table,test,True,True,,0.0,1,0.9999956308668319,0.14326401922678206,67.8,True,True
+taxi,TD031,table,test,True,True,,0.0,1,0.9999894022908054,0.0721914587889918,79.6,False,False
+taxi,TD034,table,test,True,True,,2.0,3,0.9999704575097387,0.45457936238361935,186.9,False,True
+taxi,TD036,table,test,True,True,,1.0,2,0.9998556083513641,0.2076512391944047,147.3,False,True
+taxi,TD038,table,test,True,True,,1.0,2,0.9999978517920635,0.3165138252294878,132.4,True,True
+taxi,TD040,table,test,True,False,intent check,,3,0.9921259722240555,0.08801212640198505,156.9,False,False
+taxi,TD041,table,test,True,False,intent check,,3,0.9991555280671152,0.05225847961215627,174.3,False,False
+taxi,TD047,ranking,test,True,True,,0.0,1,0.9999986304022904,0.26326697541425237,30.8,True,True
+taxi,TD048,ranking,test,True,True,,0.0,1,0.999999081389665,0.038066147776120045,35.2,True,True
+taxi,TD050,ranking,test,True,True,,0.0,1,0.9999936367209877,0.16266667020166187,35.6,True,True
+taxi,TD051,ranking,test,True,True,,1.0,2,0.9999975722084623,0.12340059999936286,75.4,True,True
+taxi,TD054,ranking,test,True,True,,0.0,1,0.9999843012415782,0.03371597358982388,38.5,True,True
+taxi,TD056,ranking,test,True,True,,0.0,1,0.9999972620526933,0.08168544406350674,36.7,True,True
+taxi,TD057,ranking,test,True,True,,0.0,1,0.9999906204106216,0.0766735871909869,34.2,True,True
+taxi,TD058,ranking,test,True,False,intent check,,3,0.9999660759407937,0.22086655928747367,82.0,False,False
+taxi,TD059,ranking,test,True,False,intent check,,3,0.9999258010404206,0.16032108130395475,105.1,False,True
+taxi,TD061,ranking,test,True,False,intent check,,3,0.9998575617874988,0.08273738947430927,158.4,False,False
+taxi,TD062,comparison,test,True,True,,0.0,1,0.9999967238327246,0.100558049976187,36.0,True,True
+taxi,TD063,comparison,test,True,False,intent check,,3,0.913326074410004,0.036105835499517756,94.6,False,False
+taxi,TD065,comparison,test,True,False,intent check,,3,0.9999977925435981,0.025952019363920772,112.2,False,False
+taxi,TD069,comparison,test,True,False,intent check,,3,0.9980610356313986,0.20559297964910542,97.6,False,False
+taxi,TD070,comparison,test,True,True,,0.0,1,0.9999965076861974,0.10371216829934804,33.1,True,True
+taxi,TD072,comparison,test,True,False,intent check,,3,6.2181938517227155e-06,0.017149354793882028,98.1,False,False
+taxi,TD075,comparison,test,True,False,intent check,,3,0.007392700205375053,0.04580422609712027,179.1,False,False
+taxi,TD076,trend,test,True,True,,2.0,3,0.9997800743528042,0.17060947338685495,116.7,True,True
+taxi,TD078,trend,test,True,False,intent check,,3,0.999993306419522,0.07330066817957177,133.3,False,True
+taxi,TD080,trend,test,True,False,intent check,,3,0.9999740647868993,0.1282013445750149,141.5,False,False
+taxi,TD082,trend,test,True,True,,1.0,2,0.9999978880403043,0.17994298587750376,112.3,True,True
+taxi,TD083,trend,test,True,False,intent check,,3,0.9999769448713596,0.07633501893452994,162.7,False,False
+taxi,TD084,trend,test,True,False,intent check,,3,2.0869059629417482e-05,0.15698031078546212,113.2,False,True
+taxi,TD085,trend,test,True,False,intent check,,3,0.9999944167827143,0.10046548486872728,125.2,True,True
+taxi,TX02,infeasible,test,False,False,feasibility,,0,,,16.1,False,False
+taxi,TX04,infeasible,test,False,False,feasibility,,0,,,17.6,False,False
+taxi,TX06,infeasible,test,False,False,feasibility,,0,,,15.4,False,False
+taxi,TX08,infeasible,test,False,True,,0.0,1,1.3814707802740492e-05,0.008653226773886802,25.6,False,False
+taxi,TX10,infeasible,test,False,False,feasibility,,0,,,15.4,False,False

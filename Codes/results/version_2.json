@@ -1,0 +1,859 @@
+{
+ "thresholds": {
+  "B": 1.25,
+  "B_pattern": 6,
+  "max_width": 0.3
+ },
+ "known": {
+  "taxi | all mixed, copies have the same gaps | 1%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.266667,
+   "version 1 answered": 0.99,
+   "version 1 wrong": 0.0,
+   "version 2 answered": 0.986667,
+   "version 2 wrong": 0.0
+  },
+  "taxi | all mixed, copies have the same gaps | 5%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.513333,
+   "version 1 answered": 0.95,
+   "version 1 wrong": 0.0,
+   "version 2 answered": 0.913333,
+   "version 2 wrong": 0.0
+  },
+  "taxi | all mixed, copies have the same gaps | 20%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.606667,
+   "version 1 answered": 0.91,
+   "version 1 wrong": 0.0,
+   "version 2 answered": 0.866667,
+   "version 2 wrong": 0.0
+  },
+  "taxi | all mixed, copies have other gaps | 1%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.31,
+   "version 1 answered": 0.98,
+   "version 1 wrong": 0.003401,
+   "version 2 answered": 0.98,
+   "version 2 wrong": 0.003401
+  },
+  "taxi | all mixed, copies have other gaps | 5%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.486667,
+   "version 1 answered": 0.97,
+   "version 1 wrong": 0.013746,
+   "version 2 answered": 0.943333,
+   "version 2 wrong": 0.0
+  },
+  "taxi | all mixed, copies have other gaps | 20%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.583333,
+   "version 1 answered": 0.876667,
+   "version 1 wrong": 0.243346,
+   "version 2 answered": 0.78,
+   "version 2 wrong": 0.0
+  },
+  "airline | all mixed, copies have the same gaps | 1%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.283333,
+   "version 1 answered": 0.9,
+   "version 1 wrong": 0.011111,
+   "version 2 answered": 0.9,
+   "version 2 wrong": 0.011111
+  },
+  "airline | all mixed, copies have the same gaps | 5%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.506667,
+   "version 1 answered": 0.84,
+   "version 1 wrong": 0.019841,
+   "version 2 answered": 0.833333,
+   "version 2 wrong": 0.0
+  },
+  "airline | all mixed, copies have the same gaps | 20%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.54,
+   "version 1 answered": 0.783333,
+   "version 1 wrong": 0.131915,
+   "version 2 answered": 0.756667,
+   "version 2 wrong": 0.0
+  },
+  "airline | all mixed, copies have other gaps | 1%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.273333,
+   "version 1 answered": 0.916667,
+   "version 1 wrong": 0.025455,
+   "version 2 answered": 0.916667,
+   "version 2 wrong": 0.014545
+  },
+  "airline | all mixed, copies have other gaps | 5%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.486667,
+   "version 1 answered": 0.843333,
+   "version 1 wrong": 0.047431,
+   "version 2 answered": 0.833333,
+   "version 2 wrong": 0.004
+  },
+  "airline | all mixed, copies have other gaps | 20%": {
+   "cases": 300.0,
+   "plain SQL wrong": 0.556667,
+   "version 1 answered": 0.78,
+   "version 1 wrong": 0.346154,
+   "version 2 answered": 0.73,
+   "version 2 wrong": 0.004566
+  }
+ },
+ "left_out": {
+  "taxi": [],
+  "nyc311": [],
+  "airline": []
+ },
+ "size": {
+  "taxi": {
+   "clean rows": 999674,
+   "versions": 87,
+   "questions": 100
+  },
+  "nyc311": {
+   "clean rows": 879573,
+   "versions": 96,
+   "questions": 100
+  },
+  "airline": {
+   "clean rows": 1000024,
+   "versions": 99,
+   "questions": 100
+  }
+ },
+ "second_test": {
+  "Taxi and 311, test questions | version 2": {
+   "cases": 4969.0,
+   "answered": 0.86617,
+   "plain answers": 0.602737,
+   "wrong": 0.009061,
+   "low": 0.003023,
+   "high": 0.018282,
+   "wrong outputs": 39.0,
+   "refused without need": 0.077736
+  },
+  "Taxi and 311, test questions | version 1": {
+   "cases": 4969.0,
+   "answered": 0.869793,
+   "plain answers": 0.608774,
+   "wrong": 0.009255,
+   "low": 0.003179,
+   "high": 0.01848,
+   "wrong outputs": 40.0,
+   "refused without need": 0.074356
+  },
+  "Taxi and 311, test questions | First design (S, A, J)": {
+   "cases": 4969.0,
+   "answered": 0.637553,
+   "plain answers": 0.421614,
+   "wrong": 0.060922,
+   "low": 0.043163,
+   "high": 0.082428,
+   "wrong outputs": 193.0,
+   "refused without need": 0.062949
+  },
+  "Taxi and 311, test questions | Clean, then answer": {
+   "cases": 4969.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.276514,
+   "low": 0.227666,
+   "high": 0.324768,
+   "wrong outputs": 1374.0,
+   "refused without need": 0.0
+  },
+  "Taxi and 311, test questions | Plain SQL": {
+   "cases": 4969.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.523647,
+   "low": 0.44894,
+   "high": 0.595949,
+   "wrong outputs": 2602.0,
+   "refused without need": 0.0
+  },
+  "Flights | version 2": {
+   "cases": 4452.0,
+   "answered": 0.797619,
+   "plain answers": 0.651842,
+   "wrong": 0.006477,
+   "low": 0.002563,
+   "high": 0.01071,
+   "wrong outputs": 23.0,
+   "refused without need": 0.111245
+  },
+  "Flights | version 1": {
+   "cases": 4452.0,
+   "answered": 0.80009,
+   "plain answers": 0.667116,
+   "wrong": 0.01516,
+   "low": 0.007898,
+   "high": 0.023401,
+   "wrong outputs": 54.0,
+   "refused without need": 0.11004
+  },
+  "Flights | First design (S, A, J)": {
+   "cases": 4452.0,
+   "answered": 0.724843,
+   "plain answers": 0.520665,
+   "wrong": 0.119616,
+   "low": 0.091922,
+   "high": 0.148252,
+   "wrong outputs": 386.0,
+   "refused without need": 0.05502
+  },
+  "Flights | Clean, then answer": {
+   "cases": 4452.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.190027,
+   "low": 0.152728,
+   "high": 0.226756,
+   "wrong outputs": 846.0,
+   "refused without need": 0.0
+  },
+  "Flights | Plain SQL": {
+   "cases": 4452.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.440701,
+   "low": 0.370692,
+   "high": 0.508079,
+   "wrong outputs": 1962.0,
+   "refused without need": 0.0
+  },
+  "Taxi and 311, all questions | version 2": {
+   "cases": 10192.0,
+   "answered": 0.867151,
+   "plain answers": 0.604494,
+   "wrong": 0.008147,
+   "low": 0.004415,
+   "high": 0.013259,
+   "wrong outputs": 72.0,
+   "refused without need": 0.080745
+  },
+  "Taxi and 311, all questions | version 1": {
+   "cases": 10192.0,
+   "answered": 0.870094,
+   "plain answers": 0.610969,
+   "wrong": 0.008683,
+   "low": 0.004858,
+   "high": 0.013984,
+   "wrong outputs": 77.0,
+   "refused without need": 0.07774
+  },
+  "Taxi and 311, all questions | First design (S, A, J)": {
+   "cases": 10192.0,
+   "answered": 0.635891,
+   "plain answers": 0.425726,
+   "wrong": 0.051998,
+   "low": 0.039747,
+   "high": 0.065204,
+   "wrong outputs": 337.0,
+   "refused without need": 0.067321
+  },
+  "Taxi and 311, all questions | Clean, then answer": {
+   "cases": 10192.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.267268,
+   "low": 0.233114,
+   "high": 0.302252,
+   "wrong outputs": 2724.0,
+   "refused without need": 0.0
+  },
+  "Taxi and 311, all questions | Plain SQL": {
+   "cases": 10192.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.510302,
+   "low": 0.459558,
+   "high": 0.56128,
+   "wrong outputs": 5201.0,
+   "refused without need": 0.0
+  }
+ },
+ "paired": {
+  "Taxi and 311, test questions": {
+   "wrong": [
+    -0.0002012477359629704,
+    -0.0006216328222130128,
+    0.0,
+    0.735632183908046
+   ],
+   "score": [
+    -0.001408734151740793,
+    -0.005415162454873646,
+    0.0037328909166321027,
+    0.5367316341829086
+   ]
+  },
+  "Flights": {
+   "wrong": [
+    -0.006963162623539982,
+    -0.011251125112511251,
+    -0.003328894806924101,
+    0.0009995002498750624
+   ],
+   "score": [
+    0.07412398921832884,
+    0.03487338960462017,
+    0.11992866696388765,
+    0.0009995002498750624
+   ]
+  }
+ },
+ "by_damage": {
+  "Taxi and 311, test questions | missing at random": {
+   "cases": 716.0,
+   "plain SQL wrong": 0.52933,
+   "version 1 answered": 0.822626,
+   "version 1 wrong": 0.010187,
+   "version 2 answered": 0.822626,
+   "version 2 wrong": 0.010187,
+   "version 2 low": 0.0,
+   "version 2 high": 0.030035
+  },
+  "Taxi and 311, test questions | missing in a pattern": {
+   "cases": 713.0,
+   "plain SQL wrong": 0.598878,
+   "version 1 answered": 0.586255,
+   "version 1 wrong": 0.050239,
+   "version 2 answered": 0.580645,
+   "version 2 wrong": 0.048309,
+   "version 2 low": 0.019523,
+   "version 2 high": 0.083744
+  },
+  "Taxi and 311, test questions | impossible values": {
+   "cases": 605.0,
+   "plain SQL wrong": 0.578512,
+   "version 1 answered": 0.809917,
+   "version 1 wrong": 0.014286,
+   "version 2 answered": 0.808264,
+   "version 2 wrong": 0.014315,
+   "version 2 low": 0.0,
+   "version 2 high": 0.040598
+  },
+  "Taxi and 311, test questions | spelling variants": {
+   "cases": 316.0,
+   "plain SQL wrong": 0.563291,
+   "version 1 answered": 1.0,
+   "version 1 wrong": 0.0,
+   "version 2 answered": 1.0,
+   "version 2 wrong": 0.0,
+   "version 2 low": 0.0,
+   "version 2 high": 0.0
+  },
+  "Taxi and 311, test questions | all mixed, copies have the same gaps": {
+   "cases": 1455.0,
+   "plain SQL wrong": 0.501718,
+   "version 1 answered": 0.924399,
+   "version 1 wrong": 0.004461,
+   "version 2 answered": 0.915464,
+   "version 2 wrong": 0.004505,
+   "version 2 low": 0.0,
+   "version 2 high": 0.013772
+  },
+  "Taxi and 311, test questions | repeated rows": {
+   "cases": 1164.0,
+   "plain SQL wrong": 0.462199,
+   "version 1 answered": 1.0,
+   "version 1 wrong": 0.0,
+   "version 2 answered": 1.0,
+   "version 2 wrong": 0.0,
+   "version 2 low": 0.0,
+   "version 2 high": 0.0
+  },
+  "Flights | missing at random": {
+   "cases": 514.0,
+   "plain SQL wrong": 0.437743,
+   "version 1 answered": 0.643969,
+   "version 1 wrong": 0.009063,
+   "version 2 answered": 0.643969,
+   "version 2 wrong": 0.009063,
+   "version 2 low": 0.0,
+   "version 2 high": 0.020958
+  },
+  "Flights | missing in a pattern": {
+   "cases": 519.0,
+   "plain SQL wrong": 0.574181,
+   "version 1 answered": 0.400771,
+   "version 1 wrong": 0.043269,
+   "version 2 answered": 0.400771,
+   "version 2 wrong": 0.043269,
+   "version 2 low": 0.010695,
+   "version 2 high": 0.082051
+  },
+  "Flights | impossible values": {
+   "cases": 375.0,
+   "plain SQL wrong": 0.677333,
+   "version 1 answered": 0.498667,
+   "version 1 wrong": 0.026738,
+   "version 2 answered": 0.496,
+   "version 2 wrong": 0.026882,
+   "version 2 low": 0.0,
+   "version 2 high": 0.066327
+  },
+  "Flights | spelling variants": {
+   "cases": 344.0,
+   "plain SQL wrong": 0.375,
+   "version 1 answered": 1.0,
+   "version 1 wrong": 0.0,
+   "version 2 answered": 1.0,
+   "version 2 wrong": 0.0,
+   "version 2 low": 0.0,
+   "version 2 high": 0.0
+  },
+  "Flights | all mixed, copies have the same gaps": {
+   "cases": 1500.0,
+   "plain SQL wrong": 0.401333,
+   "version 1 answered": 0.861333,
+   "version 1 wrong": 0.028638,
+   "version 2 answered": 0.854667,
+   "version 2 wrong": 0.00468,
+   "version 2 low": 0.000788,
+   "version 2 high": 0.009324
+  },
+  "Flights | repeated rows": {
+   "cases": 1200.0,
+   "plain SQL wrong": 0.378333,
+   "version 1 answered": 1.0,
+   "version 1 wrong": 0.0,
+   "version 2 answered": 1.0,
+   "version 2 wrong": 0.0,
+   "version 2 low": 0.0,
+   "version 2 high": 0.0
+  }
+ },
+ "calm": {
+  "Taxi and 311, test questions | version 2": {
+   "cases": 2918.0,
+   "plain answers": 0.990404,
+   "wrong": 0.001714
+  },
+  "Taxi and 311, test questions | version 1": {
+   "cases": 2918.0,
+   "plain answers": 1.0,
+   "wrong": 0.0
+  },
+  "Flights | version 2": {
+   "cases": 4459.0,
+   "plain answers": 0.994618,
+   "wrong": 0.000449
+  },
+  "Flights | version 1": {
+   "cases": 4459.0,
+   "plain answers": 0.997982,
+   "wrong": 0.0
+  }
+ },
+ "ranges": {
+  "Taxi and 311, test questions | version 2": [
+   1208,
+   0.969371
+  ],
+  "Taxi and 311, test questions | version 1": [
+   1194,
+   0.969012
+  ],
+  "Flights | version 2": [
+   569,
+   0.959578
+  ],
+  "Flights | version 1": [
+   511,
+   0.95499
+  ]
+ },
+ "damaged_copies": {
+  "Taxi and 311, test questions | 1% | version 2": {
+   "cases": 291.0,
+   "answered": 1.0,
+   "plain answers": 0.780069,
+   "wrong": 0.010309,
+   "low": 0.0,
+   "high": 0.027491,
+   "wrong outputs": 3.0,
+   "refused without need": 0.0
+  },
+  "Taxi and 311, test questions | 1% | version 1": {
+   "cases": 291.0,
+   "answered": 1.0,
+   "plain answers": 0.780069,
+   "wrong": 0.010309,
+   "low": 0.0,
+   "high": 0.027491,
+   "wrong outputs": 3.0,
+   "refused without need": 0.0
+  },
+  "Taxi and 311, test questions | 5% | version 2": {
+   "cases": 291.0,
+   "answered": 0.982818,
+   "plain answers": 0.584192,
+   "wrong": 0.01049,
+   "low": 0.0,
+   "high": 0.031915,
+   "wrong outputs": 3.0,
+   "refused without need": 0.040323
+  },
+  "Taxi and 311, test questions | 5% | version 1": {
+   "cases": 291.0,
+   "answered": 0.989691,
+   "plain answers": 0.618557,
+   "wrong": 0.010417,
+   "low": 0.0,
+   "high": 0.031579,
+   "wrong outputs": 3.0,
+   "refused without need": 0.024194
+  },
+  "Taxi and 311, test questions | 20% | version 2": {
+   "cases": 291.0,
+   "answered": 0.90378,
+   "plain answers": 0.402062,
+   "wrong": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "wrong outputs": 0.0,
+   "refused without need": 0.11215
+  },
+  "Taxi and 311, test questions | 20% | version 1": {
+   "cases": 291.0,
+   "answered": 0.941581,
+   "plain answers": 0.522337,
+   "wrong": 0.124088,
+   "low": 0.065934,
+   "high": 0.18315,
+   "wrong outputs": 34.0,
+   "refused without need": 0.056075
+  },
+  "Taxi and 311, test questions | all | version 2": {
+   "cases": 873.0,
+   "answered": 0.962199,
+   "plain answers": 0.588774,
+   "wrong": 0.007143,
+   "low": 0.0,
+   "high": 0.020732,
+   "wrong outputs": 6.0,
+   "refused without need": 0.037946
+  },
+  "Taxi and 311, test questions | all | version 1": {
+   "cases": 873.0,
+   "answered": 0.97709,
+   "plain answers": 0.640321,
+   "wrong": 0.046893,
+   "low": 0.025761,
+   "high": 0.069087,
+   "wrong outputs": 40.0,
+   "refused without need": 0.020089
+  },
+  "Taxi and 311, test questions | all | Clean, then answer": {
+   "cases": 873.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.306987,
+   "low": 0.246277,
+   "high": 0.366552,
+   "wrong outputs": 268.0,
+   "refused without need": 0.0
+  },
+  "Taxi and 311, test questions | all | Plain SQL": {
+   "cases": 873.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.486827,
+   "low": 0.419244,
+   "high": 0.555556,
+   "wrong outputs": 425.0,
+   "refused without need": 0.0
+  },
+  "Flights | 1% | version 2": {
+   "cases": 300.0,
+   "answered": 0.933333,
+   "plain answers": 0.746667,
+   "wrong": 0.007143,
+   "low": 0.0,
+   "high": 0.017921,
+   "wrong outputs": 2.0,
+   "refused without need": 0.026667
+  },
+  "Flights | 1% | version 1": {
+   "cases": 300.0,
+   "answered": 0.936667,
+   "plain answers": 0.756667,
+   "wrong": 0.010676,
+   "low": 0.0,
+   "high": 0.024648,
+   "wrong outputs": 3.0,
+   "refused without need": 0.022222
+  },
+  "Flights | 5% | version 2": {
+   "cases": 300.0,
+   "answered": 0.86,
+   "plain answers": 0.63,
+   "wrong": 0.007752,
+   "low": 0.0,
+   "high": 0.019305,
+   "wrong outputs": 2.0,
+   "refused without need": 0.062893
+  },
+  "Flights | 5% | version 1": {
+   "cases": 300.0,
+   "answered": 0.87,
+   "plain answers": 0.676667,
+   "wrong": 0.022989,
+   "low": 0.007463,
+   "high": 0.043307,
+   "wrong outputs": 6.0,
+   "refused without need": 0.062893
+  },
+  "Flights | 20% | version 2": {
+   "cases": 300.0,
+   "answered": 0.726667,
+   "plain answers": 0.34,
+   "wrong": 0.009174,
+   "low": 0.0,
+   "high": 0.022727,
+   "wrong outputs": 2.0,
+   "refused without need": 0.156028
+  },
+  "Flights | 20% | version 1": {
+   "cases": 300.0,
+   "answered": 0.77,
+   "plain answers": 0.626667,
+   "wrong": 0.311688,
+   "low": 0.233333,
+   "high": 0.392405,
+   "wrong outputs": 72.0,
+   "refused without need": 0.120567
+  },
+  "Flights | all | version 2": {
+   "cases": 900.0,
+   "answered": 0.84,
+   "plain answers": 0.572222,
+   "wrong": 0.007937,
+   "low": 0.0,
+   "high": 0.01745,
+   "wrong outputs": 6.0,
+   "refused without need": 0.072381
+  },
+  "Flights | all | version 1": {
+   "cases": 900.0,
+   "answered": 0.858889,
+   "plain answers": 0.686667,
+   "wrong": 0.104787,
+   "low": 0.076825,
+   "high": 0.134008,
+   "wrong outputs": 81.0,
+   "refused without need": 0.060952
+  },
+  "Flights | all | Clean, then answer": {
+   "cases": 900.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.227778,
+   "low": 0.177778,
+   "high": 0.28,
+   "wrong outputs": 205.0,
+   "refused without need": 0.0
+  },
+  "Flights | all | Plain SQL": {
+   "cases": 900.0,
+   "answered": 1.0,
+   "plain answers": 1.0,
+   "wrong": 0.416667,
+   "low": 0.352222,
+   "high": 0.482222,
+   "wrong outputs": 375.0,
+   "refused without need": 0.0
+  }
+ },
+ "failures": {
+  "outputs": 74,
+  "by": {
+   "flights | all mixed, copies have other gaps | trend | QUALIFY": 6,
+   "flights | all mixed, copies have the same gaps | number | QUALIFY": 1,
+   "flights | all mixed, copies have the same gaps | table | QUALIFY": 1,
+   "flights | all mixed, copies have the same gaps | trend | QUALIFY": 4,
+   "flights | impossible values | table | QUALIFY": 1,
+   "flights | impossible values | trend | QUALIFY": 4,
+   "flights | missing at random | trend | QUALIFY": 3,
+   "flights | missing in a pattern | table | QUALIFY": 6,
+   "flights | missing in a pattern | trend | QUALIFY": 3,
+   "taxi and 311 | all mixed, copies have other gaps | table | QUALIFY": 1,
+   "taxi and 311 | all mixed, copies have other gaps | trend | QUALIFY": 5,
+   "taxi and 311 | all mixed, copies have the same gaps | trend | QUALIFY": 6,
+   "taxi and 311 | impossible values | trend | QUALIFY": 7,
+   "taxi and 311 | missing at random | trend | QUALIFY": 6,
+   "taxi and 311 | missing in a pattern | comparison | QUALIFY": 1,
+   "taxi and 311 | missing in a pattern | ranking | QUALIFY": 1,
+   "taxi and 311 | missing in a pattern | table | QUALIFY": 3,
+   "taxi and 311 | missing in a pattern | trend | QUALIFY": 15
+  },
+  "furthest": 0.18842745677582776,
+  "one group outside": 38,
+  "main": 62,
+  "by question": {
+   "CD090": 17,
+   "AD088": 5,
+   "AD090": 4,
+   "TD076": 4,
+   "TD084": 4,
+   "AD023": 2,
+   "AD030": 2,
+   "AD036": 2,
+   "TD080": 2,
+   "TD078": 2,
+   "AD091": 2,
+   "CD084": 2,
+   "CD083": 2,
+   "AD089": 2,
+   "AD026": 1,
+   "AD027": 1,
+   "AD085": 1,
+   "AD014": 1,
+   "CD030": 1,
+   "CD035": 1,
+   "CD034": 1,
+   "TD075": 1,
+   "CD086": 1,
+   "TD061": 1
+  },
+  "missed by less than 1%": 31
+ },
+ "plain": {
+  "Taxi and 311, test questions | version 2": [
+   2995,
+   0
+  ],
+  "Taxi and 311, test questions | version 1": [
+   3025,
+   0
+  ],
+  "Flights | version 2": [
+   2902,
+   0
+  ],
+  "Flights | version 1": [
+   2970,
+   31
+  ]
+ },
+ "false_starts": [
+  {
+   "data": "taxi",
+   "version": "core-missing_patterned-20-s1",
+   "rows removed as copies": 1,
+   "rows marked": 55988
+  },
+  {
+   "data": "taxi",
+   "version": "core-missing_random-05-s1",
+   "rows removed as copies": 1,
+   "rows marked": 6
+  },
+  {
+   "data": "taxi",
+   "version": "core-missing_random-20-s1",
+   "rows removed as copies": 1,
+   "rows marked": 13
+  },
+  {
+   "data": "taxi",
+   "version": "core-missing_random-20-s3",
+   "rows removed as copies": 1,
+   "rows marked": 45
+  },
+  {
+   "data": "taxi",
+   "version": "core-out_of_range-20-s1",
+   "rows removed as copies": 1,
+   "rows marked": 60
+  },
+  {
+   "data": "taxi",
+   "version": "core-out_of_range-20-s2",
+   "rows removed as copies": 18,
+   "rows marked": 48218
+  },
+  {
+   "data": "taxi",
+   "version": "group-missing_random-s1",
+   "rows removed as copies": 1,
+   "rows marked": 3
+  },
+  {
+   "data": "taxi",
+   "version": "group-out_of_range-s2",
+   "rows removed as copies": 13,
+   "rows marked": 17403
+  },
+  {
+   "data": "airline",
+   "version": "core-out_of_range-20-s2",
+   "rows removed as copies": 12,
+   "rows marked": 3838
+  },
+  {
+   "data": "airline",
+   "version": "group-out_of_range-s2",
+   "rows removed as copies": 3,
+   "rows marked": 156
+  }
+ ],
+ "calm_missed": [
+  7,
+  7377,
+  9.0
+ ],
+ "seconds": {
+  "taxi": {
+   "rows": 2924040,
+   "version 1: prepare": [
+    6.49,
+    3.66,
+    3.63
+   ],
+   "version 1: ten questions": [
+    3.56,
+    1.73,
+    1.58
+   ],
+   "version 2: prepare": [
+    7.67,
+    5.5,
+    5.29
+   ],
+   "version 2: ten questions": [
+    2.16,
+    1.68,
+    1.55
+   ]
+  },
+  "airline": {
+   "rows": 1101848,
+   "version 1: prepare": [
+    7.14,
+    4.6,
+    4.53
+   ],
+   "version 1: ten questions": [
+    2.44,
+    1.7,
+    1.46
+   ],
+   "version 2: prepare": [
+    16.2,
+    8.61,
+    8.33
+   ],
+   "version 2: ten questions": [
+    3.1,
+    1.93,
+    1.83
+   ]
+  }
+ }
+}

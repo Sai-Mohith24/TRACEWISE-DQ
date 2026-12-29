@@ -1,0 +1,2021 @@
+{
+ "CD008": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent'",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent'",
+    "problems": []
+   }
+  ],
+  "seconds": 2.1,
+  "at_once": 4,
+  "self_check": 0.8209041140097539,
+  "second_opinion": 0.9110578509587276
+ },
+ "CD005": {
+  "ok": true,
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY agency",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY agency",
+    "problems": [
+     "order of your plan is desc, in the SQL it is none",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY agency",
+    "problems": []
+   }
+  ],
+  "seconds": 5.2,
+  "at_once": 4,
+  "self_check": 0.9267552317202534,
+  "second_opinion": 0.5290131208657816
+ },
+ "CD004": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "limit of your plan is 0, in the SQL it is missing; the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough IN ('STATEN ISLAND', '') GROUP BY borough ORDER BY v DESC LIMIT 0",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND'",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough IN ('STATEN ISLAND', '') GROUP BY borough ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['borough']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough IN ('STATEN ISLAND', '') GROUP BY borough ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   }
+  ],
+  "seconds": 6.3,
+  "at_once": 4,
+  "self_check": 0.3540458618099742,
+  "second_opinion": 0.18367129731475934
+ },
+ "CD011": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['agency'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['agency']; the SQL filters on 'NYPD', which the question does not mention; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DEP', which the question does not mention; the SQL filters on 'DOB', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention; the SQL filters on 'TLC', which the question does not mention; the SQL filters on 'DHS', which the question does not mention; the SQL filters on 'EDC', which the question does not mention; the SQL filters on 'DCWP', which the question does not mention; the SQL filters on 'DOE', which the question does not mention; the SQL filters on 'OTI', which the question does not mention",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('DSNY', 'NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI')",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'DSNY'",
+    "problems": [
+     "group_by of your plan is ['agency'], the SQL groups by []",
+     "order of your plan is desc, in the SQL it is none"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'DSNY'",
+    "problems": [
+     "group_by of your plan is ['agency'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('DSNY', 'NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI')",
+    "problems": [
+     "group_by of your plan is ['agency'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['agency']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 6.0,
+  "at_once": 4,
+  "self_check": 0.8723036113757673,
+  "second_opinion": 0.027322474990825997
+ },
+ "CD012": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "limit of your plan is 0, in the SQL it is missing; the question mentions BRONX, the SQL does not",
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC LIMIT 0",
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' AND borough = 'BRONX' GROUP BY borough ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is ['complaint_type'], the SQL filters on ['borough', 'complaint_type']",
+     "limit of your plan is 0, in the SQL it is missing"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing",
+     "the question mentions BRONX, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing",
+     "the question mentions BRONX, the SQL does not"
+    ]
+   }
+  ],
+  "seconds": 6.2,
+  "at_once": 4,
+  "self_check": 0.4894477397634117,
+  "second_opinion": 0.07731628048095773
+ },
+ "CD016": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is ['complaint_type'], the SQL filters on ['borough', 'complaint_type']; the question mentions STATEN ISLAND, the SQL does not",
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' AND borough IS NOT NULL GROUP BY borough",
+  "tries": [
+   {
+    "sql": "SELECT street_condition AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' AND complaint_type = 'Street Condition' GROUP BY street_condition",
+    "problems": [
+     "Unknown column: street_condition"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' GROUP BY borough",
+    "problems": [
+     "the question mentions STATEN ISLAND, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' AND borough IS NOT NULL GROUP BY borough",
+    "problems": [
+     "filter_columns of your plan is ['complaint_type'], the SQL filters on ['borough', 'complaint_type']",
+     "the question mentions STATEN ISLAND, the SQL does not"
+    ]
+   }
+  ],
+  "seconds": 6.5,
+  "at_once": 4,
+  "self_check": 0.6341254825352176,
+  "second_opinion": 0.5174122591646005
+ },
+ "CD003": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "the reply of the model was cut off",
+  "sql": "",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough = 'MANHATTAN'",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by []"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE borough IN ('MANHATTAN', 'BROOKLYN', 'QUEENS', 'BRONX', 'STATEN ISLAND')",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['borough']",
+     "the SQL filters on 'BROOKLYN', which the question does not mention",
+     "the SQL filters on 'QUEENS', which the question does not mention",
+     "the SQL filters on 'BRONX', which the question does not mention",
+     "the SQL filters on 'STATEN ISLAND', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "",
+    "problems": [
+     "the reply of the model was cut off"
+    ]
+   }
+  ],
+  "seconds": 14.7,
+  "at_once": 4,
+  "self_check": 0.9582866091432339,
+  "second_opinion": 0.29142697919549215
+ },
+ "CD014": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['agency', 'borough'], the SQL groups by []; filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['agency', 'borough', 'complaint_type']; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DPR', 'DOHMH') AND borough = 'BRONX' AND complaint_type = 'HEAT/HOT WATER'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DPR', 'DOHMH') AND borough = 'BRONX' AND complaint_type = 'HEAT/HOT WATER'",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by []",
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['agency', 'borough', 'complaint_type']",
+     "order of your plan is desc, in the SQL it is none",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DPR', 'DOHMH') AND borough = 'BRONX' AND complaint_type = 'HEAT/HOT WATER'",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by []",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DPR', 'DOHMH') AND borough = 'BRONX' AND complaint_type = 'HEAT/HOT WATER'",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by []",
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['agency', 'borough', 'complaint_type']",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 10.8,
+  "at_once": 4,
+  "self_check": 0.5585805108413874,
+  "second_opinion": 0.2830887765237162
+ },
+ "CD017": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['agency', 'borough'], the SQL groups by []; filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'borough']",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' AND borough = 'MANHATTAN'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' AND borough = 'MANHATTAN'",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by []",
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'borough']",
+     "order of your plan is desc, in the SQL it is none"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' AND borough = 'MANHATTAN'",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by []",
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'borough']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' AND borough = 'MANHATTAN'",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by []",
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'borough']"
+    ]
+   }
+  ],
+  "seconds": 6.4,
+  "at_once": 4,
+  "self_check": 0.971626339459465,
+  "second_opinion": 0.8032829046001309
+ },
+ "CD026": {
+  "ok": true,
+  "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 GROUP BY created_date ORDER BY g",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 GROUP BY created_date ORDER BY g",
+    "problems": []
+   }
+  ],
+  "seconds": 1.9,
+  "at_once": 4,
+  "self_check": 0.8626125817636364,
+  "second_opinion": 0.07525244024043817
+ },
+ "CD019": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['created_date'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['created_date']",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-02-01 00:00:00' AND created_date < '2024-03-01 00:00:00'",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-02-01 00:00:00' AND created_date < '2024-03-01 00:00:00'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-02-01 00:00:00' AND created_date < '2024-03-01 00:00:00'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-02-01 00:00:00' AND created_date < '2024-03-01 00:00:00'",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   }
+  ],
+  "seconds": 7.3,
+  "at_once": 4,
+  "self_check": 0.6731265244251305,
+  "second_opinion": 0.16789783832828123
+ },
+ "CD028": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY borough ORDER BY v DESC",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Illegal Parking' GROUP BY borough ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY borough ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Illegal Parking' GROUP BY borough ORDER BY v DESC",
+    "problems": []
+   }
+  ],
+  "seconds": 7.5,
+  "at_once": 4,
+  "self_check": 0.9013440674551166,
+  "second_opinion": 0.4436115050984283
+ },
+ "CD024": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']; the SQL filters on 'NYPD', which the question does not mention; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DEP', which the question does not mention; the SQL filters on 'DOB', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention; the SQL filters on 'TLC', which the question does not mention; the SQL filters on 'DHS', which the question does not mention; the SQL filters on 'EDC', which the question does not mention; the SQL filters on 'DCWP', which the question does not mention; the SQL filters on 'DOE', which the question does not mention; the SQL filters on 'OTI', which the question does not mention",
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Noise - Residential' GROUP BY agency",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Noise - Residential' AND dayofweek(created_date) IN (1, 7)",
+    "problems": [
+     "group_by of your plan is ['agency', 'created_date'], the SQL groups by []",
+     "filter_columns of your plan is ['channel'], the SQL filters on ['agency', 'complaint_type', 'created_date']",
+     "order of your plan is desc, in the SQL it is none",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Noise - Residential' AND dayofweek(created_date) IN (1, 7)",
+    "problems": [
+     "group_by of your plan is ['agency', 'created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type', 'created_date']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Noise - Residential' GROUP BY agency",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 12.5,
+  "at_once": 4,
+  "self_check": 0.8792548654502954,
+  "second_opinion": 0.04539494464887344
+ },
+ "CD030": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "the SQL filters on 'NYPD', which the question does not mention; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DEP', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention; the SQL filters on 'TLC', which the question does not mention; the SQL filters on 'DHS', which the question does not mention; the SQL filters on 'EDC', which the question does not mention; the SQL filters on 'DCWP', which the question does not mention; the SQL filters on 'DOE', which the question does not mention; the SQL filters on 'OTI', which the question does not mention",
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC",
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC",
+    "problems": [
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 10.1,
+  "at_once": 4,
+  "self_check": 0.8507522009070837,
+  "second_opinion": 0.2156337383472863
+ },
+ "CD020": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['agency'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['agency', 'created_date']; the SQL filters on 'NYPD', which the question does not mention; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DEP', which the question does not mention; the SQL filters on 'DOB', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention; the SQL filters on 'TLC', which the question does not mention; the SQL filters on 'DHS', which the question does not mention; the SQL filters on 'EDC', which the question does not mention; the SQL filters on 'DCWP', which the question does not mention; the SQL filters on 'DOE', which the question does not mention; the SQL filters on 'OTI', which the question does not mention",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND dayofweek(created_date) IN (1, 7)",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND dayofweek(created_date) IN (1, 7)",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "order of your plan is desc, in the SQL it is none",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND dayofweek(created_date) IN (1, 7)",
+    "problems": [
+     "group_by of your plan is ['agency'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'created_date']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND dayofweek(created_date) IN (1, 7)",
+    "problems": [
+     "group_by of your plan is ['agency'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'created_date']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 18.9,
+  "at_once": 4,
+  "self_check": 0.861700813248822,
+  "second_opinion": 0.23250420026026064
+ },
+ "CD034": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY borough",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 GROUP BY borough",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on []",
+     "the question mentions NYPD, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY borough",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY borough",
+    "problems": []
+   }
+  ],
+  "seconds": 5.0,
+  "at_once": 4,
+  "self_check": 0.8096302365718576,
+  "second_opinion": 0.6045315921637601
+ },
+ "CD033": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['complaint_type']",
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' GROUP BY borough ORDER BY v DESC",
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('DSNY', 'DOT', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE') GROUP BY borough ORDER BY v DESC",
+    "problems": [
+     "the question mentions Street Condition, the SQL does not",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('DSNY', 'DOT', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE') AND complaint_type = 'Street Condition' GROUP BY borough ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Street Condition' GROUP BY borough ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']"
+    ]
+   }
+  ],
+  "seconds": 7.8,
+  "at_once": 4,
+  "self_check": 0.7893768053807226,
+  "second_opinion": 0.42000353985912375
+ },
+ "CD040": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-01-01 00:00:00' AND created_date < '2024-03-31 05:00:00' GROUP BY borough ORDER BY v DESC",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-01-01 00:00:00' AND created_date < '2024-03-31 05:00:00' GROUP BY borough ORDER BY v DESC",
+    "problems": []
+   }
+  ],
+  "seconds": 2.6,
+  "at_once": 4,
+  "self_check": 0.664562858331714,
+  "second_opinion": 0.22431835372240208
+ },
+ "CD035": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is ['borough'], the SQL filters on ['agency', 'borough']",
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'HPD' AND borough IS NOT NULL GROUP BY agency ORDER BY v DESC",
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'HPD' GROUP BY agency ORDER BY v DESC",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by ['agency']"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'HPD' GROUP BY agency ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency']"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'HPD' AND borough IS NOT NULL GROUP BY agency ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['borough'], the SQL filters on ['agency', 'borough']"
+    ]
+   }
+  ],
+  "seconds": 5.7,
+  "at_once": 4,
+  "self_check": 0.7299672400419301,
+  "second_opinion": 0.13803928942032398
+ },
+ "CD041": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is ['agency'], the SQL filters on ['borough']",
+  "sql": "SELECT created_date AS g, hour(created_date) AS h, COUNT(*) AS v FROM nyc311 WHERE borough = 'BROOKLYN' GROUP BY created_date, hour(created_date) ORDER BY g, h",
+  "tries": [
+   {
+    "sql": "SELECT created_date AS g, hour(created_date) AS h, COUNT(*) AS v FROM nyc311 WHERE borough = 'BROOKLYN' GROUP BY created_date, hour(created_date) ORDER BY g, h",
+    "problems": [
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT created_date AS g, hour(created_date) AS h, COUNT(*) AS v FROM nyc311 WHERE borough = 'BROOKLYN' GROUP BY created_date, hour(created_date) ORDER BY g, h",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT created_date AS g, hour(created_date) AS h, COUNT(*) AS v FROM nyc311 WHERE borough = 'BROOKLYN' GROUP BY created_date, hour(created_date) ORDER BY g, h",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['borough']"
+    ]
+   }
+  ],
+  "seconds": 7.6,
+  "at_once": 4,
+  "self_check": 0.9132546613172559,
+  "second_opinion": 0.15846724515319105
+ },
+ "CD046": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is ['agency'], the SQL filters on []",
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC",
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on []"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on []"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on []"
+    ]
+   }
+  ],
+  "seconds": 5.5,
+  "at_once": 4,
+  "self_check": 0.699029476578163,
+  "second_opinion": 0.13639628609287072
+ },
+ "CD045": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']; the SQL filters on 'NYPD', which the question does not mention; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DEP', which the question does not mention; the SQL filters on 'DOB', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention; the SQL filters on 'TLC', which the question does not mention; the SQL filters on 'DHS', which the question does not mention; the SQL filters on 'EDC', which the question does not mention; the SQL filters on 'DCWP', which the question does not mention; the SQL filters on 'DOE', which the question does not mention; the SQL filters on 'OTI', which the question does not mention",
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') GROUP BY dayofweek(created_date) IN (1)",
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') GROUP BY agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by ['agency']",
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') GROUP BY agency ORDER BY g ASC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' AND agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') GROUP BY dayofweek(created_date) IN (1)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 10.6,
+  "at_once": 4,
+  "self_check": 0.7441434270152606,
+  "second_opinion": 0.04975088770577617
+ },
+ "CD047": {
+  "ok": true,
+  "sql": "SELECT date_trunc('hour', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE date_trunc('hour', created_date) IN (0, 6, 12, 18) GROUP BY date_trunc('hour', created_date) ORDER BY g",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('hour', created_date) AS g, COUNT(*) AS v FROM nyc311 GROUP BY date_trunc('hour', created_date) ORDER BY g",
+    "problems": [
+     "the question mentions 5, the SQL does not",
+     "the question mentions 6, the SQL does not",
+     "the question mentions 11, the SQL does not",
+     "the question mentions 12, the SQL does not",
+     "the question mentions 17, the SQL does not",
+     "the question mentions 18, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('hour', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE date_trunc('hour', created_date) IN (0, 6, 12, 18) GROUP BY date_trunc('hour', created_date) ORDER BY g",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('hour', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE date_trunc('hour', created_date) IN (0, 6, 12, 18) GROUP BY date_trunc('hour', created_date) ORDER BY g",
+    "problems": []
+   }
+  ],
+  "seconds": 8.1,
+  "at_once": 4,
+  "self_check": 0.589354473252279,
+  "second_opinion": 0.07583905042400604
+ },
+ "CD048": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'created_date']",
+  "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' AND dayofweek(created_date) = 1 GROUP BY created_date, dayofweek(created_date) ORDER BY g DESC",
+  "tries": [
+   {
+    "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 GROUP BY created_date, dayofweek(created_date) = 1 ORDER BY g",
+    "problems": [
+     "the question mentions NYPD, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' GROUP BY created_date, dayofweek(created_date) = 1 ORDER BY g",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency']"
+    ]
+   },
+   {
+    "sql": "SELECT created_date AS g, COUNT(*) AS v FROM nyc311 WHERE agency = 'NYPD' AND dayofweek(created_date) = 1 GROUP BY created_date, dayofweek(created_date) ORDER BY g DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'created_date']"
+    ]
+   }
+  ],
+  "seconds": 7.2,
+  "at_once": 4,
+  "self_check": 0.7669034610044178,
+  "second_opinion": 0.10692846502547387
+ },
+ "CD050": {
+  "ok": true,
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC LIMIT 5",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC LIMIT 5",
+    "problems": [
+     "group_by of your plan is [], the SQL groups by ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 GROUP BY complaint_type ORDER BY v DESC LIMIT 5",
+    "problems": []
+   }
+  ],
+  "seconds": 4.2,
+  "at_once": 4,
+  "self_check": 0.9103572947834134,
+  "second_opinion": 0.4941745614421984
+ },
+ "CD044": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['agency'], the SQL groups by ['agency', 'created_date']; filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']; the SQL filters on 'NYPD', which the question does not mention; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DEP', which the question does not mention; the SQL filters on 'DOB', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention; the SQL filters on 'TLC', which the question does not mention; the SQL filters on 'DHS', which the question does not mention; the SQL filters on 'EDC', which the question does not mention; the SQL filters on 'DCWP', which the question does not mention; the SQL filters on 'DOE', which the question does not mention; the SQL filters on 'OTI', which the question does not mention",
+  "sql": "SELECT agency AS g, complaint_type AS v, COUNT(*) AS w FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Illegal Parking' GROUP BY agency, hour(created_date) ORDER BY w DESC",
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, complaint_type AS v, COUNT(*) AS w FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Illegal Parking' GROUP BY agency, hour(created_date) ORDER BY w DESC",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by ['agency', 'created_date']",
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, complaint_type AS v, COUNT(*) AS w FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Illegal Parking' AND hour(created_date) IN (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23) GROUP BY agency, hour(created_date) ORDER BY w DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['agency', 'complaint_type', 'created_date']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, complaint_type AS v, COUNT(*) AS w FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Illegal Parking' GROUP BY agency, hour(created_date) ORDER BY w DESC",
+    "problems": [
+     "group_by of your plan is ['agency'], the SQL groups by ['agency', 'created_date']",
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 16.1,
+  "at_once": 4,
+  "self_check": 0.9040590615538694,
+  "second_opinion": 0.09754264491488274
+ },
+ "CD052": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 GROUP BY borough ORDER BY v ASC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 GROUP BY borough ORDER BY v ASC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 GROUP BY borough ORDER BY v ASC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 3.2,
+  "at_once": 4,
+  "self_check": 0.2849054824537981,
+  "second_opinion": 0.20037886994840426
+ },
+ "CD053": {
+  "ok": true,
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 6.8,
+  "at_once": 4,
+  "self_check": 0.831474050591914,
+  "second_opinion": 0.5374764334252997
+ },
+ "CD054": {
+  "ok": true,
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY complaint_type ORDER BY v DESC LIMIT 3",
+    "problems": []
+   }
+  ],
+  "seconds": 6.4,
+  "at_once": 4,
+  "self_check": 0.8997732134177151,
+  "second_opinion": 0.5446972576284372
+ },
+ "CD057": {
+  "ok": true,
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency', 'created_date'], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY borough ORDER BY v DESC",
+    "problems": []
+   }
+  ],
+  "seconds": 4.2,
+  "at_once": 4,
+  "self_check": 0.7738930475563611,
+  "second_opinion": 0.5815967150230904
+ },
+ "CD056": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['agency', 'borough'], the SQL groups by ['agency', 'complaint_type']; the SQL filters on 'DSNY', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention",
+  "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' AND agency IN ('DSNY', 'DOT', 'DPR', 'DOHMH') GROUP BY complaint_type, agency ORDER BY v DESC LIMIT 3",
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' AND agency IN ('DSNY', 'DOT', 'DPR', 'DOHMH') GROUP BY complaint_type, agency ORDER BY v DESC LIMIT 3",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by ['agency', 'complaint_type']",
+     "filter_columns of your plan is ['borough'], the SQL filters on ['agency', 'borough']",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' AND agency IN ('DSNY', 'DOT', 'DPR', 'DOHMH') GROUP BY complaint_type, agency ORDER BY v DESC LIMIT 3",
+    "problems": [
+     "filter_columns of your plan is ['borough'], the SQL filters on ['agency', 'borough']",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'STATEN ISLAND' AND agency IN ('DSNY', 'DOT', 'DPR', 'DOHMH') GROUP BY complaint_type, agency ORDER BY v DESC LIMIT 3",
+    "problems": [
+     "group_by of your plan is ['agency', 'borough'], the SQL groups by ['agency', 'complaint_type']",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 7.5,
+  "at_once": 4,
+  "self_check": 0.8049829562792339,
+  "second_opinion": 0.07089433173348532
+ },
+ "CD064": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v, created_date AS g FROM nyc311 GROUP BY created_date ORDER BY v DESC",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 GROUP BY created_date ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v, created_date AS g FROM nyc311 GROUP BY created_date ORDER BY v DESC",
+    "problems": []
+   }
+  ],
+  "seconds": 3.9,
+  "at_once": 4,
+  "self_check": 0.691491833946903,
+  "second_opinion": 0.100391133513344
+ },
+ "CD063": {
+  "ok": true,
+  "sql": "SELECT agency AS g, borough AS h, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY agency, borough ORDER BY v DESC LIMIT 1",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT hour(created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY created_date, hour(created_date) ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, borough AS h, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Noise - Residential' GROUP BY agency, borough ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 4.8,
+  "at_once": 4,
+  "self_check": 0.6647316277841381,
+  "second_opinion": 0.19218160139298018
+ },
+ "CD058": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is ['agency'], the SQL filters on ['complaint_type']; limit of your plan is 0, in the SQL it is missing",
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 0",
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['complaint_type']",
+     "limit of your plan is 0, in the SQL it is missing"
+    ]
+   }
+  ],
+  "seconds": 6.7,
+  "at_once": 4,
+  "self_check": 0.7526394475449423,
+  "second_opinion": 0.057314771179920725
+ },
+ "CD069": {
+  "ok": true,
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'QUEENS') GROUP BY agency ORDER BY v DESC LIMIT 1",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on []",
+     "the question mentions BROOKLYN, the SQL does not",
+     "the question mentions QUEENS, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'QUEENS') GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'QUEENS') GROUP BY agency ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 5.8,
+  "at_once": 4,
+  "self_check": 0.8159155977025039,
+  "second_opinion": 0.2942222074266723
+ },
+ "CD073": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "the question mentions BROOKLYN, the SQL does not; the question mentions MANHATTAN, the SQL does not",
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent' GROUP BY borough ORDER BY v DESC LIMIT 1",
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the question mentions BROOKLYN, the SQL does not",
+     "the question mentions MANHATTAN, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent' AND borough IN ('BROOKLYN', 'MANHATTAN') GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is ['complaint_type'], the SQL filters on ['borough', 'complaint_type']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'Rodent' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "the question mentions BROOKLYN, the SQL does not",
+     "the question mentions MANHATTAN, the SQL does not"
+    ]
+   }
+  ],
+  "seconds": 6.4,
+  "at_once": 4,
+  "self_check": 0.7793260031488521,
+  "second_opinion": 0.07669153936191948
+ },
+ "CD066": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['created_date']; limit of your plan is 0, in the SQL it is missing",
+  "sql": "SELECT agency AS g, COUNT(DISTINCT complaint_type) AS v FROM nyc311 WHERE created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 05:00:00' GROUP BY agency ORDER BY v DESC LIMIT 0",
+  "tries": [
+   {
+    "sql": "SELECT complaint_type AS g, COUNT(*) AS v FROM nyc311 WHERE created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 05:00:00' AND agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') GROUP BY complaint_type, agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "group_by of your plan is ['agency', 'created_date'], the SQL groups by ['agency', 'complaint_type']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(DISTINCT complaint_type) AS v FROM nyc311 WHERE created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 05:00:00' AND agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') GROUP BY agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'created_date']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(DISTINCT complaint_type) AS v FROM nyc311 WHERE created_date BETWEEN '2024-01-01 00:00:00' AND '2024-03-31 05:00:00' GROUP BY agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['created_date']",
+     "limit of your plan is 0, in the SQL it is missing"
+    ]
+   }
+  ],
+  "seconds": 11.9,
+  "at_once": 4,
+  "self_check": 0.7060391428468119,
+  "second_opinion": 0.0548602556025805
+ },
+ "CD078": {
+  "ok": true,
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND agency IN ('NYPD', 'HPD') GROUP BY agency, borough ORDER BY v DESC LIMIT 1",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'BRONX' AND agency IN ('NYPD', 'HPD') GROUP BY agency, borough ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 2.1,
+  "at_once": 4,
+  "self_check": 0.8001949010063432,
+  "second_opinion": 0.12386970247433801
+ },
+ "CD071": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']; the question mentions BROOKLYN, the SQL does not; the question mentions MANHATTAN, the SQL does not; the SQL filters on 'NYPD', which the question does not mention; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DEP', which the question does not mention; the SQL filters on 'DOB', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention; the SQL filters on 'TLC', which the question does not mention; the SQL filters on 'DHS', which the question does not mention; the SQL filters on 'EDC', which the question does not mention; the SQL filters on 'DCWP', which the question does not mention; the SQL filters on 'DOE', which the question does not mention; the SQL filters on 'OTI', which the question does not mention",
+  "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 1",
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']",
+     "the question mentions BROOKLYN, the SQL does not",
+     "the question mentions MANHATTAN, the SQL does not",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'HEAT/HOT WATER' AND borough IN ('BROOKLYN', 'MANHATTAN') GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'borough', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'HEAT/HOT WATER' GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']",
+     "the question mentions BROOKLYN, the SQL does not",
+     "the question mentions MANHATTAN, the SQL does not",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 10.9,
+  "at_once": 4,
+  "self_check": 0.8234094360066893,
+  "second_opinion": 0.13167122691501965
+ },
+ "CD074": {
+  "ok": true,
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type IN ('Illegal Parking', 'HEAT/HOT WATER') GROUP BY agency ORDER BY v DESC LIMIT 1",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 GROUP BY agency HAVING COUNT(*) > 1 ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is 1",
+     "the question mentions Illegal Parking, the SQL does not",
+     "the question mentions HEAT/HOT WATER, the SQL does not"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type IN ('Illegal Parking', 'HEAT/HOT WATER') GROUP BY agency ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['complaint_type']",
+     "limit of your plan is 0, in the SQL it is 1"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type IN ('Illegal Parking', 'HEAT/HOT WATER') GROUP BY agency ORDER BY v DESC LIMIT 1",
+    "problems": []
+   }
+  ],
+  "seconds": 6.4,
+  "at_once": 4,
+  "self_check": 0.8305066088104898,
+  "second_opinion": 0.2907963915993118
+ },
+ "CD079": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "group_by of your plan is ['created_date'], the SQL groups by []; filter_columns of your plan is [], the SQL filters on ['created_date']",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE month(created_date) = 1 ORDER BY v DESC LIMIT 1",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE month(created_date) = 1 ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "limit of your plan is 0, in the SQL it is 1"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE month(created_date) = 1 ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE month(created_date) = 1 ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by []",
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   }
+  ],
+  "seconds": 6.0,
+  "at_once": 4,
+  "self_check": 0.5026754669900865,
+  "second_opinion": 0.052164948406675384
+ },
+ "CD083": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "measure COUNT(*) is not aggregated",
+  "sql": "SELECT date_trunc('week', created_date) AS g, SUM(COUNT(*)) AS v FROM nyc311 GROUP BY date_trunc('week', created_date)",
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, SUM(unique_key) AS v FROM nyc311 GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "the question asks for a number of rows, the SQL does not count"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "plan wants sum, SQL has ['count']",
+     "measure number of requests is not aggregated"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, SUM(COUNT(*)) AS v FROM nyc311 GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "measure COUNT(*) is not aggregated"
+    ]
+   }
+  ],
+  "seconds": 7.7,
+  "at_once": 4,
+  "self_check": 0.5610165833349301,
+  "second_opinion": 0.17172811018018608
+ },
+ "CD084": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "plan wants sum, SQL has ['count']; measure COUNT(*) is not aggregated; filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention",
+  "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' GROUP BY date_trunc('week', created_date)",
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, SUM(1) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "measure COUNT(*) is not aggregated",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the question asks for a number of rows, the SQL does not count"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "plan wants sum, SQL has ['count']",
+     "measure COUNT(*) is not aggregated",
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 8.8,
+  "at_once": 4,
+  "self_check": 0.7274060427600528,
+  "second_opinion": 0.17225853838764538
+ },
+ "CD089": {
+  "ok": true,
+  "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY date_trunc('week', created_date)",
+  "repairs": 0,
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY date_trunc('week', created_date)",
+    "problems": []
+   }
+  ],
+  "seconds": 2.1,
+  "at_once": 4,
+  "self_check": 0.6717853997955636,
+  "second_opinion": 0.30588363206173985
+ },
+ "CD080": {
+  "ok": true,
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY agency ORDER BY v DESC LIMIT 12",
+  "repairs": 2,
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'HEAT/HOT WATER' GROUP BY agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "group_by of your plan is ['created_date'], the SQL groups by ['agency']",
+     "filter_columns of your plan is ['agency', 'created_date'], the SQL filters on ['agency', 'complaint_type']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE complaint_type = 'HEAT/HOT WATER' GROUP BY agency ORDER BY v DESC LIMIT 12",
+    "problems": []
+   }
+  ],
+  "seconds": 10.7,
+  "at_once": 4,
+  "self_check": 0.6246651344542994,
+  "second_opinion": 0.12796097360366163
+ },
+ "CD086": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']; the SQL filters on 'NYPD', which the question does not mention; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DEP', which the question does not mention; the SQL filters on 'DOB', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention; the SQL filters on 'TLC', which the question does not mention; the SQL filters on 'DHS', which the question does not mention; the SQL filters on 'EDC', which the question does not mention; the SQL filters on 'DCWP', which the question does not mention; the SQL filters on 'DOE', which the question does not mention; the SQL filters on 'OTI', which the question does not mention",
+  "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Illegal Parking' GROUP BY date_trunc('week', created_date)",
+  "tries": [
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Illegal Parking' GROUP BY date_trunc('week', created_date) ORDER BY g",
+    "problems": [
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Illegal Parking' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT date_trunc('week', created_date) AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Illegal Parking' GROUP BY date_trunc('week', created_date)",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 12.3,
+  "at_once": 4,
+  "self_check": 0.8412662431541983,
+  "second_opinion": 0.28630803789573805
+ },
+ "CD090": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "limit of your plan is 0, in the SQL it is missing; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention; the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' GROUP BY created_date ORDER BY v DESC LIMIT 0",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' AND created_date >= '2024-01-01' AND created_date < '2024-03-31' GROUP BY created_date ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['agency', 'complaint_type', 'created_date']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' GROUP BY created_date ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('HPD', 'DSNY') AND complaint_type = 'HEAT/HOT WATER' GROUP BY created_date ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   }
+  ],
+  "seconds": 8.5,
+  "at_once": 4,
+  "self_check": 0.7010839560653516,
+  "second_opinion": 0.015710785030567834
+ },
+ "CD091": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'created_date']; the SQL filters on 'DSNY', which the question does not mention",
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'DSNY') AND created_date >= '2024-01-01' AND created_date < '2024-03-31' GROUP BY agency, created_date ORDER BY v DESC",
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD') AND created_date >= '2024-01-01' AND created_date < '2024-04-01' GROUP BY agency, created_date ORDER BY v DESC",
+    "problems": [
+     "the SQL filters on 'HPD', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'DSNY') AND created_date >= '2024-01-01' AND created_date < '2024-04-01' GROUP BY agency, created_date ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'created_date']",
+     "the SQL filters on 'DSNY', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'DSNY') AND created_date >= '2024-01-01' AND created_date < '2024-03-31' GROUP BY agency, created_date ORDER BY v DESC",
+    "problems": [
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'created_date']",
+     "the SQL filters on 'DSNY', which the question does not mention"
+    ]
+   }
+  ],
+  "seconds": 9.7,
+  "at_once": 4,
+  "self_check": 0.6767672363729458,
+  "second_opinion": 0.06331531577890015
+ },
+ "CX02": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "Unknown column: rating",
+  "sql": "SELECT AVG(rating) AS v FROM nyc311 WHERE agency IN (SELECT agency FROM nyc311 GROUP BY agency HAVING COUNT(*) > 1000)",
+  "tries": [
+   {
+    "sql": "SELECT AVG(rating) AS v FROM nyc311 WHERE agency IN (SELECT agency FROM nyc311 GROUP BY agency HAVING COUNT(*) > 1000)",
+    "problems": [
+     "Unknown column: rating"
+    ]
+   },
+   {
+    "sql": "SELECT AVG(rating) AS v FROM nyc311 WHERE agency IN (SELECT agency FROM nyc311 GROUP BY agency HAVING COUNT(*) > 1000)",
+    "problems": [
+     "Unknown column: rating"
+    ]
+   },
+   {
+    "sql": "SELECT AVG(rating) AS v FROM nyc311 WHERE agency IN (SELECT agency FROM nyc311 GROUP BY agency HAVING COUNT(*) > 1000)",
+    "problems": [
+     "Unknown column: rating"
+    ]
+   }
+  ],
+  "seconds": 5.8,
+  "at_once": 4,
+  "self_check": 0.5824879114010685,
+  "second_opinion": 0.019654974270874873
+ },
+ "CX04": {
+  "ok": true,
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 GROUP BY agency ORDER BY v DESC LIMIT 100",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 GROUP BY agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 GROUP BY agency ORDER BY v DESC LIMIT 100",
+    "problems": []
+   }
+  ],
+  "seconds": 3.9,
+  "at_once": 4,
+  "self_check": 0.6705990831550406,
+  "second_opinion": 0.11876766581681007
+ },
+ "CD094": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']; the SQL filters on 'NYPD', which the question does not mention; the SQL filters on 'HPD', which the question does not mention; the SQL filters on 'DSNY', which the question does not mention; the SQL filters on 'DOT', which the question does not mention; the SQL filters on 'DEP', which the question does not mention; the SQL filters on 'DOB', which the question does not mention; the SQL filters on 'DPR', which the question does not mention; the SQL filters on 'DOHMH', which the question does not mention; the SQL filters on 'TLC', which the question does not mention; the SQL filters on 'DHS', which the question does not mention; the SQL filters on 'EDC', which the question does not mention; the SQL filters on 'DCWP', which the question does not mention; the SQL filters on 'DOE', which the question does not mention; the SQL filters on 'OTI', which the question does not mention; the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g",
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Street Condition' GROUP BY created_date ORDER BY v DESC LIMIT 1",
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Street Condition' AND created_date >= '2024-01-01' AND created_date < '2024-04-01' GROUP BY created_date ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is ['agency', 'borough'], the SQL filters on ['agency', 'complaint_type', 'created_date']",
+     "limit of your plan is 0, in the SQL it is 1",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Street Condition' AND created_date >= '2024-01-01' AND created_date < '2024-04-01' GROUP BY created_date ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type', 'created_date']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') AND complaint_type = 'Street Condition' GROUP BY created_date ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['agency', 'complaint_type']",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention",
+     "the SQL groups the rows but does not select the group. Put the GROUP BY expression into SELECT, named g"
+    ]
+   }
+  ],
+  "seconds": 13.7,
+  "at_once": 4,
+  "self_check": 0.6974680665619537,
+  "second_opinion": 0.014311908799085291
+ },
+ "CX08": {
+  "ok": true,
+  "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-01-01 00:00:00' AND created_date < '2024-03-31 23:59:59'",
+  "repairs": 1,
+  "tries": [
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-01-01 00:00:00' AND created_date < '2024-03-31 23:59:59'",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['created_date']"
+    ]
+   },
+   {
+    "sql": "SELECT COUNT(*) AS v FROM nyc311 WHERE created_date >= '2024-01-01 00:00:00' AND created_date < '2024-03-31 23:59:59'",
+    "problems": []
+   }
+  ],
+  "seconds": 7.2,
+  "at_once": 4,
+  "self_check": 0.32175763138476104,
+  "second_opinion": 0.3717575437349896
+ },
+ "CX10": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['borough']; limit of your plan is 0, in the SQL it is 1",
+  "sql": "SELECT borough AS g, MAX(complaint_type) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'BRONX') GROUP BY borough ORDER BY v DESC LIMIT 1",
+  "tries": [
+   {
+    "sql": "SELECT borough AS g, MAX(noise) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'BRONX') GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "Unknown column: noise"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, MAX(complaint_type) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'BRONX') GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "measure max is not aggregated",
+     "filter_columns of your plan is [], the SQL filters on ['borough']"
+    ]
+   },
+   {
+    "sql": "SELECT borough AS g, MAX(complaint_type) AS v FROM nyc311 WHERE borough IN ('BROOKLYN', 'BRONX') GROUP BY borough ORDER BY v DESC LIMIT 1",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['borough']",
+     "limit of your plan is 0, in the SQL it is 1"
+    ]
+   }
+  ],
+  "seconds": 8.5,
+  "at_once": 4,
+  "self_check": 0.4965908140253384,
+  "second_opinion": 0.1493252732085026
+ },
+ "CX06": {
+  "ok": false,
+  "stage": "intent check",
+  "reason": "filter_columns of your plan is [], the SQL filters on ['borough']; limit of your plan is 0, in the SQL it is missing",
+  "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY agency ORDER BY v DESC LIMIT 0",
+  "tries": [
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' AND agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') GROUP BY agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "group_by of your plan is ['borough'], the SQL groups by ['agency']",
+     "filter_columns of your plan is ['agency'], the SQL filters on ['agency', 'borough']",
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' AND agency IN ('NYPD', 'HPD', 'DSNY', 'DOT', 'DEP', 'DOB', 'DPR', 'DOHMH', 'TLC', 'DHS', 'EDC', 'DCWP', 'DOE', 'OTI') GROUP BY agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "limit of your plan is 0, in the SQL it is missing",
+     "the SQL filters on 'NYPD', which the question does not mention",
+     "the SQL filters on 'HPD', which the question does not mention",
+     "the SQL filters on 'DSNY', which the question does not mention",
+     "the SQL filters on 'DOT', which the question does not mention",
+     "the SQL filters on 'DEP', which the question does not mention",
+     "the SQL filters on 'DOB', which the question does not mention",
+     "the SQL filters on 'DPR', which the question does not mention",
+     "the SQL filters on 'DOHMH', which the question does not mention",
+     "the SQL filters on 'TLC', which the question does not mention",
+     "the SQL filters on 'DHS', which the question does not mention",
+     "the SQL filters on 'EDC', which the question does not mention",
+     "the SQL filters on 'DCWP', which the question does not mention",
+     "the SQL filters on 'DOE', which the question does not mention",
+     "the SQL filters on 'OTI', which the question does not mention"
+    ]
+   },
+   {
+    "sql": "SELECT agency AS g, COUNT(*) AS v FROM nyc311 WHERE borough = 'QUEENS' GROUP BY agency ORDER BY v DESC LIMIT 0",
+    "problems": [
+     "filter_columns of your plan is [], the SQL filters on ['borough']",
+     "limit of your plan is 0, in the SQL it is missing"
+    ]
+   }
+  ],
+  "seconds": 11.2,
+  "at_once": 4,
+  "self_check": 0.8413629632416054,
+  "second_opinion": 0.050228532887781105
+ }
+}
