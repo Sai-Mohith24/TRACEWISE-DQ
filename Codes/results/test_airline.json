@@ -1408,6 +1408,296 @@
      "impossible refused": 0.7
     }
    }
+  },
+  "qwen2.5-coder:14b": {
+   "llm": {
+    "model": "qwen2.5-coder:14b",
+    "questions": 100,
+    "execution_accuracy": [
+     0.98,
+     0.95,
+     1.0
+    ],
+    "accepted_by_rules": 0.99,
+    "right_if_accepted": 0.979798,
+    "accepted_by_both": 0.88,
+    "right_if_accepted_by_both": 0.977273,
+    "impossible": 10,
+    "impossible_refused": 9,
+    "impossible_refused_by_both": 9,
+    "impossible_self_check": 9,
+    "impossible_no_sql": 9,
+    "wrong_outputs": 27,
+    "wrong_because_of_the_sql": 11,
+    "wrong_questions": 15
+   },
+   "llm_systems": {
+    "damage touches the question | TRACEWISE-DQ": {
+     "coverage": 0.698077,
+     "wrong_rate": 0.03719,
+     "low": 0.017264,
+     "high": 0.064103,
+     "unneeded_abstain_rate": 0.238532,
+     "score_1": 0.647619,
+     "score_10": 0.407619,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | rules only, no second model": {
+     "coverage": 0.785577,
+     "wrong_rate": 0.034272,
+     "low": 0.015819,
+     "high": 0.058008,
+     "unneeded_abstain_rate": 0.111927,
+     "score_1": 0.732381,
+     "score_10": 0.48381,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | gate without intent check": {
+     "coverage": 0.791346,
+     "wrong_rate": 0.034022,
+     "low": 0.015819,
+     "high": 0.057428,
+     "unneeded_abstain_rate": 0.100917,
+     "score_1": 0.738095,
+     "score_10": 0.489524,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | B3 clean, then answer": {
+     "coverage": 1.0,
+     "wrong_rate": 0.233654,
+     "low": 0.183286,
+     "high": 0.283757,
+     "unneeded_abstain_rate": 0.0,
+     "score_1": 0.535238,
+     "score_10": -1.55619,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | B1 self-check": {
+     "coverage": 0.935577,
+     "wrong_rate": 0.478931,
+     "low": 0.399168,
+     "high": 0.561856,
+     "unneeded_abstain_rate": 0.080734,
+     "score_1": 0.046667,
+     "score_10": -3.95619,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | B0 plain text-to-SQL": {
+     "coverage": 1.0,
+     "wrong_rate": 0.470192,
+     "low": 0.390595,
+     "high": 0.549763,
+     "unneeded_abstain_rate": 0.0,
+     "score_1": 0.066667,
+     "score_10": -4.133333,
+     "impossible refused": 0.9
+    },
+    "all pairs | TRACEWISE-DQ": {
+     "coverage": 0.775789,
+     "wrong_rate": 0.027137,
+     "low": 0.008997,
+     "high": 0.052953,
+     "unneeded_abstain_rate": 0.172242,
+     "score_1": 0.734031,
+     "score_10": 0.540838,
+     "impossible refused": 0.9
+    },
+    "all pairs | rules only, no second model": {
+     "coverage": 0.875789,
+     "wrong_rate": 0.024639,
+     "low": 0.008149,
+     "high": 0.048397,
+     "unneeded_abstain_rate": 0.052669,
+     "score_1": 0.832461,
+     "score_10": 0.634555,
+     "impossible refused": 0.9
+    },
+    "all pairs | gate without intent check": {
+     "coverage": 0.885789,
+     "wrong_rate": 0.024361,
+     "low": 0.008149,
+     "high": 0.047305,
+     "unneeded_abstain_rate": 0.039146,
+     "score_1": 0.842408,
+     "score_10": 0.644503,
+     "impossible refused": 0.9
+    },
+    "all pairs | B3 clean, then answer": {
+     "coverage": 1.0,
+     "wrong_rate": 0.134737,
+     "low": 0.103684,
+     "high": 0.167895,
+     "unneeded_abstain_rate": 0.0,
+     "score_1": 0.73089,
+     "score_10": -0.480105,
+     "impossible refused": 0.9
+    },
+    "all pairs | B1 self-check": {
+     "coverage": 0.93,
+     "wrong_rate": 0.271081,
+     "low": 0.222807,
+     "high": 0.318078,
+     "unneeded_abstain_rate": 0.078292,
+     "score_1": 0.427749,
+     "score_10": -1.834031,
+     "impossible refused": 0.9
+    },
+    "all pairs | B0 plain text-to-SQL": {
+     "coverage": 1.0,
+     "wrong_rate": 0.264211,
+     "low": 0.218421,
+     "high": 0.307895,
+     "unneeded_abstain_rate": 0.0,
+     "score_1": 0.473298,
+     "score_10": -1.896859,
+     "impossible refused": 0.9
+    }
+   }
+  },
+  "phi4:14b": {
+   "llm": {
+    "model": "phi4:14b",
+    "questions": 100,
+    "execution_accuracy": [
+     0.96,
+     0.92,
+     0.99
+    ],
+    "accepted_by_rules": 0.99,
+    "right_if_accepted": 0.959596,
+    "accepted_by_both": 0.87,
+    "right_if_accepted_by_both": 0.977011,
+    "impossible": 10,
+    "impossible_refused": 9,
+    "impossible_refused_by_both": 9,
+    "impossible_self_check": 9,
+    "impossible_no_sql": 9,
+    "wrong_outputs": 40,
+    "wrong_because_of_the_sql": 9,
+    "wrong_questions": 16
+   },
+   "llm_systems": {
+    "damage touches the question | TRACEWISE-DQ": {
+     "coverage": 0.696154,
+     "wrong_rate": 0.055249,
+     "low": 0.023448,
+     "high": 0.09726,
+     "unneeded_abstain_rate": 0.244037,
+     "score_1": 0.620952,
+     "score_10": 0.269524,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | rules only, no second model": {
+     "coverage": 0.786538,
+     "wrong_rate": 0.059902,
+     "low": 0.026247,
+     "high": 0.100711,
+     "unneeded_abstain_rate": 0.111927,
+     "score_1": 0.693333,
+     "score_10": 0.264762,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | gate without intent check": {
+     "coverage": 0.792308,
+     "wrong_rate": 0.059466,
+     "low": 0.026087,
+     "high": 0.100127,
+     "unneeded_abstain_rate": 0.100917,
+     "score_1": 0.699048,
+     "score_10": 0.270476,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | B3 clean, then answer": {
+     "coverage": 1.0,
+     "wrong_rate": 0.253846,
+     "low": 0.199223,
+     "high": 0.308824,
+     "unneeded_abstain_rate": 0.0,
+     "score_1": 0.495238,
+     "score_10": -1.77619,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | B1 self-check": {
+     "coverage": 0.618269,
+     "wrong_rate": 0.534992,
+     "low": 0.435526,
+     "high": 0.632826,
+     "unneeded_abstain_rate": 0.455046,
+     "score_1": -0.035238,
+     "score_10": -2.992381,
+     "impossible refused": 0.9
+    },
+    "damage touches the question | B0 plain text-to-SQL": {
+     "coverage": 1.0,
+     "wrong_rate": 0.5,
+     "low": 0.423552,
+     "high": 0.581331,
+     "unneeded_abstain_rate": 0.0,
+     "score_1": 0.007619,
+     "score_10": -4.458095,
+     "impossible refused": 0.9
+    },
+    "all pairs | TRACEWISE-DQ": {
+     "coverage": 0.770526,
+     "wrong_rate": 0.051913,
+     "low": 0.01593,
+     "high": 0.100204,
+     "unneeded_abstain_rate": 0.180071,
+     "score_1": 0.691099,
+     "score_10": 0.328272,
+     "impossible refused": 0.9
+    },
+    "all pairs | rules only, no second model": {
+     "coverage": 0.876316,
+     "wrong_rate": 0.057658,
+     "low": 0.01988,
+     "high": 0.106216,
+     "unneeded_abstain_rate": 0.052669,
+     "score_1": 0.775393,
+     "score_10": 0.318325,
+     "impossible refused": 0.9
+    },
+    "all pairs | gate without intent check": {
+     "coverage": 0.886316,
+     "wrong_rate": 0.057007,
+     "low": 0.019435,
+     "high": 0.105642,
+     "unneeded_abstain_rate": 0.039146,
+     "score_1": 0.78534,
+     "score_10": 0.328272,
+     "impossible refused": 0.9
+    },
+    "all pairs | B3 clean, then answer": {
+     "coverage": 1.0,
+     "wrong_rate": 0.163684,
+     "low": 0.120526,
+     "high": 0.21,
+     "unneeded_abstain_rate": 0.0,
+     "score_1": 0.673298,
+     "score_10": -0.796859,
+     "impossible refused": 0.9
+    },
+    "all pairs | B1 self-check": {
+     "coverage": 0.61,
+     "wrong_rate": 0.301984,
+     "low": 0.246661,
+     "high": 0.357143,
+     "unneeded_abstain_rate": 0.421352,
+     "score_1": 0.244503,
+     "score_10": -1.409424,
+     "impossible refused": 0.9
+    },
+    "all pairs | B0 plain text-to-SQL": {
+     "coverage": 1.0,
+     "wrong_rate": 0.298421,
+     "low": 0.247368,
+     "high": 0.351579,
+     "unneeded_abstain_rate": 0.0,
+     "score_1": 0.405236,
+     "score_10": -2.271204,
+     "impossible refused": 0.9
+    }
+   }
   }
  },
  "two_writers": {
@@ -1474,6 +1764,38 @@
    "wrong_outputs": 22.0,
    "wrong_because_of_the_sql": 12.0,
    "impossible_refused": 10.0
+  },
+  "qwen2.5-coder:14b": {
+   "pairs": 1040.0,
+   "coverage": 0.605769,
+   "wrong_rate": 0.019048,
+   "unneeded_abstain_rate": 0.321101,
+   "qualify_share": 0.102885,
+   "unneeded_qualify_rate": 0.06422,
+   "score_1": 0.582692,
+   "score_10": 0.478846,
+   "score_N": -11.405769,
+   "wrong_low": 0.008785,
+   "wrong_high": 0.030547,
+   "wrong_outputs": 12.0,
+   "wrong_because_of_the_sql": 0.0,
+   "impossible_refused": 9.0
+  },
+  "phi4:14b": {
+   "pairs": 1040.0,
+   "coverage": 0.6125,
+   "wrong_rate": 0.018838,
+   "unneeded_abstain_rate": 0.337615,
+   "qualify_share": 0.125962,
+   "unneeded_qualify_rate": 0.06422,
+   "score_1": 0.589423,
+   "score_10": 0.485577,
+   "score_N": -11.399038,
+   "wrong_low": 0.007407,
+   "wrong_high": 0.033457,
+   "wrong_outputs": 12.0,
+   "wrong_because_of_the_sql": 0.0,
+   "impossible_refused": 9.0
   }
  },
  "judge": {
